@@ -433,6 +433,11 @@ p { margin: 0; }
 .foot-cols b { color: var(--navy); margin-bottom: 4px; }
 .foot-cols a { color: var(--body); }
 .foot-cols a:hover { color: var(--accent); }
+.foot-social { display: flex; align-items: center; gap: 12px; margin-top: 18px; }
+.foot-social span { font-size: 13px; color: var(--body); opacity: .85; }
+.foot-social a { color: var(--navy); opacity: .65; display: inline-flex; transition: opacity .2s, color .2s; }
+.foot-social a:hover { opacity: 1; color: var(--accent); }
+.foot-social svg { width: 20px; height: 20px; fill: currentColor; display: block; }
 .foot-note { margin-top: 50px; font-size: 13px; color: var(--muted); }
 
 /* ---------------- Responsive ---------------- */
