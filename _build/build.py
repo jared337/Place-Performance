@@ -1367,21 +1367,21 @@ hardware_body = (
         '<div class="fcard"><h4>What it is good at</h4><ul class="hw-spec"><li>Pinpoint entrance accuracy, up to 99.8%</li><li>Separates people standing close together</li><li>Ignores trolleys, bags and strollers by shape</li><li>Counts direction and live occupancy at once</li></ul></div>'
         '<div class="fcard"><h4>Where it is less suited</h4><ul class="hw-spec"><li>Needs an overhead mount at a set height</li><li>Each unit covers a doorway or defined zone</li><li>Best indoors or under cover</li></ul></div>'
         '<div class="fcard"><h4>Key specs</h4><ul class="hw-spec"><li>Time-of-flight infrared depth</li><li>Works in any light, captures no images</li><li>Single network cable (PoE)</li><li>Line, zone and occupancy counting</li></ul></div>'
-        '</div>') +
+        '</div>' + '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}sensors/lidar/">More about LiDAR counting</a></p>') +
     section(head('Radar (mmWave)', 'Radio that reads movement.',
         'A millimetre-wave radar sends out high-frequency radio signals and listens for the echoes. From each echo it works out an object\'s distance and angle, giving a 3D position, and from the shift in frequency it reads the object\'s speed and direction, the same principle as a speed camera. It tracks many objects at once and sorts them into pedestrians, cyclists and vehicles by how fast they move, and adults from children by height. Radio is unaffected by light or weather and passes straight through a sealed housing, so the sensor has no exposed lens and keeps working in rain, fog, snow, glare or complete darkness.') + radar_diagram() +
         '<div class="fgrid fgrid-3 reveal">'
         '<div class="fcard"><h4>What it is good at</h4><ul class="hw-spec"><li>Outdoors and in any weather</li><li>People, cyclists and vehicles on one sensor</li><li>Range to about 10&nbsp;m for people, 20&nbsp;m for vehicles</li><li>Reads speed, direction and classification</li></ul></div>'
         '<div class="fcard"><h4>Where it is less suited</h4><ul class="hw-spec"><li>Lower detail than depth imaging</li><li>Very dense, slow crowds are harder</li><li>Classification by speed has edge cases</li></ul></div>'
         '<div class="fcard"><h4>Key specs</h4><ul class="hw-spec"><li>60&nbsp;GHz mmWave, tracks position and speed</li><li>IP65 to IP68, -25 to +65&deg;C</li><li>PoE, or battery and solar with 4G</li><li>Over 99% accuracy, captures no images</li></ul></div>'
-        '</div>', 'sec-tint') +
+        '</div>' + '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}sensors/radar/">More about radar counting</a></p>', 'sec-tint') +
     section(head('AI vision cameras', 'Deep learning that sees the whole scene.',
         'Where a site is too wide, too exposed or too far away for an overhead sensor, we use an AI camera. It runs deep-learning analytics on the camera itself: it picks out people and vehicles, follows up to 50 at once, counts them across lines and within up to four zones, and builds a heat map of where activity concentrates. A motorised zoom lens frames a plaza, a street or a car park entry from a single pole, and infrared keeps it counting after dark. Configured for counting, the camera masks faces and bodies automatically and Place Performance receives only the numbers, never video.') +
         '<div class="fgrid fgrid-3 reveal">'
         '<div class="fcard"><h4>What it is good at</h4><ul class="hw-spec"><li>Wide areas and long sightlines from one mount</li><li>People and vehicles by type: bicycles, e-scooters, cars, buses and trucks</li><li>Count lines, up to four counting zones and heat maps per camera</li><li>Optional safety alerts for loitering, falls and unattended objects</li></ul></div>'
         '<div class="fcard"><h4>Where it is less suited</h4><ul class="hw-spec"><li>Works from a video image, so it needs privacy configuration</li><li>For the most privacy-sensitive spaces, LiDAR or radar is the better choice</li><li>Needs a wired network and PoE+ power, not battery or solar</li></ul></div>'
         '<div class="fcard"><h4>Key specs</h4><ul class="hw-spec"><li>5&nbsp;MP AI bullet camera, analytics on the camera</li><li>Motorised 2.7&ndash;13.5&nbsp;mm lens, infrared to 65&nbsp;m</li><li>IP67, IK10, NEMA 4X, -40 to +60&deg;C</li><li>Single network cable (PoE+), ONVIF and open API</li></ul></div>'
-        '</div>') +
+        '</div>' + '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}sensors/ai-cameras/">More about AI camera counting</a></p>') +
     section(head('Specialist sensors', 'The right tool for a specific job.',
         'For a particular site or metric, we add a specialist sensor, each with its own strengths.') +
         '<div class="fgrid fgrid-3 reveal">'
@@ -1390,7 +1390,7 @@ hardware_body = (
         '<div class="fcard"><h4>Break-beam</h4><p>A simple infrared beam across a doorway counts each time it is interrupted. Low cost and easy to fit, with lower accuracy, for basic single-door counting.</p></div>'
         '</div>', 'sec-tint') +
     section(head('Side by side', 'How the main technologies compare.') +
-        '<div class="spec-table-wrap reveal"><table class="spec-table"><thead><tr><th>&nbsp;</th><th>3D LiDAR / depth</th><th>Radar (mmWave)</th><th>AI vision camera</th></tr></thead><tbody>'
+        '<div class="spec-table-wrap reveal"><table class="spec-table"><thead><tr><th>&nbsp;</th><th><a href="{R}sensors/lidar/">3D LiDAR / depth</a></th><th><a href="{R}sensors/radar/">Radar (mmWave)</a></th><th><a href="{R}sensors/ai-cameras/">AI vision camera</a></th></tr></thead><tbody>'
         '<tr><th>Where it works</th><td>Indoor entrances and zones, sheltered</td><td>Indoor or outdoor, all weather</td><td>Indoor or outdoor, all weather, wide open areas</td></tr>'
         '<tr><th>What it detects</th><td>People, by shape and height</td><td>People, cyclists and vehicles, by movement and speed</td><td>People and vehicles by type, by deep learning</td></tr>'
         '<tr><th>Typical range</th><td>The doorway or zone below the sensor</td><td>About 10&nbsp;m for people, up to 20&nbsp;m for vehicles</td><td>A whole plaza, street or car park entry, tens of metres from one pole</td></tr>'
@@ -1428,6 +1428,152 @@ hardware_body = (
 page('sensors', 'Sensors and cameras | Place Performance',
      'The sensing technologies behind Place Performance: 3D LiDAR, radar, AI cameras and specialist sensors, chosen for each site, indoor or outdoor, permanent or temporary, and always anonymous.',
      hardware_body, None, [('Home', ''), ('Platform', 'platform/'), ('Sensors & cameras', 'sensors/')], nav_key='platform')
+
+# ---------------- Technology pages (/sensors/<tech>/) ----------------
+TECH_NAMES = {'lidar': '3D LiDAR', 'radar': 'Radar (mmWave)', 'ai-cameras': 'AI cameras'}
+
+
+def _hw_list(title, items):
+    return '<div class="fcard"><h4>%s</h4><ul class="hw-spec">%s</ul></div>' % (title, ''.join('<li>%s</li>' % i for i in items))
+
+
+def tech_page(t):
+    others = [s for s in TECH_NAMES if s != t['slug']]
+    body = (
+        page_hero('Sensors &amp; cameras', t['h1'], t['lead'], t['visual'],
+                  [('Home', '{R}'), ('Platform', '{R}platform/'), ('Sensors &amp; cameras', '{R}sensors/'), (t['name'], None)]) +
+        section(head('How it works', t['how_h2'], t['how_lead']) + t['how_extra']) +
+        section(head('Strengths', 'Where it shines, and where it does not.') +
+                '<div class="fgrid fgrid-3 reveal">' + _hw_list('What it is good at', t['good']) +
+                _hw_list('Where it is less suited', t['less']) + _hw_list('Key specs', t['specs']) + '</div>', 'sec-tint') +
+        section(head('Where we use it', t['uses_h2']) + cards(t['uses'])) +
+        section(head('Installation', 'What it needs on site.', 'Every install starts with a site survey. We design, supply, install and calibrate the hardware, then monitor its health for as long as it runs.') +
+                cards([(a, b) for a, b in t['install']], 2 if len(t['install']) == 4 else 3), 'sec-tint') +
+        section(head('Privacy', t['privacy_h2'], t['privacy']) +
+                '<p style="text-align:center;margin-top:8px"><a class="link-arrow" href="{R}privacy-by-design/">Privacy by design</a></p>') +
+        section(head('Other options', 'Not the right fit for this site?', 'No single technology is best everywhere. We choose per site, and many portfolios mix all three in one platform.') +
+                cards([(TECH_NAMES[s], TECH_BLURB[s], '{R}sensors/%s/' % s) for s in others] +
+                      [('Compare all three', 'Range, light and weather, power, accuracy and privacy side by side.', '{R}sensors/')]), 'sec-tint')
+    )
+    page('sensors/' + t['slug'], t['title'], t['desc'], body, t['faqs'],
+         [('Home', ''), ('Platform', 'platform/'), ('Sensors & cameras', 'sensors/'), (t['name'], 'sensors/%s/' % t['slug'])],
+         service=t['service'], nav_key='platform')
+
+
+TECH_BLURB = {
+    'lidar': 'Overhead 3D sensing for entrances and indoor zones, up to 99.8% accurate, no images.',
+    'radar': 'All-weather counting of pedestrians, cyclists and vehicles, on mains or battery and solar.',
+    'ai-cameras': 'Wide areas and vehicle types from one pole, with counts only sent, never video.',
+}
+
+TECH_PAGES = [
+    {'slug': 'lidar', 'name': 'LiDAR',
+     'title': 'LiDAR people counting sensors | Place Performance',
+     'desc': 'How LiDAR people counting works: overhead 3D sensors that count people by shape and height, up to 99.8% accurate at entrances and in zones, in any light and with no images captured.',
+     'service': 'LiDAR people counting',
+     'h1': 'LiDAR people counting.',
+     'lead': 'Overhead 3D sensors that count people by shape and height, up to 99.8% accurate at entrances and in zones, in any light and without capturing a single image.',
+     'visual': '<div class="shot-card"><img src="{R}assets/hardware/sensor-3d.jpg" alt="A 3D people-counting sensor"></div>',
+     'how_h2': 'Light that measures distance.',
+     'how_lead': 'A LiDAR sensor sits above the space and sends out rapid pulses of infrared light. By timing how long each pulse takes to bounce back, it measures the distance to every point below and builds a live 3D map of the scene. Looking straight down, it reads the height and shape of each person passing through, and software on the sensor tracks them across a count line or within a zone.',
+     'how_extra': lidar_diagram(),
+     'good': ['Pinpoint entrance accuracy, up to 99.8%', 'Separates people standing close together', 'Ignores trolleys, bags and strollers by shape', 'Counts direction and live occupancy at once'],
+     'less': ['Needs an overhead mount at a set height', 'Each unit covers a doorway or defined zone', 'Best indoors or under cover'],
+     'specs': ['Time-of-flight infrared depth', 'Works in any light, captures no images', 'Single network cable (PoE)', 'Line, zone and occupancy counting'],
+     'uses_h2': 'Entrances, rooms and indoor zones.',
+     'uses': [('Building entrances', 'Accurate in and out counts at every door, the foundation for live occupancy.', '{R}places/office-towers/'),
+              ('Libraries', 'Entrance counts plus live occupancy in reading rooms and children\'s areas.', '{R}places/libraries/'),
+              ('Shopping centres', 'Footfall at every entrance, ready to combine with sales data.', '{R}places/shopping-centres/'),
+              ('Campuses', 'How lecture theatres, labs and study spaces are really used.', '{R}places/campuses/'),
+              ('Government buildings', 'Floor and building occupancy across a property portfolio.', '{R}places/government-buildings/'),
+              ('Stadium and venue gates', 'Entry rates by gate and live attendance against capacity.', '{R}places/stadiums-and-venues/')],
+     'install': [('Mounting', 'Overhead, looking straight down, at a height set during the site survey.'),
+                 ('Power and network', 'One network cable carries both power and data (PoE).'),
+                 ('Coverage', 'One unit per doorway or zone. Wide entrances and open areas use several units, combined into one count in the platform.'),
+                 ('Commissioning', 'Calibrated against a manual count on site, then monitored continuously so a quiet sensor is flagged early.')],
+     'privacy_h2': 'Depth, not images.',
+     'privacy': 'LiDAR measures distance, not colour or features. It sees people as moving 3D shapes, so there is nothing that could identify anyone, and it captures no images at all. Counting happens on the sensor and only anonymous numbers leave it.',
+     'faqs': [('How accurate is LiDAR people counting?', 'Up to 99.8% at entrances when the sensor is well placed and calibrated, validated against a manual count at your own site.'),
+              ('Does LiDAR work in the dark?', 'Yes. LiDAR brings its own infrared light, so it performs the same in bright sun or complete darkness.'),
+              ('Can LiDAR tell people from trolleys and prams?', 'Yes. It reads the height and shape of what passes below, so trolleys, bags and strollers are ignored and people walking close together are counted separately.'),
+              ('Does a LiDAR sensor capture images?', 'No. It measures distance only, so no images are captured, stored or sent.'),
+              ('Can LiDAR be used outdoors?', 'It is best indoors or under cover. For exposed outdoor sites we use weatherproof radar or AI cameras instead.')]},
+
+    {'slug': 'radar', 'name': 'Radar',
+     'title': 'Radar pedestrian, cyclist and vehicle counting | Place Performance',
+     'desc': 'How radar counting works: weatherproof mmWave sensors that count pedestrians, cyclists and vehicles with direction and speed, in any weather, on mains or battery and solar power.',
+     'service': 'Radar pedestrian, cyclist and vehicle counting',
+     'h1': 'Radar counting for the outdoors.',
+     'lead': 'Weatherproof mmWave radar that counts pedestrians, cyclists and vehicles with direction and speed, through rain, fog and darkness, and runs on battery and solar where there is no power.',
+     'visual': illus('park'),
+     'how_h2': 'Radio that reads movement.',
+     'how_lead': 'A millimetre-wave radar sends out high-frequency radio signals and listens for the echoes. From each echo it works out an object\'s distance and angle, and from the shift in frequency its speed and direction. It tracks many objects at once and sorts them into pedestrians, cyclists and vehicles by how they move, and adults from children by height. Radio passes straight through a sealed housing, so there is no exposed lens to fog, scratch or block.',
+     'how_extra': radar_diagram(),
+     'good': ['Outdoors and in any weather', 'People, cyclists and vehicles on one sensor', 'Range to about 10&nbsp;m for people, 20&nbsp;m for vehicles', 'Reads speed, direction and classification'],
+     'less': ['Lower detail than depth imaging', 'Very dense, slow crowds are harder', 'Classification by speed has edge cases'],
+     'specs': ['60&nbsp;GHz mmWave, tracks position and speed', 'IP65 to IP68, -25 to +65&deg;C', 'PoE, or battery and solar with 4G', 'Over 99% accuracy, captures no images'],
+     'uses_h2': 'Paths, streets, roads and remote sites.',
+     'uses': [('Shared paths and trails', 'Walkers and cyclists counted separately, with direction, day and night.', '{R}places/parks-and-foreshores/'),
+              ('Streets and laneways', 'Pedestrian activity by hour, day and season for place managers.', '{R}places/streets-and-laneways/'),
+              ('Roads and car parks', 'Vehicle volumes, direction and speed alongside people and bikes.', '{R}industries/parks-and-streets/'),
+              ('Events and temporary sites', 'Battery and solar units measure a festival or works period, then come out.', '{R}guides/people-counting-for-events/'),
+              ('Council open space', 'Evidence for grants, maintenance and active transport planning.', '{R}industries/councils/'),
+              ('Counting outdoors', 'How outdoor counting works and what affects accuracy.', '{R}guides/counting-people-outdoors/')],
+     'install': [('Mounting', 'Overhead, on a wall or on a pole, angled along the path or road.'),
+                 ('Power', 'A single network cable (PoE), or battery and solar where there is no mains power.'),
+                 ('Connectivity', 'Wired network, Wi-Fi or 4G, so remote sites report live.'),
+                 ('Coverage', 'About 10&nbsp;m for people and up to 20&nbsp;m for vehicles from one unit.'),
+                 ('Rating', 'Sealed housings rated IP65 to IP68 for sun, rain and dust, from -25 to +65&deg;C.'),
+                 ('Commissioning', 'Calibrated against a manual count on site, with device health monitored throughout.')],
+     'privacy_h2': 'Echoes, not images.',
+     'privacy': 'Radar reads radio echoes: position, speed and direction. It has no lens and captures no images, so nothing can identify a person. Counting happens on the sensor and only anonymous numbers leave it.',
+     'faqs': [('Can radar tell pedestrians from cyclists?', 'Yes. Radar classifies pedestrians, cyclists and vehicles by how fast and how they move, and adults from children by height.'),
+              ('Does radar work in rain, fog and darkness?', 'Yes. Radio is unaffected by light and weather, so radar keeps counting through rain, fog, glare and complete darkness.'),
+              ('Can radar run without mains power?', 'Yes. Battery and solar units with 4G need no power or network at the counting point, which suits trails, roadsides and events.'),
+              ('How accurate is radar counting?', 'Over 99% in typical outdoor conditions, validated against a manual count on site. Very dense, slow crowds are harder for radar than for depth sensing.'),
+              ('Does radar capture images?', 'No. It reads radio echoes only, so no images are captured, stored or sent.')]},
+
+    {'slug': 'ai-cameras', 'name': 'AI cameras',
+     'title': 'AI camera people and vehicle counting | Place Performance',
+     'desc': 'How AI camera counting works: deep-learning analytics on the camera count people and vehicles by type across wide areas, with faces and bodies masked and only counts sent, never video.',
+     'service': 'AI camera people and vehicle counting',
+     'h1': 'AI camera counting.',
+     'lead': 'For wide areas, long sightlines and mixed traffic. Deep-learning analytics on the camera count people and vehicles by type, and only the numbers reach the platform, never video.',
+     'visual': illus('street'),
+     'how_h2': 'Deep learning on the camera itself.',
+     'how_lead': 'A 5&nbsp;MP AI bullet camera on a wall or pole frames a whole plaza, street or entry. A motorised zoom lens is set remotely, and infrared keeps it counting after dark. The analytics run inside the camera, so the image never needs to leave it.',
+     'how_extra': '<ol class="steps-list reveal" style="max-width:760px;margin:0 auto">'
+                  '<li><b>Detect.</b> Deep learning picks out people and vehicles in the scene, tracking up to 50 at once.</li>'
+                  '<li><b>Classify.</b> Vehicles are sorted by type: bicycles, e-scooters, motorcycles, cars, buses and trucks.</li>'
+                  '<li><b>Count.</b> Count lines measure flow in each direction, up to four zones measure occupancy, and a heat map shows where people gather.</li>'
+                  '<li><b>Send the numbers.</b> Only counts, occupancy and alerts go to the platform. Faces and bodies are masked and no video is sent.</li></ol>',
+     'good': ['Wide areas and long sightlines from one mount', 'People and vehicles by type: bicycles, e-scooters, cars, buses and trucks', 'Count lines, up to four counting zones and heat maps per camera', 'Optional safety alerts for loitering, falls and unattended objects'],
+     'less': ['Works from a video image, so it needs privacy configuration', 'For the most privacy-sensitive spaces, LiDAR or radar is the better choice', 'Needs a wired network and PoE+ power, not battery or solar'],
+     'specs': ['5&nbsp;MP AI bullet camera, analytics on the camera', 'Motorised 2.7&ndash;13.5&nbsp;mm lens, infrared to 65&nbsp;m', 'IP67, IK10, NEMA 4X, -40 to +60&deg;C', 'Single network cable (PoE+), ONVIF and open API'],
+     'uses_h2': 'Plazas, streets, car parks and concourses.',
+     'uses': [('Plazas and town centres', 'A whole public space counted and heat-mapped from one pole.', '{R}industries/councils/'),
+              ('Streets and laneways', 'Pedestrians and vehicles by type along a whole street.', '{R}places/streets-and-laneways/'),
+              ('Car park entries and roads', 'Vehicle counts by type, from bikes and e-scooters to buses and trucks.', '{R}industries/parks-and-streets/'),
+              ('Concourses and forecourts', 'Zone occupancy and crowd heat maps at stadium and venue gates.', '{R}places/stadiums-and-venues/'),
+              ('Open-air precincts', 'Where shoppers gather across a mall or precinct.', '{R}industries/retail/'),
+              ('Beer gardens and outdoor areas', 'Zone counts against capacity where an overhead sensor will not fit.', '{R}industries/hospitality/')],
+     'install': [('Mounting', 'Wall or pole, angled over the area, with the zoom and focus set remotely.'),
+                 ('Power and network', 'One network cable (PoE+) for power and data, about 10&nbsp;W on average.'),
+                 ('Coverage', 'A whole plaza, street or car park entry, tens of metres from one pole.'),
+                 ('Rating', 'IP67 and IK10 against weather and vandalism, NEMA 4X against corrosion, -40 to +60&deg;C.'),
+                 ('Integration', 'ONVIF and an open API, so the camera feeds the platform directly.'),
+                 ('Commissioning', 'Count lines and zones drawn on site, then validated against a manual count.')],
+     'privacy_h2': 'Counts only, never video.',
+     'privacy': 'AI cameras are the second of our two options, with the same privacy settings on every camera: counts only, never video; faces and bodies masked automatically; and face attributes such as age and gender switched off. The analytics run on the camera, and only anonymous numbers reach Place Performance. For the most privacy-sensitive spaces, we use LiDAR or radar instead.',
+     'faqs': [('Do the AI cameras record or send video?', 'No. The cameras are configured for counting: the analytics run on the camera and only counts, occupancy and alerts reach the platform, never video.'),
+              ('Can the cameras identify people?', 'No. Faces and bodies are masked automatically, face attributes such as age and gender are switched off, and Place Performance does not use facial recognition.'),
+              ('Can it count vehicles by type?', 'Yes. The camera recognises bicycles, e-scooters, motorcycles, cars, buses and trucks, so mixed streets and car park entries can be broken down by mode.'),
+              ('Does it work at night?', 'Yes. Infrared illumination reaches up to 65&nbsp;m, so the camera keeps counting after dark.'),
+              ('How accurate is AI camera counting?', 'Accuracy depends on mounting height, angle and how busy the scene is, so every camera is validated against a manual count on site rather than quoted from a brochure.'),
+              ('When would you choose a camera over LiDAR or radar?', 'When a site is too wide, too exposed or too far away for an overhead sensor, or when you need vehicle types. For privacy-sensitive indoor spaces, LiDAR remains the better choice.')]},
+]
+for _t in TECH_PAGES:
+    tech_page(_t)
 
 # ---------------- FAQ hub ----------------
 ALL_GROUPS = [('General', HOME_FAQS), ('Platform &amp; hardware', PLATFORM_FAQS), ('Real time &amp; alerts', REALTIME_FAQS), ('AI &amp; forecasting', AI_FAQS),

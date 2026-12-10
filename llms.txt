@@ -39,6 +39,9 @@ Key facts:
 - [Talk to us](https://placeperformance.ai/talk-to-us/): Get in touch with the Place Performance team. Ask about people counting, privacy, hardware or pilots, or get pointed to a demo or a quote.
 - [About us](https://placeperformance.ai/about/): Place Performance is a joint venture between ITESA (place measurement and sensing) and Rayven (operational software and AI), delivering sensors, installation and an analytics platform across Australia.
 - [Sensors and cameras](https://placeperformance.ai/sensors/): The sensing technologies behind Place Performance: 3D LiDAR, radar, AI cameras and specialist sensors, chosen for each site, indoor or outdoor, permanent or temporary, and always anonymous.
+- [LiDAR people counting sensors](https://placeperformance.ai/sensors/lidar/): How LiDAR people counting works: overhead 3D sensors that count people by shape and height, up to 99.8% accurate at entrances and in zones, in any light and with no images captured.
+- [Radar pedestrian, cyclist and vehicle counting](https://placeperformance.ai/sensors/radar/): How radar counting works: weatherproof mmWave sensors that count pedestrians, cyclists and vehicles with direction and speed, in any weather, on mains or battery and solar power.
+- [AI camera people and vehicle counting](https://placeperformance.ai/sensors/ai-cameras/): How AI camera counting works: deep-learning analytics on the camera count people and vehicles by type across wide areas, with faces and bodies masked and only counts sent, never video.
 - [People counting & occupancy FAQ](https://placeperformance.ai/faq/): Answers to common questions about Place Performance: hardware, installation, privacy, real-time occupancy, alerts, forecasting, AI, plans and pricing.
 - [Campus space utilisation monitoring](https://placeperformance.ai/places/campuses/): Measure room and space utilisation across university campuses: occupancy vs bookings, live study space, peak periods and evidence for capital planning.
 - [Library people counting & occupancy](https://placeperformance.ai/places/libraries/): People counting for public, state and university libraries: visits, live zone occupancy, peak periods, dwell time, capacity alerts and visitation reports.
@@ -477,6 +480,54 @@ Of course. Ask about privacy, accuracy, hardware or how a pilot works, with no o
 
 ### What if I want pricing or a demo?
 For tailored pricing use Get a quote. To see the platform with data like yours, book a demo.
+
+### How accurate is LiDAR people counting?
+Up to 99.8% at entrances when the sensor is well placed and calibrated, validated against a manual count at your own site.
+
+### Does LiDAR work in the dark?
+Yes. LiDAR brings its own infrared light, so it performs the same in bright sun or complete darkness.
+
+### Can LiDAR tell people from trolleys and prams?
+Yes. It reads the height and shape of what passes below, so trolleys, bags and strollers are ignored and people walking close together are counted separately.
+
+### Does a LiDAR sensor capture images?
+No. It measures distance only, so no images are captured, stored or sent.
+
+### Can LiDAR be used outdoors?
+It is best indoors or under cover. For exposed outdoor sites we use weatherproof radar or AI cameras instead.
+
+### Can radar tell pedestrians from cyclists?
+Yes. Radar classifies pedestrians, cyclists and vehicles by how fast and how they move, and adults from children by height.
+
+### Does radar work in rain, fog and darkness?
+Yes. Radio is unaffected by light and weather, so radar keeps counting through rain, fog, glare and complete darkness.
+
+### Can radar run without mains power?
+Yes. Battery and solar units with 4G need no power or network at the counting point, which suits trails, roadsides and events.
+
+### How accurate is radar counting?
+Over 99% in typical outdoor conditions, validated against a manual count on site. Very dense, slow crowds are harder for radar than for depth sensing.
+
+### Does radar capture images?
+No. It reads radio echoes only, so no images are captured, stored or sent.
+
+### Do the AI cameras record or send video?
+No. The cameras are configured for counting: the analytics run on the camera and only counts, occupancy and alerts reach the platform, never video.
+
+### Can the cameras identify people?
+No. Faces and bodies are masked automatically, face attributes such as age and gender are switched off, and Place Performance does not use facial recognition.
+
+### Can it count vehicles by type?
+Yes. The camera recognises bicycles, e-scooters, motorcycles, cars, buses and trucks, so mixed streets and car park entries can be broken down by mode.
+
+### Does it work at night?
+Yes. Infrared illumination reaches up to 65 m, so the camera keeps counting after dark.
+
+### How accurate is AI camera counting?
+Accuracy depends on mounting height, angle and how busy the scene is, so every camera is validated against a manual count on site rather than quoted from a brochure.
+
+### When would you choose a camera over LiDAR or radar?
+When a site is too wide, too exposed or too far away for an overhead sensor, or when you need vehicle types. For privacy-sensitive indoor spaces, LiDAR remains the better choice.
 
 ### How do you measure space utilisation on a university campus?
 Sensors count how many people are in each room or zone throughout the day. Comparing measured occupancy with each room's capacity and its bookings shows true utilisation by room, building and time of week.
