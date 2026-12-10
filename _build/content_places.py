@@ -53,7 +53,7 @@ EXTRA_FAQS = {
     'parks-and-foreshores': [('Can it count cyclists separately from pedestrians?', 'Yes. Where needed, technology is selected that distinguishes cyclists from pedestrians and records their direction.'),
                              ('Can sensors be installed temporarily for a festival?', 'Yes. Temporary deployments are available for events and short studies, alongside permanent installations.')],
     'office-towers': [('Can it measure meeting room use?', 'Yes. Sensors in meeting rooms measure actual occupancy, which can be compared with bookings to identify rooms that are booked but empty or the wrong size.'),
-                      ('Does it track individual employees?', 'No. Counting is anonymous, with processing on the device and no images or personal information collected.')],
+                      ('Does it track individual employees?', 'Not with our LiDAR and radar sensors, which count anonymously on the device with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.')],
     'government-buildings': [('Can it support evacuation and emergency management?', 'Live occupancy shows how many people are in each building and floor at any moment, supporting capacity limits and emergency management.'),
                              ('Can reports go to executives automatically?', 'Yes. Scheduled reports and board packs summarise attendance, utilisation and trends without manual data gathering.')],
     'exhibitions': [('Can exhibitors see their own stand data?', 'Yes. A zone can be reported per stand or exhibitor, so each can see the footfall and dwell their space attracted.'),
@@ -108,7 +108,7 @@ place_page('campuses', 'Space utilisation for university campuses.',
     R('universities', 'Universities', 'How universities use the platform'), R('libraries', 'Libraries', 'Zone occupancy in reading rooms'), R('offices', 'Office towers', 'Floor and desk utilisation')],
    [('How do you measure space utilisation on a university campus?', 'Sensors count how many people are in each room or zone throughout the day. Comparing measured occupancy with each room\'s capacity and its bookings shows true utilisation by room, building and time of week.'),
     ('Can students see which study spaces are free?', 'Yes. Live occupancy can be shown on floorplans so students and staff can see which study rooms and library areas have space right now.'),
-    ('Does campus people counting identify students?', 'No. Counting is processed on the device and only anonymous numbers are sent, with no images or personal information collected.'),
+    ('Does campus people counting identify students?', 'Not with our LiDAR and radar sensors: counting is processed on the device and only anonymous numbers are sent, with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.'),
     ('Can utilisation data support capital planning?', 'Yes. Trends and forecasts show whether more space is genuinely needed or existing space could be used better, before committing to new buildings.')],
    'Campus space utilisation monitoring')
 
@@ -134,7 +134,7 @@ place_page('libraries', 'People counting and live occupancy for libraries.',
     R('councils', 'Councils &amp; civic', 'How councils use people counting'), R('campuses', 'Campuses', 'Study space utilisation'), R('govbuildings', 'Government', 'Public-facing buildings')],
    [('How do libraries count visitors?', 'LiDAR counters at each entrance count people in and out, with additional sensors over key zones measuring live occupancy in areas such as reading rooms and children\'s spaces.'),
     ('Can a library see how full each area is right now?', 'Yes. Each zone is drawn on a floorplan and shows its live headcount, coloured by how full it is, with alerts before limits are reached.'),
-    ('Is library people counting anonymous?', 'Yes. Processing happens on the device and no images or personal information are collected, only anonymous counts.'),
+    ('Is library people counting anonymous?', 'Yes, with our LiDAR and radar sensors. Processing happens on the device and no images or personal information are collected, only anonymous counts. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.'),
     ('Can visitation data be used for funding reports?', 'Yes. Scheduled reports provide consistent, independent visitation numbers for annual reports, grant applications and briefings.')],
    'Library people counting')
 
@@ -158,7 +158,7 @@ place_page('shopping-centres', 'Footfall analytics for shopping centres.',
    [('How is footfall measured in a shopping centre?', 'LiDAR counters above each entrance count people in and out, and sensors in key zones measure occupancy and movement through the centre.'),
     ('Can footfall be linked to sales?', 'Yes. Point-of-sale integrations combine visits with sales to calculate conversion and sales per visitor by zone.'),
     ('Can it monitor food court queues?', 'Yes. Queue sensors measure queue length and wait time, with alerts when service targets are at risk.'),
-    ('Does footfall counting identify shoppers?', 'No. Counting is anonymous and processed on the device, with no images or personal information collected.')],
+    ('Does footfall counting identify shoppers?', 'Not with our LiDAR and radar sensors, which count anonymously on the device with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.')],
    'Shopping centre footfall analytics')
 
 place_page('stadiums-and-venues', 'Crowd capacity monitoring for stadiums and venues.',
@@ -183,9 +183,9 @@ place_page('stadiums-and-venues', 'Crowd capacity monitoring for stadiums and ve
     R('councils', 'Councils &amp; civic', 'How councils manage event crowds'), R('foreshores', 'Parks &amp; foreshores', 'Outdoor event spaces'), R('shopping', 'Shopping centres', 'Peak crowd management')],
    [('How do venues monitor crowd capacity in real time?', 'Counters at each gate measure people entering and leaving, giving a live attendance figure. Zone sensors compare occupancy in each area with its limit and raise alerts before limits are reached.'),
     ('Can counting be set up for a one-off event?', 'Yes. Temporary deployments are available for festivals and single events, as well as permanent systems for venues.'),
-    ('Can it cover concourses and forecourts?', 'Yes. AI cameras on walls or poles cover wide concourses, forecourts and gate plazas, counting people in zones, showing where crowds gather with heat maps, and alerting staff to crowding or unattended items. Analytics run on the camera and only counts and alerts reach the platform.'),
+    ('Can it cover concourses and forecourts?', 'Yes. AI cameras on walls or poles cover wide concourses, forecourts and gate plazas, counting people in zones, showing where crowds gather with heat maps, and alerting staff to crowding or unattended items. Video is available if you choose to switch it on.'),
     ('Who receives capacity alerts?', 'Alerts can go to individuals or teams by SMS, Microsoft Teams, email or in-app, with escalation if an alert is not acknowledged.'),
-    ('Is venue crowd counting anonymous?', 'Yes. Processing happens on the device and only anonymous counts are sent.')],
+    ('Is venue crowd counting anonymous?', 'With our LiDAR and radar sensors, yes: processing happens on the device and only anonymous counts are sent. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.')],
    'Crowd capacity monitoring')
 
 place_page('exhibitions', 'People counting for exhibitions, trade shows and pop-ups.',
@@ -210,7 +210,7 @@ place_page('exhibitions', 'People counting for exhibitions, trade shows and pop-
    [('Can you count a one-off show or a touring pop-up?', 'Yes. Temporary deployments use battery and solar sensors with 4G, installed for a single show or moved between venues on a tour, with no mains power or wiring needed.'),
     ('What can we measure at an exhibition?', 'Live attendance and entry rate at the doors, plus footfall and dwell at individual stands, feature areas and activations, with peak times and day-by-day comparisons.'),
     ('How quickly can it be set up on site?', 'Temporary sensors go in within hours, are tested against the floor plan, and are removed after the event.'),
-    ('Is it anonymous?', 'Yes. Counting is anonymous, processed on the device, with no images or personal information collected.')],
+    ('Is it anonymous?', 'With our LiDAR and radar sensors, yes: counting is processed on the device, with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.')],
    'People counting for exhibitions and events')
 
 place_page('streets-and-laneways', 'Pedestrian counting for streets and laneways.',
@@ -235,7 +235,7 @@ place_page('streets-and-laneways', 'Pedestrian counting for streets and laneways
     R('parks', 'Parks, trails &amp; streets', 'Pedestrian, cyclist and vehicle counting'), R('shopping', 'Shopping centres', 'Footfall inside the centre'), R('foreshores', 'Parks &amp; foreshores', 'Visitation outdoors')],
    [('How are pedestrians counted on a street?', 'Sensors mounted on poles, awnings or facades count pedestrians passing a point and their direction, using technology chosen for each location, such as radar for a footpath or an AI camera to cover a whole street or laneway.'),
     ('Can it measure the impact of an event or streetscape project?', 'Yes. Comparing activity during an event, or before and after a project, with normal patterns shows the change it created.'),
-    ('Does street counting record images of people?', 'No images are recorded or sent. Radar and LiDAR capture no images at all, and where an AI camera is used, the analytics run on the camera, faces and bodies are masked, and only anonymous counts are transmitted.'),
+    ('Does street counting record images of people?', 'Not with our radar and LiDAR sensors, which capture no images at all. Where an AI camera is used, video is a feature you choose: it can stay off, with faces and bodies masked and only counts sent, or be switched on.'),
     ('Can it count cyclists and vehicles too?', 'Yes. Cyclist and vehicle counting can be added at locations where it is needed, and an AI camera can break vehicles down by type, from bicycles and e-scooters to cars, buses and trucks.')],
    'Pedestrian counting')
 
@@ -262,7 +262,7 @@ place_page('parks-and-foreshores', 'Visitation counting for parks and foreshores
    [('How do you count visitors in a park?', 'Sensors at entries, paths and key points count pedestrians and cyclists and their direction, using technology selected for each outdoor location. Large lawns, plazas and foreshore promenades can be covered by an AI camera on a pole, which counts zones and shows where people gather with a heat map.'),
     ('Can park counters run without mains power?', 'Power and connectivity are assessed for each site, and the technology is chosen to suit what is available, including remote locations.'),
     ('Can it measure the effect of a new facility?', 'Yes. Measuring before and after a new path, playground or facility shows how visitation changed.'),
-    ('Is park visitation counting anonymous?', 'Yes. Only anonymous counts are collected, with processing on the device.')],
+    ('Is park visitation counting anonymous?', 'With our LiDAR and radar sensors, yes: only anonymous counts are collected, with processing on the device. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.')],
    'Park and foreshore visitation counting')
 
 place_page('office-towers', 'Floor and amenity utilisation for office towers.',
@@ -307,7 +307,7 @@ place_page('government-buildings', 'Occupancy monitoring for government building
     R('government', 'Government', 'Right-size the portfolio'), R('offices', 'Office towers', 'Hybrid attendance'), R('libraries', 'Libraries', 'Public buildings')],
    [('How can agencies measure office utilisation?', 'Sensors measure occupancy on every floor over time, showing average and peak utilisation by day and identifying under-used space.'),
     ('Can it monitor service centre queues?', 'Yes. Queue sensors measure queue length and wait time against service targets, with alerts when targets are at risk.'),
-    ('Is the data anonymous?', 'Yes. Counting is processed on the device and no images or personal information are collected.'),
+    ('Is the data anonymous?', 'With our LiDAR and radar sensors, yes: counting is processed on the device and no images or personal information are collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.'),
     ('Where is the data hosted?', 'Hosting arrangements can be discussed to meet your agency\'s data and security requirements.')],
    'Government building occupancy monitoring')
 

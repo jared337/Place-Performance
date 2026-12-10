@@ -345,7 +345,7 @@ HOME_FAQS = [
     ('What is Place Performance?', 'Place Performance is an end-to-end people counting and place analytics service. It combines privacy-safe sensors, professional installation, a real-time analytics platform and AI insights so any organisation that runs buildings, venues or public spaces can see how their places are used and plan with evidence.'),
     ('What does Place Performance measure?', 'It measures visitor counts, entries and exits, live occupancy against capacity, peak periods, dwell time, repeat visitation, movement between zones and, outdoors, pedestrians, cyclists and vehicles. Metrics roll up from a single room to a whole portfolio of sites.'),
     ('Is the hardware included?', 'Yes. The sensors, whether LiDAR and radar or AI cameras, are selected for each environment, then designed, supplied, installed, commissioned and supported by Place Performance in Australia, so you deal with one partner from sensor to insight.'),
-    ('Does it identify people?', 'No. Counting happens on the device and data is masked at source, so only anonymous numbers leave the site. LiDAR and radar sensors capture no images at all, and AI cameras send counts only, never video, with faces and bodies masked and face attributes switched off. The approach is to measure the place, not the person. See <a href="{R}privacy-by-design/">Privacy by design</a>.'),
+    ('Does it identify people?', 'Not with our LiDAR and radar sensors: they capture no images at all and only anonymous numbers leave the site. AI cameras are the second option, and you choose their features, from counting-only with faces and bodies masked to video, face detection and demographics. Place Performance never uses facial recognition. See <a href="{R}privacy-by-design/">Privacy by design</a>.'),
     ('Who is it for?', 'It is built for local councils, universities and TAFEs, state and federal government agencies, commercial property owners, shopping centres and precinct managers, and anyone responsible for libraries, civic centres, venues, parks, trails or streets.'),
     ('How quickly can we get started?', 'Most organisations start with a pilot at one site. After a site survey and sensor plan, a pilot is typically live in weeks rather than months, and you can add sites and capability levels as you grow.'),
 ]
@@ -796,7 +796,7 @@ platform_body = (
     <div class="pipeline reveal">
       <div class="pipe-step"><div class="pipe-ico"><svg viewBox="0 0 24 24"><path d="M4 7h11l3-3v16l-3-3H4z"/><circle cx="9" cy="12" r="2.5"/></svg></div><h3>1. Sensors</h3><p>LiDAR counters at entrances, in spaces and across open areas, plus radar and AI cameras for cyclists, vehicles and wide outdoor areas.</p></div>
       <div class="pipe-flow"><span></span><span></span><span></span></div>
-      <div class="pipe-step"><div class="pipe-ico"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div><h3>2. Edge processing</h3><p>Counting happens on the device and data is masked at source. Only anonymous counts are sent onward.</p></div>
+      <div class="pipe-step"><div class="pipe-ico"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div><h3>2. Edge processing</h3><p>Counting happens on the device. Sensors send only anonymous counts; AI cameras send counts, alerts and, if you choose, video.</p></div>
       <div class="pipe-flow"><span></span><span></span><span></span></div>
       <div class="pipe-step"><div class="pipe-ico"><svg viewBox="0 0 24 24"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18z"/></svg></div><h3>3. Analytics platform</h3><p>Live occupancy, floorplans, trends, benchmarking, alerts and reports across every site, space and zone.</p></div>
       <div class="pipe-flow"><span></span><span></span><span></span></div>
@@ -819,7 +819,7 @@ platform_body = (
                        '<ol class="steps-list"><li><b>Assess.</b> What do you need to understand, and where? Entrances, floors, rooms, paths, roads or open spaces.</li><li><b>Select.</b> LiDAR counters for entrances, open areas and crowds, radar for paths and roads, and AI cameras for wide outdoor areas and vehicle types.</li><li><b>Install and commission.</b> Designed, supplied, installed and calibrated by our Australian team, permanent or temporary.</li><li><b>Support.</b> Every device reports a heartbeat. Local experts keep the system accurate and expand it as your needs change.</li></ol>'))) +
     section(head('One service', 'Proven hardware, local expertise and an intelligent platform, delivered together.') + '''
     <div class="pillar-grid reveal">
-      <div class="partner"><span class="partner-role">Proven hardware</span><h4>Sensors and AI cameras</h4><p>Commercial-grade LiDAR counters, plus radar and AI cameras for cyclists, vehicles and wide outdoor spaces, all counting on the device with no personal data collected.</p><a class="link-arrow" href="{R}privacy-by-design/">How counting stays anonymous</a></div>
+      <div class="partner"><span class="partner-role">Proven hardware</span><h4>Sensors and AI cameras</h4><p>Commercial-grade LiDAR counters, plus radar and AI cameras for cyclists, vehicles and wide outdoor spaces, all counting on the device. Sensors collect no personal data, and on cameras you choose the features.</p><a class="link-arrow" href="{R}privacy-by-design/">How privacy works</a></div>
       <div class="partner"><span class="partner-role">Local expertise</span><h4>Australian team</h4><p>We survey, design, install, calibrate and support every deployment, from the first site visit to ongoing maintenance and expansion.</p><a class="link-arrow" href="{R}platform/">How we deliver</a></div>
       <div class="partner"><span class="partner-role">Intelligent platform</span><h4>Place Performance</h4><p>Real-time dashboards, live floorplans, alerts, reporting, forecasting and AI insights across every site, space and zone.</p><a class="link-arrow" href="{R}real-time/">See it in real time</a></div>
     </div>''', 'sec-tint') +
@@ -1054,9 +1054,9 @@ solution('councils', 'Councils &amp; civic', 'People counting and crowd capacity
          [('How do councils use people counting?', 'Councils use people counting to manage crowd capacity and safety in libraries, civic centres and events, to set opening hours and staffing around real demand, to monitor service-desk queues, and to report visitation as evidence for funding and planning.'),
           ('Can it monitor crowd capacity at events?', 'Yes. Temporary sensors can be deployed for events to track attendance and live crowd numbers at entrances and zones, with alerts to staff before venue limits are reached.'),
           ('Does it work for public libraries?', 'Yes. Libraries are one of the most common uses: visitor counts, occupancy by area such as reading rooms and children\'s areas, peak periods, dwell time and study-room utilisation.'),
-          ('Is people counting in public spaces privacy compliant?', 'Counting is anonymous. Processing happens on the device and data is masked at source, so no images or personal information are stored or transmitted, which supports councils\' privacy obligations.'),
+          ('Is people counting in public spaces privacy compliant?', 'With our LiDAR and radar sensors, counting is anonymous: processing happens on the device and no images or personal information are stored or transmitted, which supports councils\' privacy obligations. Where AI cameras are used, the features you choose determine what is collected.'),
           ('Can it count cyclists and pedestrians on shared paths?', 'Yes. Place Performance measures pedestrian and cyclist volumes and direction on shared paths, trails and in parks, so active-transport use can be tracked over time.'),
-          ('Can you cover a whole plaza or town centre from one point?', 'Yes. An AI camera on a pole can frame a plaza, mall or town-centre street, counting people across lines and in up to four zones and showing where crowds gather with a heat map. It can also alert staff to loitering or unattended items. Analytics run on the camera and only counts and alerts reach the platform.'),
+          ('Can you cover a whole plaza or town centre from one point?', 'Yes. An AI camera on a pole can frame a plaza, mall or town-centre street, counting people across lines and in up to four zones and showing where crowds gather with a heat map. It can also alert staff to intrusion after hours, loitering or unattended items, and provide video where you choose to switch it on.'),
           ('Can the data support grant applications?', 'Yes. Automated visitation reports provide consistent, independent evidence of how facilities are used, which is useful for grant applications, annual reports and council briefings.')],
          'People counting, crowd capacity monitoring and visitation reporting for councils: libraries, civic centres, events, service desks, shared paths and parks.', 'People counting for local councils', 'Local government')
 
@@ -1076,7 +1076,7 @@ solution('universities', 'Universities', 'Space utilisation analytics for univer
          [('How do universities measure space utilisation?', 'Sensors count how many people are in each room or zone throughout the day. Comparing actual occupancy with capacity and bookings shows true utilisation by room, building and time of week.'),
           ('Can it compare bookings with actual use?', 'Yes. Measured occupancy can be compared with timetabled or booked use to identify rooms that are booked but empty and classes that need larger or smaller rooms.'),
           ('Can students see free study spaces?', 'Yes. Live occupancy can be shown on floorplans so students and staff can see which study rooms and library areas have space right now.'),
-          ('Does it identify individual students?', 'No. Counting is anonymous, with processing on the device and no images or personal information collected.'),
+          ('Does it identify individual students?', 'Not with our LiDAR and radar sensors, which count anonymously on the device with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.'),
           ('Can it support capital planning decisions?', 'Yes. Utilisation trends and demand forecasts show whether more space is really needed or existing space can be used better, before committing to new buildings.')],
          'Space utilisation analytics for universities: measure lecture theatre, library and study space use, compare bookings with real occupancy and plan on evidence.', 'Space utilisation analytics for universities', 'Higher education')
 
@@ -1095,7 +1095,7 @@ solution('government', 'Government', 'Office occupancy analytics for government 
           ('Report transparently, automatically.', 'Scheduled reports and board packs summarise attendance, utilisation and trends for executives and ministers without manual data gathering.')],
          [('How can government agencies right-size office space?', 'By measuring actual occupancy on every floor over time, agencies can see average and peak utilisation by day, identify consistently under-used floors and buildings, and consolidate based on evidence rather than headcount or bookings.'),
           ('Can it measure hybrid work attendance?', 'Yes. Occupancy by floor and day of the week shows hybrid attendance patterns, such as low use on Mondays and Fridays, without tracking individuals.'),
-          ('Is the data anonymous?', 'Yes. Sensors count people without identifying them, with processing on the device and no images or personal information collected.'),
+          ('Is the data anonymous?', 'With our LiDAR and radar sensors, yes: they count people without identifying them, with processing on the device and no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.'),
           ('Can it support evacuation and safety requirements?', 'Live occupancy shows how many people are in each building and floor at any moment, supporting capacity limits and emergency management at public-facing sites.'),
           ('Where is the data hosted?', 'Hosting arrangements can be discussed to meet your agency\'s data and security requirements. Contact us with your requirements.')],
          'Office occupancy analytics for government: right-size property portfolios, understand hybrid attendance, monitor capacity and report transparently.', 'Office occupancy analytics for government', 'Government agencies')
@@ -1136,9 +1136,9 @@ solution('retail', 'Retail &amp; precincts', 'Footfall analytics for shopping ce
          [('How do shopping centres use footfall data?', 'Shopping centres use footfall data to understand visitation by entrance, zone and time, measure conversion with sales data, rank zones and tenants, staff for peaks, and evaluate the impact of events and campaigns.'),
           ('Can footfall be combined with sales data?', 'Yes. Point-of-sale integrations combine visitation with sales to calculate conversion and sales per visitor by site and zone.'),
           ('Can it measure queue wait times?', 'Yes. Queue sensors at service desks and food courts measure queue length and wait time against your targets, with alerts when targets are at risk.'),
-          ('Does it identify shoppers?', 'No. Counting is anonymous, with processing on the device and no images or personal information collected.'),
+          ('Does it identify shoppers?', 'Not with our LiDAR and radar sensors, which count anonymously on the device with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.'),
           ('Can it measure the impact of a promotion or event?', 'Yes. Comparing footfall, dwell and conversion during a campaign with the expected baseline shows the uplift it created.'),
-          ('Can it show where people gather in an open precinct?', 'Yes. Zone counting shows how many people use each area, and in open-air precincts and malls an AI camera can add a heat map of where people concentrate, with analytics running on the camera and only the numbers leaving it.')],
+          ('Can it show where people gather in an open precinct?', 'Yes. Zone counting shows how many people use each area, and in open-air precincts and malls an AI camera can add a heat map of where people concentrate and, if you choose, shopper demographics such as estimated age and gender.')],
          'Footfall analytics for shopping centres and precincts: visitation by entrance and zone, conversion with POS data, peak staffing and queue monitoring.', 'Footfall analytics for retail and precincts', 'Shopping centres and precinct managers')
 
 solution('marketing', 'Marketing', 'Zone analytics for marketing teams.',
@@ -1158,7 +1158,7 @@ solution('marketing', 'Marketing', 'Zone analytics for marketing teams.',
           ('Can it measure a specific display or activation?', 'Yes. A zone can be drawn around any display, aisle, pop-up or activation to measure footfall, dwell time and the share of passers-by who stop, with heat maps showing where attention concentrates.'),
           ('Can it show whether a campaign worked?', 'Yes. Comparing footfall and dwell in a zone before, during and after a campaign shows the uplift it created, and the same display can be compared across stores and regions.'),
           ('Does it combine with sales data?', 'Yes. Where point-of-sale data is available, zone footfall and dwell can be combined with sales to estimate conversion and sales per visitor for a display or area.'),
-          ('Does it identify shoppers?', 'No. Counting is anonymous, with processing on the device and no images or personal information collected.')],
+          ('Does it identify shoppers?', 'Not with our LiDAR and radar sensors, which count anonymously on the device with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.')],
          'Footfall and zone analytics for marketing teams: measure display, activation and campaign performance with zone footfall, dwell time, heat maps and before-and-after uplift.', 'Footfall and zone analytics for marketing', 'Retail and brand marketing teams')
 
 solution('hospitality', 'Hospitality', 'Footfall and occupancy analytics for hospitality venues.',
@@ -1177,9 +1177,9 @@ solution('hospitality', 'Hospitality', 'Footfall and occupancy analytics for hos
          [('How do hospitality venues use people-counting data?', 'Venues use it to see how many guests arrive by entrance and hour, how long they stay in each zone, how busy they are against capacity, and where queues build, so they can staff for peaks, protect the guest experience and compare performance across sites.'),
           ('Can it monitor capacity for licensing and safety?', 'Yes. Live occupancy is tracked against your licensed or safe capacity for each space, with alerts as you approach the limit and a history you can report on.'),
           ('Can it measure queues and wait times?', 'Yes. Sensors at entrances, bars and service points measure queue length and wait time against your targets, with alerts when a target is at risk.'),
-          ('Does it identify guests?', 'No. Counting is anonymous, with processing on the device and no images or personal information collected.'),
+          ('Does it identify guests?', 'Not with our LiDAR and radar sensors, which count anonymously on the device with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.'),
           ('Can it compare multiple venues?', 'Yes. Footfall, dwell, occupancy and peaks can be compared across venues, formats and regions from one place.'),
-          ('Can it count an outdoor area or beer garden?', 'Yes. Where an outdoor area is too open for an overhead sensor, an AI camera on a wall or pole counts people in up to four zones against your capacity, with analytics running on the camera and only the numbers leaving it.')],
+          ('Can it count an outdoor area or beer garden?', 'Yes. Where an outdoor area is too open for an overhead sensor, an AI camera on a wall or pole counts people in up to four zones against your capacity, and can alert staff to a fall or violent behaviour if you switch those features on.')],
          'Footfall and occupancy analytics for hospitality: match staffing to real covers, monitor capacity for licensing and safety, cut queues, and compare dwell and peaks across venues.', 'Footfall and occupancy analytics for hospitality', 'Hotels, restaurants, bars and venues')
 
 solution('parks-and-streets', 'Parks, trails &amp; streets', 'Pedestrian, cyclist and vehicle counting for public spaces.',
@@ -1206,42 +1206,42 @@ solution('parks-and-streets', 'Parks, trails &amp; streets', 'Pedestrian, cyclis
 # ---------------- Privacy ----------------
 # The two sensing options and their privacy commitments, shown on the privacy and sensors pages.
 TWO_OPTIONS = (
-    head('Two options', 'Choose the sensing, keep the privacy.',
-         'Every site uses one of two options. Either way, counting happens on the device and only anonymous numbers reach Place Performance.') +
+    head('Two options', 'Choose your sensing, and your level of privacy.',
+         'Every site uses one of two options. Our sensors keep counting fully anonymous. AI cameras add video and advanced analytics, and you choose which of their features are switched on.') +
     '<div class="fgrid fgrid-2 reveal">'
-    '<div class="fcard"><h4>Option 1: LiDAR and radar sensors</h4><p>Our standard sensors, for entrances, zones, paths and roads.</p>'
+    '<div class="fcard"><h4>Option 1: LiDAR and radar sensors</h4><p>The privacy-first option, for entrances, zones, paths and roads.</p>'
     '<ul class="hw-spec"><li>3D depth or radar signatures only, no images at all</li><li>Counting on the device</li><li>Only anonymous counts leave the site</li><li>The best fit for privacy-sensitive spaces</li></ul></div>'
-    '<div class="fcard"><h4>Option 2: AI cameras</h4><p>For wide areas, long sightlines and vehicle types, with privacy settings fixed on every camera.</p>'
-    '<ul class="hw-spec"><li>Counts only, never video</li><li>Faces and bodies masked automatically</li><li>Face attributes such as age and gender switched off</li><li>Analytics run on the camera itself</li></ul></div>'
+    '<div class="fcard"><h4>Option 2: AI cameras</h4><p>The full-capability option, for wide areas, security and safety, set up to suit each site.</p>'
+    '<ul class="hw-spec"><li>Counting, heat maps and vehicle types</li><li>Live video and recording, to your own systems or the platform</li><li>Face detection with age and gender estimates, plus person and vehicle attributes</li><li>Safety and security alerts, from intrusion and loitering to falls and PPE</li><li>You choose each feature, from counting-only with faces masked to everything on</li></ul></div>'
     '</div>'
 )
 
 privacy_body = (
-    page_hero('Privacy by design', 'Measure the place, not the person.',
-              'Place Performance is built to understand how places are used without identifying who is there. Counting happens on the device, data is masked at source, and only anonymous numbers leave the site.',
+    page_hero('Privacy by design', 'Privacy at the level you choose.',
+              'With our LiDAR and radar sensors, Place Performance measures how places are used without identifying who is there: counting happens on the device and only anonymous numbers leave the site. Where you need more, AI cameras let you choose your own level of privacy, feature by feature.',
               PRIVACY_VIS, [('Home', '{R}'), ('Privacy by design', None)]) +
     section(head('Principles', 'How privacy is built in.') + cards([
-        ('Edge processing', 'Counting runs on the sensor or camera itself. Video is not streamed to or stored by the platform.'),
-        ('Masked at source', 'Data is anonymised on the device before anything is sent.'),
-        ('No personal information', 'No faces, names or identities are collected, only counts, occupancy and movement.'),
+        ('Edge processing', 'Counting runs on the sensor or camera itself, so analytics never depend on streaming video.'),
+        ('Anonymous sensors', 'LiDAR and radar capture no images at all. Data is anonymised on the device and only counts, occupancy and movement are sent.'),
+        ('Camera features you control', 'On AI cameras, video, face detection and attributes are switched on only if you choose them, and privacy masking can blur faces and bodies.'),
         ('Minimal collection', 'The technology is chosen for the question, so only the data you need is measured.'),
         ('Role-based access', 'Users see only the sites and features their role allows, with single sign-on support.'),
         ('Audit trail', 'Administrative actions are logged for traceability and accountability.'),
     ])) +
-    section(split(shot('device', 'Device record showing privacy mode on'), copy('Device level', 'Privacy settings you can verify.', 'Every device record shows its privacy mode and configuration. Demographic estimates are optional, anonymised and only used where hardware supports them and you choose to enable them.')), 'sec-tint') +
+    section(split(shot('device', 'Device record showing privacy mode on'), copy('Device level', 'Privacy settings you can verify.', 'Every device record shows its privacy mode and configuration, so you can see exactly which features are switched on at each site and change them as your needs change.')), 'sec-tint') +
     section(TWO_OPTIONS)
 )
 PRIVACY_FAQS = [
-    ('Do the sensors record video?', 'No video is streamed to or stored by the platform. LiDAR and radar sensors never capture images at all. Every device, including our AI cameras, processes what it detects on the device and sends only anonymous counts and occupancy numbers.'),
-    ('Do you use cameras?', 'AI cameras are the second of our two options, used only where a camera is the best tool for the site, such as a wide outdoor area or a street with mixed people and vehicle traffic, and only with your agreement. Our AI cameras are configured for counting: the analytics run on the camera, faces and bodies are masked automatically, identifying features such as face attributes are switched off, and only numbers reach the platform. For privacy-sensitive spaces we use LiDAR or radar, which capture no images.'),
-    ('Can people be identified?', 'No. Data is masked at source and no personal information such as faces or names is collected. The system measures how places are used, not who uses them.'),
-    ('Does Place Performance use facial recognition?', 'No. Place Performance does not use facial recognition and does not identify individuals.'),
-    ('What data is collected?', 'Counts of people entering and leaving, occupancy, dwell time, movement between zones and, where enabled and supported, anonymous demographic estimates. Outdoors it can also count cyclists and vehicles.'),
+    ('Do the sensors record video?', 'No. LiDAR and radar sensors never capture images at all and send only anonymous counts and occupancy numbers. AI cameras can stream and record video if you choose to switch it on, either to your own systems or to the Place Performance platform.'),
+    ('Do you use cameras?', 'Yes, as the second of our two options. AI cameras suit wide outdoor areas, streets with mixed people and vehicle traffic, and sites that also need security, safety or demographic insight. The features on each camera are agreed with you when we scope the site, from counting-only with faces and bodies masked to the full set, including video, face detection and alerts. For privacy-sensitive spaces, our LiDAR and radar sensors capture no images at all.'),
+    ('Can people be identified?', 'Not with our sensors: LiDAR and radar collect no images or personal information. With AI cameras it depends on the features you choose. Video, face snapshots and person attributes can be switched on, or left off with faces and bodies masked.'),
+    ('Does Place Performance use facial recognition?', 'No. Place Performance does not use facial recognition. Where you enable it, AI cameras can detect faces and estimate attributes such as age and gender, but they do not match faces to identities.'),
+    ('What data is collected?', 'With sensors: counts of people entering and leaving, occupancy, dwell time, movement between zones, and cyclists and vehicles outdoors. With AI cameras you can add heat maps, vehicle types, demographic estimates, person and vehicle attributes, video, and safety and security alerts, depending on the features you choose.'),
     ('Who can access the data?', 'Only users in your organisation with an assigned role. Access can be limited to specific sites, single sign-on can be enforced, and administrative actions are recorded in an audit log.'),
-    ('Does it support Australian privacy obligations?', 'Anonymous, edge-processed counting with minimal data collection is designed to support organisations\' obligations under Australian privacy law. Contact us for documentation to support your privacy impact assessment.'),
+    ('Does it support Australian privacy obligations?', 'Our LiDAR and radar sensors provide anonymous, edge-processed counting with minimal data collection, designed to support organisations\' obligations under Australian privacy law. With AI cameras, the features you enable determine what is collected. Contact us for documentation to support your privacy impact assessment.'),
 ]
 page('privacy-by-design', 'Privacy-safe people counting | Place Performance',
-     'How Place Performance counts people anonymously: edge processing, data masked at source, no video stored, no facial recognition and role-based access.',
+     'How Place Performance handles privacy: anonymous, edge-processed counting with LiDAR and radar sensors, or AI cameras with the features and level of privacy you choose. No facial recognition, with role-based access.',
      privacy_body, PRIVACY_FAQS, [('Home', ''), ('Privacy by design', 'privacy-by-design/')])
 
 # ---------------- Contact ----------------
@@ -1358,38 +1358,40 @@ page('about', 'About us | Place Performance',
 
 # ---------------- Hardware ----------------
 hardware_body = (
-    page_hero('Sensors &amp; cameras', 'The right sensor for every place.',
-        'Place Performance is technology-agnostic. No single sensor is best everywhere, so we choose the right one for each site: indoor or outdoor, a single doorway or an open crowd, a permanent install or a one-off event. Whatever we use, the counts are accurate and anonymous, and we design, supply, install and support it all.',
-        '<div class="shot-card"><img src="{R}assets/hardware/sensor-3d.jpg" alt="A 3D people-counting sensor"></div>', [('Home', '{R}'), ('Platform', '{R}platform/'), ('Sensors &amp; cameras', None)], ctas=False) +
-    section(head('3D LiDAR &amp; depth', 'Light that measures distance.',
+    page_hero('Sensors &amp; cameras', 'Sensors and cameras for every place.',
+        'Choose from two options. Our LiDAR and radar sensors are the privacy-first choice: they count anonymously and capture no images. Our AI cameras are the full-capability choice: counting plus video, demographics and safety and security alerts, with the features you choose. We match the right mix to each site, then supply, install and support it all.',
+        '<div class="shot-card"><img src="{R}assets/hardware/sensor-3d.jpg" alt="A people-counting sensor"></div>', [('Home', '{R}'), ('Platform', '{R}platform/'), ('Sensors &amp; cameras', None)], ctas=False) +
+    section(TWO_OPTIONS +
+        '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}privacy-by-design/">How privacy works</a></p>') +
+    section(head('Option 1: sensors &middot; 3D LiDAR', 'Light that measures distance.',
         'A 3D depth sensor sits above the space and sends out rapid pulses of infrared light. By timing how long each pulse takes to bounce back, it measures the exact distance to every point below it and builds a live 3D map of the scene. Looking straight down, it reads the height and shape of each person passing through, and on-device software tracks them across a count line or within a zone. Because it measures distance, not colour or features, there is nothing to identify, and it performs the same in bright sun or total darkness.') + lidar_diagram() +
         '<div class="fgrid fgrid-3 reveal">'
         '<div class="fcard"><h4>What it is good at</h4><ul class="hw-spec"><li>Pinpoint entrance accuracy, up to 99.8%</li><li>Separates people standing close together</li><li>Ignores trolleys, bags and strollers by shape</li><li>Counts direction and live occupancy at once</li></ul></div>'
         '<div class="fcard"><h4>Where it is less suited</h4><ul class="hw-spec"><li>Needs an overhead mount at a set height</li><li>Each unit covers a doorway or defined zone</li><li>Best indoors or under cover</li></ul></div>'
         '<div class="fcard"><h4>Key specs</h4><ul class="hw-spec"><li>Time-of-flight infrared depth</li><li>Works in any light, captures no images</li><li>Single network cable (PoE)</li><li>Line, zone and occupancy counting</li></ul></div>'
-        '</div>' + '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}sensors/lidar/">More about LiDAR counting</a></p>') +
-    section(head('Radar (mmWave)', 'Radio that reads movement.',
+        '</div>' + '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}sensors/lidar/">More about LiDAR counting</a></p>', 'sec-tint') +
+    section(head('Option 1: sensors &middot; Radar', 'Radio that reads movement.',
         'A millimetre-wave radar sends out high-frequency radio signals and listens for the echoes. From each echo it works out an object\'s distance and angle, giving a 3D position, and from the shift in frequency it reads the object\'s speed and direction, the same principle as a speed camera. It tracks many objects at once and sorts them into pedestrians, cyclists and vehicles by how fast they move, and adults from children by height. Radio is unaffected by light or weather and passes straight through a sealed housing, so the sensor has no exposed lens and keeps working in rain, fog, snow, glare or complete darkness.') + radar_diagram() +
         '<div class="fgrid fgrid-3 reveal">'
         '<div class="fcard"><h4>What it is good at</h4><ul class="hw-spec"><li>Outdoors and in any weather</li><li>People, cyclists and vehicles on one sensor</li><li>Range to about 10&nbsp;m for people, 20&nbsp;m for vehicles</li><li>Reads speed, direction and classification</li></ul></div>'
         '<div class="fcard"><h4>Where it is less suited</h4><ul class="hw-spec"><li>Lower detail than depth imaging</li><li>Very dense, slow crowds are harder</li><li>Classification by speed has edge cases</li></ul></div>'
         '<div class="fcard"><h4>Key specs</h4><ul class="hw-spec"><li>60&nbsp;GHz mmWave, tracks position and speed</li><li>IP65 to IP68, -25 to +65&deg;C</li><li>PoE, or battery and solar with 4G</li><li>Over 99% accuracy, captures no images</li></ul></div>'
-        '</div>' + '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}sensors/radar/">More about radar counting</a></p>', 'sec-tint') +
-    section(head('AI vision cameras', 'Deep learning that sees the whole scene.',
-        'Where a site is too wide, too exposed or too far away for an overhead sensor, we use an AI camera. It runs deep-learning analytics on the camera itself: it picks out people and vehicles, follows up to 50 at once, counts them across lines and within up to four zones, and builds a heat map of where activity concentrates. A motorised zoom lens frames a plaza, a street or a car park entry from a single pole, and infrared keeps it counting after dark. Configured for counting, the camera masks faces and bodies automatically and Place Performance receives only the numbers, never video.') +
+        '</div>' + '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}sensors/radar/">More about radar counting</a></p>') +
+    section(head('Option 2: AI cameras', 'Deep learning that sees the whole scene.',
+        'Where a site is too wide or exposed for an overhead sensor, or you want more than counts, we use an AI camera. It runs deep-learning analytics on the camera itself: it picks out people and vehicles, follows up to 50 at once, counts them across lines and within up to four zones, and builds a heat map of where activity concentrates. A motorised zoom lens frames a plaza, a street or a car park entry from a single pole, and infrared keeps it counting after dark. It can also stream and record video, estimate age and gender, and raise safety and security alerts. You choose which features are switched on, from counting-only with faces and bodies masked to the full set.') +
         '<div class="fgrid fgrid-3 reveal">'
-        '<div class="fcard"><h4>What it is good at</h4><ul class="hw-spec"><li>Wide areas and long sightlines from one mount</li><li>People and vehicles by type: bicycles, e-scooters, cars, buses and trucks</li><li>Count lines, up to four counting zones and heat maps per camera</li><li>Optional safety alerts for loitering, falls and unattended objects</li></ul></div>'
-        '<div class="fcard"><h4>Where it is less suited</h4><ul class="hw-spec"><li>Works from a video image, so it needs privacy configuration</li><li>For the most privacy-sensitive spaces, LiDAR or radar is the better choice</li><li>Needs a wired network and PoE+ power, not battery or solar</li></ul></div>'
+        '<div class="fcard"><h4>What it is good at</h4><ul class="hw-spec"><li>Wide areas and long sightlines from one mount</li><li>People and vehicles by type: bicycles, e-scooters, cars, buses and trucks</li><li>Count lines, up to four counting zones and heat maps per camera</li><li>Video, demographics, and safety and security alerts when you want them</li></ul></div>'
+        '<div class="fcard"><h4>Where it is less suited</h4><ul class="hw-spec"><li>Captures video images, so it is not anonymous by default</li><li>For privacy-sensitive spaces, LiDAR or radar is the better choice</li><li>Needs a wired network and PoE+ power, not battery or solar</li></ul></div>'
         '<div class="fcard"><h4>Key specs</h4><ul class="hw-spec"><li>5&nbsp;MP AI bullet camera, analytics on the camera</li><li>Motorised 2.7&ndash;13.5&nbsp;mm lens, infrared to 65&nbsp;m</li><li>IP67, IK10, NEMA 4X, -40 to +60&deg;C</li><li>Single network cable (PoE+), ONVIF and open API</li></ul></div>'
-        '</div>' + '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}sensors/ai-cameras/">More about AI camera counting</a></p>') +
+        '</div>' + '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}sensors/ai-cameras/">Everything the AI camera can do</a></p>', 'sec-tint') +
     section(head('Specialist sensors', 'The right tool for a specific job.',
         'For a particular site or metric, we add a specialist sensor, each with its own strengths.') +
         '<div class="fgrid fgrid-3 reveal">'
         '<div class="fcard"><h4>Thermal</h4><p>Reads the heat people naturally give off, so it detects presence in complete darkness and tells people from their surroundings without any image. Useful for low-light and privacy-sensitive outdoor spots.</p></div>'
         '<div class="fcard"><h4>Stereo vision</h4><p>Two lenses judge depth from the small difference between their views, the way our eyes do, counting people by 3D shape on the device. A passive alternative to LiDAR for some indoor sites.</p></div>'
         '<div class="fcard"><h4>Break-beam</h4><p>A simple infrared beam across a doorway counts each time it is interrupted. Low cost and easy to fit, with lower accuracy, for basic single-door counting.</p></div>'
-        '</div>', 'sec-tint') +
-    section(head('Side by side', 'How the main technologies compare.') +
+        '</div>') +
+    section(head('Side by side', 'How sensors and cameras compare.') +
         '<div class="spec-table-wrap reveal"><table class="spec-table"><thead><tr><th>&nbsp;</th><th><a href="{R}sensors/lidar/">3D LiDAR / depth</a></th><th><a href="{R}sensors/radar/">Radar (mmWave)</a></th><th><a href="{R}sensors/ai-cameras/">AI vision camera</a></th></tr></thead><tbody>'
         '<tr><th>Where it works</th><td>Indoor entrances and zones, sheltered</td><td>Indoor or outdoor, all weather</td><td>Indoor or outdoor, all weather, wide open areas</td></tr>'
         '<tr><th>What it detects</th><td>People, by shape and height</td><td>People, cyclists and vehicles, by movement and speed</td><td>People and vehicles by type, by deep learning</td></tr>'
@@ -1399,18 +1401,18 @@ hardware_body = (
         '<tr><th>Power</th><td>Single network cable (PoE)</td><td>PoE, or battery and solar</td><td>Single network cable (PoE+)</td></tr>'
         '<tr><th>Connectivity</th><td>Wired network</td><td>Wired, Wi-Fi or 4G</td><td>Wired network</td></tr>'
         '<tr><th>Accuracy</th><td>Up to 99.8%</td><td>Over 99%</td><td>Validated against a manual count on site</td></tr>'
-        '<tr><th>Privacy</th><td>3D depth only, no images</td><td>Radar signatures only, no images</td><td>Image analysed on the camera, faces and bodies masked, only counts sent</td></tr>'
-        '</tbody></table></div>') +
-    section(head('What every sensor measures', 'Counts you can act on, processed on site.') + cards([
-        ('Lines and zones', 'Draw a count line across a doorway or a zone over an area. The sensor reports people crossing in and out, and how many are inside at any moment.', None),
+        '<tr><th>Privacy</th><td>3D depth only, no images</td><td>Radar signatures only, no images</td><td>Your choice, from counts only with faces masked to full video and demographics</td></tr>'
+        '</tbody></table></div>', 'sec-tint') +
+    section(head('What they all measure', 'Counts you can act on, processed on site.') + cards([
+        ('Lines and zones', 'Draw a count line across a doorway or a zone over an area. Each sensor or camera reports people crossing in and out, and how many are inside at any moment.', None),
         ('Direction and dwell', 'Every count carries a direction, in or out, and zones measure how long people stay, so you see flow and dwell time, not just totals.', None),
         ('Classification', 'Radar tells pedestrians, cyclists and vehicles apart by speed, and adults from children by height. AI cameras go further and recognise vehicle types, so mixed paths and roads are counted correctly.', None),
-    ]), 'sec-tint') +
-    section(head('How we choose', 'The best technology for your requirement.') + cards([
-        ('Indoor or outdoor', 'Sheltered entrances suit overhead 3D sensors; open, exposed sites use weatherproof radar rated for sun, rain, cold and full darkness.', None),
-        ('What you are counting', 'People through a door, or pedestrians, cyclists and vehicles on a path or road, each needs a different sensor and mounting.', None),
-        ('Permanent or temporary', 'Fixed sites run on a single network cable; remote or pop-up sites run on battery and solar with 4G, so we can measure a trail, a roadside or a single event without mains power.', None),
     ])) +
+    section(head('How we choose', 'The best sensor or camera for your requirement.') + cards([
+        ('Privacy or full capability', 'If counts must stay anonymous, we use LiDAR or radar sensors. If you want video, demographics or safety and security alerts, we use AI cameras, with the features you choose.', None),
+        ('Where and what you count', 'Sheltered doorways suit overhead LiDAR; exposed paths and roads suit weatherproof radar; wide plazas, streets and car parks suit an AI camera on a pole.', None),
+        ('Permanent or temporary', 'Fixed sites run on a single network cable; remote or pop-up sites use battery and solar radar with 4G, so we can measure a trail, a roadside or a single event without mains power.', None),
+    ]), 'sec-tint') +
     section(head('In practice', 'Matched to the kind of place.') +
         '<div class="hw-usegrid reveal">'
         '<div class="hw-use"><span class="hw-use-ico"><svg viewBox="0 0 24 24"><path d="M5 21V4h14v17"/><path d="M3 21h18"/><path d="M12 6.5v6m0 0l-2.5-2.5M12 12.5l2.5-2.5"/></svg></span><h4>Building entrance</h4><p>Overhead 3D LiDAR counts people in and out at the door, accurate even in crowds.</p></div>'
@@ -1418,15 +1420,13 @@ hardware_body = (
         '<div class="hw-use"><span class="hw-use-ico"><svg viewBox="0 0 24 24"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M6 17l4-7h5M9 10h4l3 7M13 10l1.5-3H17"/></svg></span><h4>Shared paths and trails</h4><p>Radar separates walkers from cyclists and records direction, day or night.</p></div>'
         '<div class="hw-use"><span class="hw-use-ico"><svg viewBox="0 0 24 24"><path d="M4 13l1.8-4.6A2 2 0 0 1 7.7 7h8.6a2 2 0 0 1 1.9 1.4L20 13v5a1 1 0 0 1-1 1h-1.5a1 1 0 0 1-1-1v-1H7.5v1a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z"/><circle cx="8" cy="14.5" r="1.2"/><circle cx="16" cy="14.5" r="1.2"/></svg></span><h4>Roads and car parks</h4><p>Radar counts vehicles and reads speed alongside pedestrians and cyclists; an AI camera adds vehicle types, from bikes and e-scooters to buses and trucks.</p></div>'
         '<div class="hw-use"><span class="hw-use-ico"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M12 4L4 20M12 4l8 16"/><path d="M12 11l-4.5 9M12 11l4.5 9"/></svg></span><h4>Remote or pop-up sites</h4><p>Battery and solar radar with 4G measures a trail, a roadside or a single event with no mains power or wired network.</p></div>'
-        '<div class="hw-use"><span class="hw-use-ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span><h4>A mixed portfolio</h4><p>Different sensors across your sites, all feeding one platform and one set of reports.</p></div>'
-        '</div>', 'sec-tint') +
-    section(TWO_OPTIONS +
-        '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}privacy-by-design/">How counting stays anonymous</a></p>') +
+        '<div class="hw-use"><span class="hw-use-ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span><h4>A mixed portfolio</h4><p>Different sensors and cameras across your sites, all feeding one platform and one set of reports.</p></div>'
+        '</div>') +
     section(head('One partner', 'Specified, installed and supported by us.',
         'We assess each site, specify the right mix of technologies, then supply, install, commission and support every sensor and camera as one service. You deal with one Australian partner, whatever is on your sites.'), 'sec-tint')
 )
 page('sensors', 'Sensors and cameras | Place Performance',
-     'The sensing technologies behind Place Performance: 3D LiDAR, radar, AI cameras and specialist sensors, chosen for each site, indoor or outdoor, permanent or temporary, and always anonymous.',
+     'The sensing technologies behind Place Performance: 3D LiDAR, radar, AI cameras and specialist sensors, chosen for each site, indoor or outdoor, permanent or temporary, with the level of privacy you choose.',
      hardware_body, None, [('Home', ''), ('Platform', 'platform/'), ('Sensors & cameras', 'sensors/')], nav_key='platform')
 
 # ---------------- Technology pages (/sensors/<tech>/) ----------------
@@ -1439,22 +1439,25 @@ def _hw_list(title, items):
 
 def tech_page(t):
     others = [s for s in TECH_NAMES if s != t['slug']]
-    body = (
-        page_hero('Sensors &amp; cameras', t['h1'], t['lead'], t['visual'],
-                  [('Home', '{R}'), ('Platform', '{R}platform/'), ('Sensors &amp; cameras', '{R}sensors/'), (t['name'], None)]) +
-        section(head('How it works', t['how_h2'], t['how_lead']) + t['how_extra']) +
-        section(head('Strengths', 'Where it shines, and where it does not.') +
-                '<div class="fgrid fgrid-3 reveal">' + _hw_list('What it is good at', t['good']) +
-                _hw_list('Where it is less suited', t['less']) + _hw_list('Key specs', t['specs']) + '</div>', 'sec-tint') +
-        section(head('Where we use it', t['uses_h2']) + cards(t['uses'])) +
-        section(head('Installation', 'What it needs on site.', 'Every install starts with a site survey. We design, supply, install and calibrate the hardware, then monitor its health for as long as it runs.') +
-                cards([(a, b) for a, b in t['install']], 2 if len(t['install']) == 4 else 3), 'sec-tint') +
-        section(head('Privacy', t['privacy_h2'], t['privacy']) +
-                '<p style="text-align:center;margin-top:8px"><a class="link-arrow" href="{R}privacy-by-design/">Privacy by design</a></p>') +
-        section(head('Other options', 'Not the right fit for this site?', 'No single technology is best everywhere. We choose per site, and many portfolios mix all three in one platform.') +
-                cards([(TECH_NAMES[s], TECH_BLURB[s], '{R}sensors/%s/' % s) for s in others] +
-                      [('Compare all three', 'Range, light and weather, power, accuracy and privacy side by side.', '{R}sensors/')]), 'sec-tint')
-    )
+    # body sections alternate plain and tinted backgrounds, whether or not the page has an extra section
+    parts = [
+        head('How it works', t['how_h2'], t['how_lead']) + t['how_extra'],
+    ] + ([t['extra']] if t.get('extra') else []) + [
+        head('Strengths', 'Where it shines, and where it does not.') +
+        '<div class="fgrid fgrid-3 reveal">' + _hw_list('What it is good at', t['good']) +
+        _hw_list('Where it is less suited', t['less']) + _hw_list('Key specs', t['specs']) + '</div>',
+        head('Where we use it', t['uses_h2']) + cards(t['uses']),
+        head('Installation', 'What it needs on site.', 'Every install starts with a site survey. We design, supply, install and calibrate the hardware, then monitor its health for as long as it runs.') +
+        cards([(a, b) for a, b in t['install']], 2 if len(t['install']) == 4 else 3),
+        head('Privacy', t['privacy_h2'], t['privacy']) +
+        '<p style="text-align:center;margin-top:8px"><a class="link-arrow" href="{R}privacy-by-design/">Privacy by design</a></p>',
+        head('Other options', 'Not the right fit for this site?', 'No single technology is best everywhere. We choose per site, and many portfolios mix all three in one platform.') +
+        cards([(TECH_NAMES[s], TECH_BLURB[s], '{R}sensors/%s/' % s) for s in others] +
+              [('Compare all three', 'Range, light and weather, power, accuracy and privacy side by side.', '{R}sensors/')]),
+    ]
+    body = page_hero('Sensors &amp; cameras', t['h1'], t['lead'], t['visual'],
+                     [('Home', '{R}'), ('Platform', '{R}platform/'), ('Sensors &amp; cameras', '{R}sensors/'), (t['name'], None)])
+    body += ''.join(section(x, 'sec-tint' if i % 2 else '') for i, x in enumerate(parts))
     page('sensors/' + t['slug'], t['title'], t['desc'], body, t['faqs'],
          [('Home', ''), ('Platform', 'platform/'), ('Sensors & cameras', 'sensors/'), (t['name'], 'sensors/%s/' % t['slug'])],
          service=t['service'], nav_key='platform')
@@ -1463,7 +1466,7 @@ def tech_page(t):
 TECH_BLURB = {
     'lidar': 'Overhead 3D sensing for entrances and indoor zones, up to 99.8% accurate, no images.',
     'radar': 'All-weather counting of pedestrians, cyclists and vehicles, on mains or battery and solar.',
-    'ai-cameras': 'Wide areas and vehicle types from one pole, with counts only sent, never video.',
+    'ai-cameras': 'Wide-area counting plus video, demographics and safety and security alerts, with the features you choose.',
 }
 
 TECH_PAGES = [
@@ -1534,43 +1537,59 @@ TECH_PAGES = [
               ('Does radar capture images?', 'No. It reads radio echoes only, so no images are captured, stored or sent.')]},
 
     {'slug': 'ai-cameras', 'name': 'AI cameras',
-     'title': 'AI camera people and vehicle counting | Place Performance',
-     'desc': 'How AI camera counting works: deep-learning analytics on the camera count people and vehicles by type across wide areas, with faces and bodies masked and only counts sent, never video.',
-     'service': 'AI camera people and vehicle counting',
-     'h1': 'AI camera counting.',
-     'lead': 'For wide areas, long sightlines and mixed traffic. Deep-learning analytics on the camera count people and vehicles by type, and only the numbers reach the platform, never video.',
+     'title': 'AI cameras for counting, safety and security | Place Performance',
+     'desc': 'AI cameras from Place Performance: people and vehicle counting, heat maps, demographics, video, and safety and security alerts, with every feature chosen to suit your site and your level of privacy.',
+     'service': 'AI camera analytics for people counting, safety and security',
+     'h1': 'AI cameras: counting and much more.',
+     'lead': 'The full-capability option. One 5&nbsp;MP AI camera counts people and vehicles by type across wide areas, and can add heat maps, demographics, video, and safety and security alerts. You choose which features are switched on.',
      'visual': illus('street'),
      'how_h2': 'Deep learning on the camera itself.',
-     'how_lead': 'A 5&nbsp;MP AI bullet camera on a wall or pole frames a whole plaza, street or entry. A motorised zoom lens is set remotely, and infrared keeps it counting after dark. The analytics run inside the camera, so the image never needs to leave it.',
+     'how_lead': 'A 5&nbsp;MP AI bullet camera on a wall or pole frames a whole plaza, street or entry. A motorised zoom lens is set remotely, and infrared keeps it counting after dark. The analytics run inside the camera, so counting works without streaming video, and video is there whenever you choose to switch it on.',
      'how_extra': '<ol class="steps-list reveal" style="max-width:760px;margin:0 auto">'
                   '<li><b>Detect.</b> Deep learning picks out people and vehicles in the scene, tracking up to 50 at once.</li>'
-                  '<li><b>Classify.</b> Vehicles are sorted by type: bicycles, e-scooters, motorcycles, cars, buses and trucks.</li>'
-                  '<li><b>Count.</b> Count lines measure flow in each direction, up to four zones measure occupancy, and a heat map shows where people gather.</li>'
-                  '<li><b>Send the numbers.</b> Only counts, occupancy and alerts go to the platform. Faces and bodies are masked and no video is sent.</li></ol>',
-     'good': ['Wide areas and long sightlines from one mount', 'People and vehicles by type: bicycles, e-scooters, cars, buses and trucks', 'Count lines, up to four counting zones and heat maps per camera', 'Optional safety alerts for loitering, falls and unattended objects'],
-     'less': ['Works from a video image, so it needs privacy configuration', 'For the most privacy-sensitive spaces, LiDAR or radar is the better choice', 'Needs a wired network and PoE+ power, not battery or solar'],
-     'specs': ['5&nbsp;MP AI bullet camera, analytics on the camera', 'Motorised 2.7&ndash;13.5&nbsp;mm lens, infrared to 65&nbsp;m', 'IP67, IK10, NEMA 4X, -40 to +60&deg;C', 'Single network cable (PoE+), ONVIF and open API'],
-     'uses_h2': 'Plazas, streets, car parks and concourses.',
-     'uses': [('Plazas and town centres', 'A whole public space counted and heat-mapped from one pole.', '{R}industries/councils/'),
+                  '<li><b>Classify.</b> Vehicles are sorted by type, from bicycles and e-scooters to buses and trucks, with optional person attributes and age and gender estimates.</li>'
+                  '<li><b>Count and analyse.</b> Count lines measure flow in each direction, up to four zones measure occupancy, and a heat map shows where people gather.</li>'
+                  '<li><b>Alert and send.</b> Counts, alerts and, if you switch it on, video go to your own systems, the Place Performance platform, or both.</li></ol>',
+     'extra': (head('Capabilities', 'Everything the camera can do.', 'Every capability is optional. We agree with you which ones to switch on for each site, from counting only to the full set.') + cards([
+         ('Counting and occupancy', 'Line counts for people and vehicles in each direction, and people counting in up to four zones, tracking up to 50 targets at once.'),
+         ('Heat maps', 'Built-in behaviour statistics show the busiest areas of a space, hour by hour.'),
+         ('Vehicle types', 'Bicycles, e-scooters, motorcycles, cars, buses and trucks, counted separately.'),
+         ('Face detection and demographics', 'Face snapshots with estimated age and gender, plus glasses, mask and cap.'),
+         ('Person attributes', 'Upper and lower clothing colour, hat and bag, for searching and analysis.'),
+         ('Video and recording', '5&nbsp;MP live video at up to 60&nbsp;fps, recorded on the camera (up to 1&nbsp;TB), to your own recorder or video management system, or to the platform.'),
+         ('Intrusion and perimeter', 'Alerts for intrusion, entering or leaving a region and crossing a line, for closed or restricted areas.'),
+         ('Loitering and unattended objects', 'Alerts when someone lingers too long, or when an object is left behind or taken away.'),
+         ('Falls and violence', 'Alerts staff to a person falling, or to violent behaviour, so they can respond quickly.'),
+         ('PPE compliance', 'Detects hard-hat and hi-vis vest use, including hard-hat colour, and alerts on non-compliance.'),
+         ('Alarms, audio and tamper', 'Alarm inputs and outputs and two-way audio to trigger sirens, gates or announcements, plus alerts if the camera is covered or moved.'),
+         ('Privacy controls', 'Automatic face or full-body masking, up to eight privacy mask areas, and each feature switched on or off per site.'),
+     ])),
+     'good': ['Wide areas and long sightlines from one mount', 'Counting, demographics, security and safety in one device', 'People and vehicles by type: bicycles, e-scooters, cars, buses and trucks', 'Live video and recording when you need it'],
+     'less': ['Captures video images, so it is not anonymous by default', 'For privacy-sensitive spaces, LiDAR or radar is the better choice', 'Needs a wired network and PoE+ power, not battery or solar'],
+     'specs': ['5&nbsp;MP AI bullet camera, up to 60&nbsp;fps, analytics on the camera', 'Motorised 2.7&ndash;13.5&nbsp;mm lens, infrared to 65&nbsp;m', 'IP67, IK10, NEMA 4X, -40 to +60&deg;C', 'Single network cable (PoE+), ONVIF and open API'],
+     'uses_h2': 'Wide areas, security and safety.',
+     'uses': [('Plazas and town centres', 'A whole public space counted and heat-mapped from one pole, with after-hours intrusion and loitering alerts.', '{R}industries/councils/'),
               ('Streets and laneways', 'Pedestrians and vehicles by type along a whole street.', '{R}places/streets-and-laneways/'),
-              ('Car park entries and roads', 'Vehicle counts by type, from bikes and e-scooters to buses and trucks.', '{R}industries/parks-and-streets/'),
-              ('Concourses and forecourts', 'Zone occupancy and crowd heat maps at stadium and venue gates.', '{R}places/stadiums-and-venues/'),
-              ('Open-air precincts', 'Where shoppers gather across a mall or precinct.', '{R}industries/retail/'),
-              ('Beer gardens and outdoor areas', 'Zone counts against capacity where an overhead sensor will not fit.', '{R}industries/hospitality/')],
+              ('Car parks and roads', 'Vehicle counts by type, plus loitering and intrusion alerts after hours.', '{R}industries/parks-and-streets/'),
+              ('Concourses and forecourts', 'Crowd occupancy and heat maps at gates, with alerts for unattended items.', '{R}places/stadiums-and-venues/'),
+              ('Pubs, bars and nightlife', 'Capacity counts, plus fall and violence alerts so staff can step in early.', '{R}industries/hospitality/'),
+              ('Retail precincts', 'Footfall, heat maps and shopper demographics across an open-air mall or precinct.', '{R}industries/retail/')],
      'install': [('Mounting', 'Wall or pole, angled over the area, with the zoom and focus set remotely.'),
                  ('Power and network', 'One network cable (PoE+) for power and data, about 10&nbsp;W on average.'),
                  ('Coverage', 'A whole plaza, street or car park entry, tens of metres from one pole.'),
                  ('Rating', 'IP67 and IK10 against weather and vandalism, NEMA 4X against corrosion, -40 to +60&deg;C.'),
-                 ('Integration', 'ONVIF and an open API, so the camera feeds the platform directly.'),
-                 ('Commissioning', 'Count lines and zones drawn on site, then validated against a manual count.')],
-     'privacy_h2': 'Counts only, never video.',
-     'privacy': 'AI cameras are the second of our two options, with the same privacy settings on every camera: counts only, never video; faces and bodies masked automatically; and face attributes such as age and gender switched off. The analytics run on the camera, and only anonymous numbers reach Place Performance. For the most privacy-sensitive spaces, we use LiDAR or radar instead.',
-     'faqs': [('Do the AI cameras record or send video?', 'No. The cameras are configured for counting: the analytics run on the camera and only counts, occupancy and alerts reach the platform, never video.'),
-              ('Can the cameras identify people?', 'No. Faces and bodies are masked automatically, face attributes such as age and gender are switched off, and Place Performance does not use facial recognition.'),
+                 ('Integration', 'ONVIF and an open API, so the camera feeds the platform, your video management system, or both.'),
+                 ('Commissioning', 'Features agreed with you at scoping, then count lines, zones and alerts set up on site and validated against a manual count.')],
+     'privacy_h2': 'You choose the level of privacy.',
+     'privacy': 'AI cameras are the second of our two options, and the level of privacy is yours to set. At one end, a camera counts only, with faces and bodies masked and no video leaving it. At the other, video, face detection with age and gender estimates, attributes and alerts are all switched on. We agree the features with you when we scope each site, and Place Performance does not use facial recognition. Where privacy comes first, our LiDAR and radar sensors capture no images at all.',
+     'faqs': [('Can the AI cameras record or stream video?', 'Yes, if you choose. Video can go to your own systems, such as a recorder or video management system, to the Place Performance platform, or stay on the camera with up to 1&nbsp;TB of storage. It can also stay switched off, so only counts and alerts leave the camera.'),
+              ('Can the cameras identify people?', 'Place Performance does not use facial recognition, so the cameras do not match faces to names. Where you enable them, cameras can capture face snapshots, estimate age and gender and record attributes such as clothing colour. You can also leave these off and mask faces and bodies.'),
+              ('What alerts can the cameras raise?', 'Intrusion, entering or leaving a region, line crossing, loitering, objects left behind or removed, falls, violent behaviour, missing hard hats or hi-vis vests, and camera tampering. Each one is optional.'),
+              ('Who decides which features are switched on?', 'You do. We agree the features for each camera when we scope the site, and they can be changed later as your needs change.'),
               ('Can it count vehicles by type?', 'Yes. The camera recognises bicycles, e-scooters, motorcycles, cars, buses and trucks, so mixed streets and car park entries can be broken down by mode.'),
               ('Does it work at night?', 'Yes. Infrared illumination reaches up to 65&nbsp;m, so the camera keeps counting after dark.'),
               ('How accurate is AI camera counting?', 'Accuracy depends on mounting height, angle and how busy the scene is, so every camera is validated against a manual count on site rather than quoted from a brochure.'),
-              ('When would you choose a camera over LiDAR or radar?', 'When a site is too wide, too exposed or too far away for an overhead sensor, or when you need vehicle types. For privacy-sensitive indoor spaces, LiDAR remains the better choice.')]},
+              ('When would you choose a camera over LiDAR or radar?', 'When a site is too wide or exposed for an overhead sensor, when you need vehicle types, or when you want security, safety, demographics or video as well as counts. Where privacy matters most, LiDAR and radar remain the better choice.')]},
 ]
 for _t in TECH_PAGES:
     tech_page(_t)
@@ -1596,7 +1615,7 @@ PROD_ROWS = [
     ('How you buy and install', 'One local Australian team: survey, supply, install and support', 'Hardware brand, installed through authorised resellers', 'Analytics platform, direct and through partners', 'Hardware and platform, through partners and resellers'),
     ('Sensing technology', 'LiDAR, radar, AI cameras and specialist sensors, matched per site', '3D stereo-vision sensors', 'Camera, 3D, Wi-Fi and vehicle sensing', '3D stereo-vision sensors'),
     ('Indoor and outdoor', 'Both, including cyclists and vehicles', 'Primarily indoor', 'Both', 'Primarily indoor'),
-    ('Anonymous, on-device counting', 'Yes, across all sensors', 'Yes, with 3D sensors', 'Varies by sensor type', 'Yes, with 3D sensors'),
+    ('Anonymous, on-device counting', 'Yes, with LiDAR and radar sensors', 'Yes, with 3D sensors', 'Varies by sensor type', 'Yes, with 3D sensors'),
     ('Platform', 'Real time, forecasting and an AI assistant', 'Analytics software', 'Analytics platform', 'Analytics software'),
     ('Main focus', 'Councils, public realm and property across Australia', 'Retail and public venues', 'Venues, retail and public spaces', 'Retail'),
 ]
@@ -1617,7 +1636,7 @@ compare_body = (
     section(head('Compare', 'Comparing a specific product or vendor?') + '<div class="prose"><p>If you are weighing up a global hardware brand or an Australian analytics platform, the real question is usually not the sensor on its own, but who takes responsibility for the whole system once it is live. Place Performance is the single Australian partner for the sensor, the installation, the platform and the support, with the right sensing technology chosen per site and anonymous counting by design. See ' + L('hardware', 'the sensors we use') + ' and ' + L('privacy', 'how privacy works') + '.</p></div>') +
     section(head('Why Place Performance', 'Built for Australian places.') + cards([
         ('One partner, locally', 'Survey, supply, install, calibrate, platform and support from a single Australian team.'),
-        ('Anonymous by design', 'Counting happens on the device. No images and no personal data leave the sensor.'),
+        ('Privacy you choose', 'LiDAR and radar sensors count on the device with no images and no personal data. AI cameras add video and demographics where you want them.'),
         ('The right sensor per site', 'LiDAR, radar or specialist sensors, chosen for indoor, outdoor, crowds or single events.'),
         ('Public realm and public sector', 'Councils, universities, government and property teams, across Australian conditions.'),
         ('Real time to forecast', 'Live occupancy and alerts through to reporting, forecasting, scenarios and an AI assistant.'),
@@ -1627,7 +1646,7 @@ compare_body = (
 COMPARE_FAQS = [
     ('What is the best people counting system in Australia?', 'The best system depends on where you are counting and who will run it. For most Australian organisations the deciding factor is not the sensor alone but whether one local partner takes responsibility for the hardware, installation, platform and support. Place Performance provides all four as a single Australian team, with the right sensing technology chosen per site and anonymous counting by design.'),
     ('Is there an Australian alternative to overseas people counting brands?', 'Yes. Many people counting products are overseas hardware brands installed through third-party resellers. Place Performance is an end-to-end Australian alternative: one team surveys, supplies, installs, calibrates, runs the platform and supports it, indoors and outdoors.'),
-    ('Do I need cameras to count people?', 'No. Most Place Performance sites count with LiDAR and radar, which use depth and movement rather than recognisable images. Where a wide area or mixed people and vehicle traffic suits a camera better, we offer AI cameras configured for anonymous counting. Either way counting is processed on the device and only anonymous numbers leave it.'),
+    ('Do I need cameras to count people?', 'No. Most Place Performance sites count with LiDAR and radar, which use depth and movement rather than recognisable images. Where a wide area or mixed people and vehicle traffic suits a camera better, we offer AI cameras, which can also add video, demographics, and safety and security alerts if you choose.'),
     ('What is the difference between LiDAR and camera people counting?', 'LiDAR and depth sensors map a space in three dimensions with pulses of light and count people by shape and movement, not by their faces. They work in any light, including darkness, and do not capture recognisable images, which suits privacy-sensitive places. Camera counting relies on the image itself, which raises privacy and lighting considerations.'),
     ('How accurate is people counting?', 'Accuracy depends on the sensor and on how well it is installed and calibrated. Place Performance uses high-accuracy sensing that is validated on site during commissioning, with continuous device health monitoring so counts stay reliable.'),
 ]
@@ -1649,7 +1668,7 @@ GLOSSARY = [
     ('Crowd capacity monitoring', 'crowd-capacity', 'Crowd capacity monitoring tracks live occupancy against a safe or licensed limit for a venue or zone, with alerts before the limit is reached, to protect safety and experience.'),
     ('Anonymous counting', 'anonymous-counting', 'Anonymous counting measures people without identifying them. Counting is processed on the device using shape, depth or movement, so no images or personal information leave the sensor.'),
     ('LiDAR people counting', 'lidar', 'LiDAR people counting maps a space in three dimensions with pulses of light and counts people by shape and movement rather than by their faces. It works in any light and does not capture recognisable images.'),
-    ('AI camera counting', 'ai-camera', 'AI camera counting uses deep-learning analytics running on the camera itself to detect, classify and count people and vehicles across count lines and within zones. Configured for anonymous counting, the camera masks faces and bodies and sends only the numbers, never video.'),
+    ('AI camera counting', 'ai-camera', 'AI camera counting uses deep-learning analytics running on the camera itself to detect, classify and count people and vehicles across count lines and within zones. The same camera can also provide video, heat maps, demographic estimates and safety and security alerts, with each feature switched on or off to suit the site.'),
     ('Conversion rate', 'conversion-rate', 'In retail analytics, conversion rate is the share of visitors who make a purchase, found by combining footfall with sales data. It shows whether visitation is turning into results.'),
 ]
 gloss_html = '<div class="glossary prose reveal">' + ''.join('<h3 id="%s">%s</h3><p>%s</p>' % (s, t, d) for t, s, d in GLOSSARY) + '</div>'
@@ -1699,7 +1718,7 @@ article('how-people-counting-works', 'Guide', 'How people counting works',
          ('Indoors, outdoors and in any light', 'Different sites need different sensing. Overhead depth sensors suit entrances and indoor zones, while all-weather sensors count people, cyclists and vehicles outdoors, including temporary and single-event deployments on battery and mobile data.'),
          ('Keeping the numbers reliable', 'Accuracy comes from good placement and calibration during installation, then continuous device health monitoring so a sensor that goes quiet is flagged early. That is the difference between a count you report on and one you second-guess.')],
         [('compare/', 'Compare systems', 'How the three approaches differ'), ('sensors/', 'Sensors &amp; cameras', 'LiDAR, radar, AI cameras and the right sensor per site'), ('privacy-by-design/', 'Privacy by design', 'Why counting is anonymous'), ('glossary/', 'Glossary', 'Key terms defined')],
-        [('Does people counting use cameras?', 'Not necessarily. Depth and movement sensors count people by shape without capturing recognisable images. Where a camera suits the site better, an AI camera counts on the device too, so in every case only anonymous numbers leave it.'),
+        [('Does people counting use cameras?', 'Not necessarily. Depth and movement sensors count people by shape without capturing recognisable images. Where a camera suits the site better, an AI camera counts on the device too, and can add video and demographics if you choose them.'),
          ('How does a people counter know direction?', 'Sensors track a person as they cross a line or move through a zone, so they record entries and exits separately and can measure flow between areas.'),
          ('How quickly does the data update?', 'Counts usually appear in the platform within a few seconds, which is what makes live occupancy and capacity alerts possible.')],
         'How people counting works | Place Performance',
@@ -1709,7 +1728,7 @@ article('lidar-vs-camera-people-counting', 'Guide', 'LiDAR vs camera people coun
         'The main ways to count people differ on accuracy, privacy, light and the outdoors. Here is how to tell them apart.',
         [('', 'Most people counting uses one of a few sensing technologies. They are not equally good at every job, and the right choice depends on where you are counting and how much privacy matters.'),
          ('3D LiDAR and depth sensors', 'These map a space in three dimensions and count people by shape and height, not by their faces. They are highly accurate, work in any light including darkness, handle groups and tailgating well, and do not capture recognisable images, which suits privacy-sensitive places.'),
-         ('Cameras and video analytics', 'Camera-based counting runs analytics on a video image. Counting software added to existing CCTV is inexpensive, but those cameras were never placed or tuned for counting, so accuracy depends on lighting and angle. Purpose-built AI cameras are different: they run deep learning on the camera itself, cover wide areas and long distances, tell people from vehicles and vehicle types apart, and count at night with infrared. Because any camera works from an image, it needs privacy configuration, such as masking faces and bodies, switching off identifying features and sending only counts.'),
+         ('Cameras and video analytics', 'Camera-based counting runs analytics on a video image. Counting software added to existing CCTV is inexpensive, but those cameras were never placed or tuned for counting, so accuracy depends on lighting and angle. Purpose-built AI cameras are different: they run deep learning on the camera itself, cover wide areas and long distances, tell people from vehicles and vehicle types apart, and count at night with infrared. Because any camera works from an image, it is not anonymous by default: you choose what it does, from counting-only with faces and bodies masked to full video and demographics.'),
          ('Radar and mmWave', 'Radar detects people and vehicles by their movement. It works outdoors in all weather, sees through rain and glare, and can run on battery, solar and mobile data, which makes it well suited to streets, parks, temporary sites and single events.'),
          ('Wi-Fi and device counting', 'Counting phones and Wi-Fi signals is cheap to deploy but estimates people indirectly. It misses anyone without a discoverable device and is affected by privacy controls in modern phones, so it is better for rough trends than exact counts.'),
          ('Which to choose', 'There is rarely a single best sensor. Indoor entrances and zones often suit overhead depth sensing, outdoor and mixed traffic suit radar, wide open areas with long sightlines can suit an AI camera, and the strongest deployments match the technology to each site. That is the approach Place Performance takes.')],
@@ -1769,7 +1788,7 @@ article('counting-people-outdoors', 'Guide', 'Counting people outdoors',
         [('', 'Counting people outdoors is a different problem from counting them at an indoor doorway. There is weather, often no power or network, wide open spaces, and a mix of pedestrians, cyclists and vehicles to tell apart.'),
          ('Weather, power and connectivity', 'Outdoor sensors are weatherproof and can run on battery, solar and mobile data, so they work on remote trails, in reserves and at temporary sites where there is no fixed power or network.'),
          ('Radar for open spaces', 'Radar sensing suits the outdoors. It works in all weather, sees through rain and glare, covers a wide area from a single mount, and detects people, cyclists and vehicles by their movement, with direction and speed.'),
-         ('AI cameras for wide areas', 'Where a plaza, street or car park entry is too large for one radar, an AI camera on a pole can frame the whole scene. It runs deep-learning analytics on the camera, counts across lines and zones, recognises vehicle types from bicycles and e-scooters to buses and trucks, and counts after dark with infrared. It needs a wired network and power, and is configured so that only counts leave the camera.'),
+         ('AI cameras for wide areas', 'Where a plaza, street or car park entry is too large for one radar, an AI camera on a pole can frame the whole scene. It runs deep-learning analytics on the camera, counts across lines and zones, recognises vehicle types from bicycles and e-scooters to buses and trucks, and counts after dark with infrared. It needs a wired network and power, and can also provide video and safety alerts if you choose.'),
          ('People, cyclists and vehicles', 'On shared paths and streets, telling pedestrians, cyclists and vehicles apart matters. Multi-modal sensors separate them, which is what lets councils size shared paths and reduce conflict.'),
          ('Temporary and event deployments', 'Because outdoor units need no fixed infrastructure, they can be installed for a festival, market or works period and removed afterwards, with live data throughout.'),
          ('Accuracy outdoors', 'Open-air counting can undercount, especially in crowds, so accuracy comes from choosing the right sensor for the site and calibrating against manual counts, rather than quoting a single headline figure.')],
@@ -1801,7 +1820,7 @@ article('people-counting-for-events', 'Guide', 'People counting for events and t
          ('Fast, temporary installs', 'Counters for temporary sites install quickly and can be set up for a single event, a short lease or a works period, with live dashboards from the first day.'),
          ('No fixed power or network', 'Battery, solar and mobile-data sensors need no power or cabling at the counting point, so they work at outdoor festivals, pop-ups and sites with no fixed infrastructure.'),
          ('Crowd safety and capacity', 'For dense temporary crowds, live occupancy and crowd density, with alert thresholds, let control teams act before conditions become unsafe.'),
-         ('Venues with power and network', 'At stadiums, showgrounds and event precincts with power and a network, an AI camera on a pole or wall can cover a whole concourse, plaza or gate area. It counts across lines and zones, builds heat maps of where crowds gather, and can raise alerts for crowding in a zone or an unattended bag, with only counts and alerts leaving the camera.'),
+         ('Venues with power and network', 'At stadiums, showgrounds and event precincts with power and a network, an AI camera on a pole or wall can cover a whole concourse, plaza or gate area. It counts across lines and zones, builds heat maps of where crowds gather, and can raise alerts for crowding in a zone, an unattended bag, a fall or a fight, with video available if you switch it on.'),
          ('Reporting to sponsors and funders', 'Objective attendance, by entrance and hour, with staff and re-entries handled, turns a busy day into a defensible number for sponsors, exhibitors and funders.'),
          ('Removed afterwards', 'When the event ends, temporary sensors come out. You keep the data and the report without a permanent install.')],
         [('deployments/expos-and-trade-shows/', 'Expos and trade shows', 'Events in practice'), ('deployments/street-festivals-and-town-centres/', 'Street festivals', 'Outdoor events'), ('deployments/retail-pop-ups/', 'Retail pop-ups', 'Short activations'), ('sensors/', 'Sensors &amp; cameras', 'The technology behind it')],
@@ -1928,7 +1947,7 @@ with open(os.path.join(OUT, 'robots.txt'), 'w', encoding='utf-8', newline='\n') 
 
 with open(os.path.join(OUT, 'llms.txt'), 'w', encoding='utf-8', newline='\n') as f:
     f.write('# Place Performance\n\n> End-to-end people counting and place analytics for councils, universities, government and property owners in Australia: privacy-safe 3D people counting sensors, radar and AI cameras, design, installation and local support by Place Performance, and a real-time analytics and AI platform built on Rayven.\n\n')
-    f.write('Key facts:\n- Measures visitors, entries and exits, live occupancy vs capacity, peak periods, dwell time, repeat visitation, movement between zones, and outdoors pedestrians, cyclists and vehicles.\n- Real-time occupancy refreshes every few seconds; alerts by email, SMS, Microsoft Teams and in-app.\n- Reporting, forecasting, scenario planning, AI insights and a plain-English Place Assistant.\n- Privacy by design: processing on the device, data masked at source, no facial recognition, no personal information collected.\n- Four plan levels: Essentials, Insights, Professional, Executive. Every plan includes sensors, installation, platform and support.\n\n')
+    f.write('Key facts:\n- Measures visitors, entries and exits, live occupancy vs capacity, peak periods, dwell time, repeat visitation, movement between zones, and outdoors pedestrians, cyclists and vehicles.\n- Real-time occupancy refreshes every few seconds; alerts by email, SMS, Microsoft Teams and in-app.\n- Reporting, forecasting, scenario planning, AI insights and a plain-English Place Assistant.\n- Two sensing options: anonymous LiDAR and radar sensors (no images, no personal information collected), or AI cameras whose features (video, face detection with age and gender estimates, attributes, safety and security alerts) the customer chooses. No facial recognition.\n- Four plan levels: Essentials, Insights, Professional, Executive. Every plan includes sensors, installation, platform and support.\n\n')
     f.write('## Pages\n')
     for u, p in zip(urls, PAGES):
         f.write('- [%s](%s): %s\n' % (strip(p['title']).split(' | ')[0], u, p['desc']))

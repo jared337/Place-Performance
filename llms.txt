@@ -6,7 +6,7 @@ Key facts:
 - Measures visitors, entries and exits, live occupancy vs capacity, peak periods, dwell time, repeat visitation, movement between zones, and outdoors pedestrians, cyclists and vehicles.
 - Real-time occupancy refreshes every few seconds; alerts by email, SMS, Microsoft Teams and in-app.
 - Reporting, forecasting, scenario planning, AI insights and a plain-English Place Assistant.
-- Privacy by design: processing on the device, data masked at source, no facial recognition, no personal information collected.
+- Two sensing options: anonymous LiDAR and radar sensors (no images, no personal information collected), or AI cameras whose features (video, face detection with age and gender estimates, attributes, safety and security alerts) the customer chooses. No facial recognition.
 - Four plan levels: Essentials, Insights, Professional, Executive. Every plan includes sensors, installation, platform and support.
 
 ## Pages
@@ -33,15 +33,15 @@ Key facts:
 - [Footfall and zone analytics for marketing](https://placeperformance.ai/industries/marketing/): Footfall and zone analytics for marketing teams: measure display, activation and campaign performance with zone footfall, dwell time, heat maps and before-and-after uplift.
 - [Footfall and occupancy analytics for hospitality](https://placeperformance.ai/industries/hospitality/): Footfall and occupancy analytics for hospitality: match staffing to real covers, monitor capacity for licensing and safety, cut queues, and compare dwell and peaks across venues.
 - [Pedestrian & cyclist counting](https://placeperformance.ai/industries/parks-and-streets/): Pedestrian, cyclist and vehicle counting for parks, trails, streets and public spaces, permanent or temporary, with before-and-after project analysis.
-- [Privacy-safe people counting](https://placeperformance.ai/privacy-by-design/): How Place Performance counts people anonymously: edge processing, data masked at source, no video stored, no facial recognition and role-based access.
+- [Privacy-safe people counting](https://placeperformance.ai/privacy-by-design/): How Place Performance handles privacy: anonymous, edge-processed counting with LiDAR and radar sensors, or AI cameras with the features and level of privacy you choose. No facial recognition, with role-based access.
 - [Book a demo](https://placeperformance.ai/contact/): Book a 30-minute Place Performance walkthrough and scope a pilot: site survey, sensor plan, installation and live data from your own site within weeks.
 - [Get a quote](https://placeperformance.ai/quote/): Get tailored Place Performance pricing: sensors, installation, the analytics platform and support, based on your sites, devices and plan level.
 - [Talk to us](https://placeperformance.ai/talk-to-us/): Get in touch with the Place Performance team. Ask about people counting, privacy, hardware or pilots, or get pointed to a demo or a quote.
 - [About us](https://placeperformance.ai/about/): Place Performance is a joint venture between ITESA (place measurement and sensing) and Rayven (operational software and AI), delivering sensors, installation and an analytics platform across Australia.
-- [Sensors and cameras](https://placeperformance.ai/sensors/): The sensing technologies behind Place Performance: 3D LiDAR, radar, AI cameras and specialist sensors, chosen for each site, indoor or outdoor, permanent or temporary, and always anonymous.
+- [Sensors and cameras](https://placeperformance.ai/sensors/): The sensing technologies behind Place Performance: 3D LiDAR, radar, AI cameras and specialist sensors, chosen for each site, indoor or outdoor, permanent or temporary, with the level of privacy you choose.
 - [LiDAR people counting sensors](https://placeperformance.ai/sensors/lidar/): How LiDAR people counting works: overhead 3D sensors that count people by shape and height, up to 99.8% accurate at entrances and in zones, in any light and with no images captured.
 - [Radar pedestrian, cyclist and vehicle counting](https://placeperformance.ai/sensors/radar/): How radar counting works: weatherproof mmWave sensors that count pedestrians, cyclists and vehicles with direction and speed, in any weather, on mains or battery and solar power.
-- [AI camera people and vehicle counting](https://placeperformance.ai/sensors/ai-cameras/): How AI camera counting works: deep-learning analytics on the camera count people and vehicles by type across wide areas, with faces and bodies masked and only counts sent, never video.
+- [AI cameras for counting, safety and security](https://placeperformance.ai/sensors/ai-cameras/): AI cameras from Place Performance: people and vehicle counting, heat maps, demographics, video, and safety and security alerts, with every feature chosen to suit your site and your level of privacy.
 - [People counting & occupancy FAQ](https://placeperformance.ai/faq/): Answers to common questions about Place Performance: hardware, installation, privacy, real-time occupancy, alerts, forecasting, AI, plans and pricing.
 - [Campus space utilisation monitoring](https://placeperformance.ai/places/campuses/): Measure room and space utilisation across university campuses: occupancy vs bookings, live study space, peak periods and evidence for capital planning.
 - [Library people counting & occupancy](https://placeperformance.ai/places/libraries/): People counting for public, state and university libraries: visits, live zone occupancy, peak periods, dwell time, capacity alerts and visitation reports.
@@ -77,7 +77,7 @@ It measures visitor counts, entries and exits, live occupancy against capacity, 
 Yes. The sensors, whether LiDAR and radar or AI cameras, are selected for each environment, then designed, supplied, installed, commissioned and supported by Place Performance in Australia, so you deal with one partner from sensor to insight.
 
 ### Does it identify people?
-No. Counting happens on the device and data is masked at source, so only anonymous numbers leave the site. LiDAR and radar sensors capture no images at all, and AI cameras send counts only, never video, with faces and bodies masked and face attributes switched off. The approach is to measure the place, not the person. See Privacy by design.
+Not with our LiDAR and radar sensors: they capture no images at all and only anonymous numbers leave the site. AI cameras are the second option, and you choose their features, from counting-only with faces and bodies masked to video, face detection and demographics. Place Performance never uses facial recognition. See Privacy by design.
 
 ### Who is it for?
 It is built for local councils, universities and TAFEs, state and federal government agencies, commercial property owners, shopping centres and precinct managers, and anyone responsible for libraries, civic centres, venues, parks, trails or streets.
@@ -308,13 +308,13 @@ Yes. Temporary sensors can be deployed for events to track attendance and live c
 Yes. Libraries are one of the most common uses: visitor counts, occupancy by area such as reading rooms and children's areas, peak periods, dwell time and study-room utilisation.
 
 ### Is people counting in public spaces privacy compliant?
-Counting is anonymous. Processing happens on the device and data is masked at source, so no images or personal information are stored or transmitted, which supports councils' privacy obligations.
+With our LiDAR and radar sensors, counting is anonymous: processing happens on the device and no images or personal information are stored or transmitted, which supports councils' privacy obligations. Where AI cameras are used, the features you choose determine what is collected.
 
 ### Can it count cyclists and pedestrians on shared paths?
 Yes. Place Performance measures pedestrian and cyclist volumes and direction on shared paths, trails and in parks, so active-transport use can be tracked over time.
 
 ### Can you cover a whole plaza or town centre from one point?
-Yes. An AI camera on a pole can frame a plaza, mall or town-centre street, counting people across lines and in up to four zones and showing where crowds gather with a heat map. It can also alert staff to loitering or unattended items. Analytics run on the camera and only counts and alerts reach the platform.
+Yes. An AI camera on a pole can frame a plaza, mall or town-centre street, counting people across lines and in up to four zones and showing where crowds gather with a heat map. It can also alert staff to intrusion after hours, loitering or unattended items, and provide video where you choose to switch it on.
 
 ### Can the data support grant applications?
 Yes. Automated visitation reports provide consistent, independent evidence of how facilities are used, which is useful for grant applications, annual reports and council briefings.
@@ -329,7 +329,7 @@ Yes. Measured occupancy can be compared with timetabled or booked use to identif
 Yes. Live occupancy can be shown on floorplans so students and staff can see which study rooms and library areas have space right now.
 
 ### Does it identify individual students?
-No. Counting is anonymous, with processing on the device and no images or personal information collected.
+Not with our LiDAR and radar sensors, which count anonymously on the device with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.
 
 ### Can it support capital planning decisions?
 Yes. Utilisation trends and demand forecasts show whether more space is really needed or existing space can be used better, before committing to new buildings.
@@ -341,7 +341,7 @@ By measuring actual occupancy on every floor over time, agencies can see average
 Yes. Occupancy by floor and day of the week shows hybrid attendance patterns, such as low use on Mondays and Fridays, without tracking individuals.
 
 ### Is the data anonymous?
-Yes. Sensors count people without identifying them, with processing on the device and no images or personal information collected.
+With our LiDAR and radar sensors, yes: they count people without identifying them, with processing on the device and no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.
 
 ### Can it support evacuation and safety requirements?
 Live occupancy shows how many people are in each building and floor at any moment, supporting capacity limits and emergency management at public-facing sites.
@@ -374,13 +374,13 @@ Yes. Point-of-sale integrations combine visitation with sales to calculate conve
 Yes. Queue sensors at service desks and food courts measure queue length and wait time against your targets, with alerts when targets are at risk.
 
 ### Does it identify shoppers?
-No. Counting is anonymous, with processing on the device and no images or personal information collected.
+Not with our LiDAR and radar sensors, which count anonymously on the device with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.
 
 ### Can it measure the impact of a promotion or event?
 Yes. Comparing footfall, dwell and conversion during a campaign with the expected baseline shows the uplift it created.
 
 ### Can it show where people gather in an open precinct?
-Yes. Zone counting shows how many people use each area, and in open-air precincts and malls an AI camera can add a heat map of where people concentrate, with analytics running on the camera and only the numbers leaving it.
+Yes. Zone counting shows how many people use each area, and in open-air precincts and malls an AI camera can add a heat map of where people concentrate and, if you choose, shopper demographics such as estimated age and gender.
 
 ### How does Place Performance help marketing teams?
 It measures how many people reach, stop at and dwell around displays, zones and activations, so marketing teams can see whether their displays and campaigns are getting the attention they planned, and compare performance across stores.
@@ -401,13 +401,13 @@ Venues use it to see how many guests arrive by entrance and hour, how long they 
 Yes. Sensors at entrances, bars and service points measure queue length and wait time against your targets, with alerts when a target is at risk.
 
 ### Does it identify guests?
-No. Counting is anonymous, with processing on the device and no images or personal information collected.
+Not with our LiDAR and radar sensors, which count anonymously on the device with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.
 
 ### Can it compare multiple venues?
 Yes. Footfall, dwell, occupancy and peaks can be compared across venues, formats and regions from one place.
 
 ### Can it count an outdoor area or beer garden?
-Yes. Where an outdoor area is too open for an overhead sensor, an AI camera on a wall or pole counts people in up to four zones against your capacity, with analytics running on the camera and only the numbers leaving it.
+Yes. Where an outdoor area is too open for an overhead sensor, an AI camera on a wall or pole counts people in up to four zones against your capacity, and can alert staff to a fall or violent behaviour if you switch those features on.
 
 ### Can you count cyclists and pedestrians on trails?
 Yes. Place Performance measures pedestrian and cyclist activity, including volumes and direction, on trails, shared paths and in parks, using technology selected for each outdoor environment.
@@ -428,25 +428,25 @@ Yes. Measuring before, during and after a project shows how a new path, crossing
 Power and connectivity are assessed for each location during design, and the technology is chosen to suit what is available, including remote environments.
 
 ### Do the sensors record video?
-No video is streamed to or stored by the platform. LiDAR and radar sensors never capture images at all. Every device, including our AI cameras, processes what it detects on the device and sends only anonymous counts and occupancy numbers.
+No. LiDAR and radar sensors never capture images at all and send only anonymous counts and occupancy numbers. AI cameras can stream and record video if you choose to switch it on, either to your own systems or to the Place Performance platform.
 
 ### Do you use cameras?
-AI cameras are the second of our two options, used only where a camera is the best tool for the site, such as a wide outdoor area or a street with mixed people and vehicle traffic, and only with your agreement. Our AI cameras are configured for counting: the analytics run on the camera, faces and bodies are masked automatically, identifying features such as face attributes are switched off, and only numbers reach the platform. For privacy-sensitive spaces we use LiDAR or radar, which capture no images.
+Yes, as the second of our two options. AI cameras suit wide outdoor areas, streets with mixed people and vehicle traffic, and sites that also need security, safety or demographic insight. The features on each camera are agreed with you when we scope the site, from counting-only with faces and bodies masked to the full set, including video, face detection and alerts. For privacy-sensitive spaces, our LiDAR and radar sensors capture no images at all.
 
 ### Can people be identified?
-No. Data is masked at source and no personal information such as faces or names is collected. The system measures how places are used, not who uses them.
+Not with our sensors: LiDAR and radar collect no images or personal information. With AI cameras it depends on the features you choose. Video, face snapshots and person attributes can be switched on, or left off with faces and bodies masked.
 
 ### Does Place Performance use facial recognition?
-No. Place Performance does not use facial recognition and does not identify individuals.
+No. Place Performance does not use facial recognition. Where you enable it, AI cameras can detect faces and estimate attributes such as age and gender, but they do not match faces to identities.
 
 ### What data is collected?
-Counts of people entering and leaving, occupancy, dwell time, movement between zones and, where enabled and supported, anonymous demographic estimates. Outdoors it can also count cyclists and vehicles.
+With sensors: counts of people entering and leaving, occupancy, dwell time, movement between zones, and cyclists and vehicles outdoors. With AI cameras you can add heat maps, vehicle types, demographic estimates, person and vehicle attributes, video, and safety and security alerts, depending on the features you choose.
 
 ### Who can access the data?
 Only users in your organisation with an assigned role. Access can be limited to specific sites, single sign-on can be enforced, and administrative actions are recorded in an audit log.
 
 ### Does it support Australian privacy obligations?
-Anonymous, edge-processed counting with minimal data collection is designed to support organisations' obligations under Australian privacy law. Contact us for documentation to support your privacy impact assessment.
+Our LiDAR and radar sensors provide anonymous, edge-processed counting with minimal data collection, designed to support organisations' obligations under Australian privacy law. With AI cameras, the features you enable determine what is collected. Contact us for documentation to support your privacy impact assessment.
 
 ### How long does a demo take?
 A walkthrough takes about 30 minutes and focuses on your sector and the questions you want to answer.
@@ -511,11 +511,17 @@ Over 99% in typical outdoor conditions, validated against a manual count on site
 ### Does radar capture images?
 No. It reads radio echoes only, so no images are captured, stored or sent.
 
-### Do the AI cameras record or send video?
-No. The cameras are configured for counting: the analytics run on the camera and only counts, occupancy and alerts reach the platform, never video.
+### Can the AI cameras record or stream video?
+Yes, if you choose. Video can go to your own systems, such as a recorder or video management system, to the Place Performance platform, or stay on the camera with up to 1 TB of storage. It can also stay switched off, so only counts and alerts leave the camera.
 
 ### Can the cameras identify people?
-No. Faces and bodies are masked automatically, face attributes such as age and gender are switched off, and Place Performance does not use facial recognition.
+Place Performance does not use facial recognition, so the cameras do not match faces to names. Where you enable them, cameras can capture face snapshots, estimate age and gender and record attributes such as clothing colour. You can also leave these off and mask faces and bodies.
+
+### What alerts can the cameras raise?
+Intrusion, entering or leaving a region, line crossing, loitering, objects left behind or removed, falls, violent behaviour, missing hard hats or hi-vis vests, and camera tampering. Each one is optional.
+
+### Who decides which features are switched on?
+You do. We agree the features for each camera when we scope the site, and they can be changed later as your needs change.
 
 ### Can it count vehicles by type?
 Yes. The camera recognises bicycles, e-scooters, motorcycles, cars, buses and trucks, so mixed streets and car park entries can be broken down by mode.
@@ -527,7 +533,7 @@ Yes. Infrared illumination reaches up to 65 m, so the camera keeps counting aft
 Accuracy depends on mounting height, angle and how busy the scene is, so every camera is validated against a manual count on site rather than quoted from a brochure.
 
 ### When would you choose a camera over LiDAR or radar?
-When a site is too wide, too exposed or too far away for an overhead sensor, or when you need vehicle types. For privacy-sensitive indoor spaces, LiDAR remains the better choice.
+When a site is too wide or exposed for an overhead sensor, when you need vehicle types, or when you want security, safety, demographics or video as well as counts. Where privacy matters most, LiDAR and radar remain the better choice.
 
 ### How do you measure space utilisation on a university campus?
 Sensors count how many people are in each room or zone throughout the day. Comparing measured occupancy with each room's capacity and its bookings shows true utilisation by room, building and time of week.
@@ -536,7 +542,7 @@ Sensors count how many people are in each room or zone throughout the day. Compa
 Yes. Live occupancy can be shown on floorplans so students and staff can see which study rooms and library areas have space right now.
 
 ### Does campus people counting identify students?
-No. Counting is processed on the device and only anonymous numbers are sent, with no images or personal information collected.
+Not with our LiDAR and radar sensors: counting is processed on the device and only anonymous numbers are sent, with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.
 
 ### Can utilisation data support capital planning?
 Yes. Trends and forecasts show whether more space is genuinely needed or existing space could be used better, before committing to new buildings.
@@ -554,7 +560,7 @@ LiDAR counters at each entrance count people in and out, with additional sensors
 Yes. Each zone is drawn on a floorplan and shows its live headcount, coloured by how full it is, with alerts before limits are reached.
 
 ### Is library people counting anonymous?
-Yes. Processing happens on the device and no images or personal information are collected, only anonymous counts.
+Yes, with our LiDAR and radar sensors. Processing happens on the device and no images or personal information are collected, only anonymous counts. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.
 
 ### Can visitation data be used for funding reports?
 Yes. Scheduled reports provide consistent, independent visitation numbers for annual reports, grant applications and briefings.
@@ -575,7 +581,7 @@ Yes. Point-of-sale integrations combine visits with sales to calculate conversio
 Yes. Queue sensors measure queue length and wait time, with alerts when service targets are at risk.
 
 ### Does footfall counting identify shoppers?
-No. Counting is anonymous and processed on the device, with no images or personal information collected.
+Not with our LiDAR and radar sensors, which count anonymously on the device with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.
 
 ### Can footfall be reported to owners automatically?
 Yes. Scheduled reports deliver footfall, dwell and zone performance to owners and managers weekly, monthly or quarterly.
@@ -590,13 +596,13 @@ Counters at each gate measure people entering and leaving, giving a live attenda
 Yes. Temporary deployments are available for festivals and single events, as well as permanent systems for venues.
 
 ### Can it cover concourses and forecourts?
-Yes. AI cameras on walls or poles cover wide concourses, forecourts and gate plazas, counting people in zones, showing where crowds gather with heat maps, and alerting staff to crowding or unattended items. Analytics run on the camera and only counts and alerts reach the platform.
+Yes. AI cameras on walls or poles cover wide concourses, forecourts and gate plazas, counting people in zones, showing where crowds gather with heat maps, and alerting staff to crowding or unattended items. Video is available if you choose to switch it on.
 
 ### Who receives capacity alerts?
 Alerts can go to individuals or teams by SMS, Microsoft Teams, email or in-app, with escalation if an alert is not acknowledged.
 
 ### Is venue crowd counting anonymous?
-Yes. Processing happens on the device and only anonymous counts are sent.
+With our LiDAR and radar sensors, yes: processing happens on the device and only anonymous counts are sent. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.
 
 ### Can it show which gates are busiest?
 Yes. Entry counts and arrival rates by gate show where pressure is building, so staff can be redeployed or patrons redirected.
@@ -626,7 +632,7 @@ Sensors mounted on poles, awnings or facades count pedestrians passing a point a
 Yes. Comparing activity during an event, or before and after a project, with normal patterns shows the change it created.
 
 ### Does street counting record images of people?
-No images are recorded or sent. Radar and LiDAR capture no images at all, and where an AI camera is used, the analytics run on the camera, faces and bodies are masked, and only anonymous counts are transmitted.
+Not with our radar and LiDAR sensors, which capture no images at all. Where an AI camera is used, video is a feature you choose: it can stay off, with faces and bodies masked and only counts sent, or be switched on.
 
 ### Can it count cyclists and vehicles too?
 Yes. Cyclist and vehicle counting can be added at locations where it is needed, and an AI camera can break vehicles down by type, from bicycles and e-scooters to cars, buses and trucks.
@@ -647,7 +653,7 @@ Power and connectivity are assessed for each site, and the technology is chosen 
 Yes. Measuring before and after a new path, playground or facility shows how visitation changed.
 
 ### Is park visitation counting anonymous?
-Yes. Only anonymous counts are collected, with processing on the device.
+With our LiDAR and radar sensors, yes: only anonymous counts are collected, with processing on the device. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.
 
 ### Can it count cyclists separately from pedestrians?
 Yes. Where needed, technology is selected that distinguishes cyclists from pedestrians and records their direction.
@@ -668,7 +674,7 @@ Yes. Occupancy can be shared with HVAC and lighting controls so empty floors are
 Yes. Sensors in meeting rooms measure actual occupancy, which can be compared with bookings to identify rooms that are booked but empty or the wrong size.
 
 ### Does it track individual employees?
-No. Counting is anonymous, with processing on the device and no images or personal information collected.
+Not with our LiDAR and radar sensors, which count anonymously on the device with no images or personal information collected. If you choose AI cameras, you decide which features, such as video or demographics, are switched on.
 
 ### How can agencies measure office utilisation?
 Sensors measure occupancy on every floor over time, showing average and peak utilisation by day and identifying under-used space.
@@ -704,7 +710,7 @@ The best system depends on where you are counting and who will run it. For most 
 Yes. Many people counting products are overseas hardware brands installed through third-party resellers. Place Performance is an end-to-end Australian alternative: one team surveys, supplies, installs, calibrates, runs the platform and supports it, indoors and outdoors.
 
 ### Do I need cameras to count people?
-No. Most Place Performance sites count with LiDAR and radar, which use depth and movement rather than recognisable images. Where a wide area or mixed people and vehicle traffic suits a camera better, we offer AI cameras configured for anonymous counting. Either way counting is processed on the device and only anonymous numbers leave it.
+No. Most Place Performance sites count with LiDAR and radar, which use depth and movement rather than recognisable images. Where a wide area or mixed people and vehicle traffic suits a camera better, we offer AI cameras, which can also add video, demographics, and safety and security alerts if you choose.
 
 ### What is the difference between LiDAR and camera people counting?
 LiDAR and depth sensors map a space in three dimensions with pulses of light and count people by shape and movement, not by their faces. They work in any light, including darkness, and do not capture recognisable images, which suits privacy-sensitive places. Camera counting relies on the image itself, which raises privacy and lighting considerations.
@@ -731,7 +737,7 @@ Space utilisation is how much a room, floor or building is actually used compare
 Anonymous counting measures people without identifying them. Counting is processed on the device using shape, depth or movement, so no images or personal information leave the sensor.
 
 ### Does people counting use cameras?
-Not necessarily. Depth and movement sensors count people by shape without capturing recognisable images. Where a camera suits the site better, an AI camera counts on the device too, so in every case only anonymous numbers leave it.
+Not necessarily. Depth and movement sensors count people by shape without capturing recognisable images. Where a camera suits the site better, an AI camera counts on the device too, and can add video and demographics if you choose them.
 
 ### How does a people counter know direction?
 Sensors track a person as they cross a line or move through a zone, so they record entries and exits separately and can measure flow between areas.
