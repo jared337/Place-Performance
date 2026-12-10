@@ -183,6 +183,7 @@ place_page('stadiums-and-venues', 'Crowd capacity monitoring for stadiums and ve
     R('councils', 'Councils &amp; civic', 'How councils manage event crowds'), R('foreshores', 'Parks &amp; foreshores', 'Outdoor event spaces'), R('shopping', 'Shopping centres', 'Peak crowd management')],
    [('How do venues monitor crowd capacity in real time?', 'Counters at each gate measure people entering and leaving, giving a live attendance figure. Zone sensors compare occupancy in each area with its limit and raise alerts before limits are reached.'),
     ('Can counting be set up for a one-off event?', 'Yes. Temporary deployments are available for festivals and single events, as well as permanent systems for venues.'),
+    ('Can it cover concourses and forecourts?', 'Yes. AI cameras on walls or poles cover wide concourses, forecourts and gate plazas, counting people in zones, showing where crowds gather with heat maps, and alerting staff to crowding or unattended items. Analytics run on the camera and only counts and alerts reach the platform.'),
     ('Who receives capacity alerts?', 'Alerts can go to individuals or teams by SMS, Microsoft Teams, email or in-app, with escalation if an alert is not acknowledged.'),
     ('Is venue crowd counting anonymous?', 'Yes. Processing happens on the device and only anonymous counts are sent.')],
    'Crowd capacity monitoring')
@@ -232,10 +233,10 @@ place_page('streets-and-laneways', 'Pedestrian counting for streets and laneways
    [R('parks', 'Parks, trails &amp; streets', 'Outdoor counting'), R('councils', 'Councils &amp; civic', 'Town centres and events'), R('retail', 'Retail &amp; precincts', 'Precinct footfall'),
     R('ai', 'AI &amp; forecasting', 'Seasonal forecasts'), R('privacy', 'Privacy by design', 'Anonymous counting'),
     R('parks', 'Parks, trails &amp; streets', 'Pedestrian, cyclist and vehicle counting'), R('shopping', 'Shopping centres', 'Footfall inside the centre'), R('foreshores', 'Parks &amp; foreshores', 'Visitation outdoors')],
-   [('How are pedestrians counted on a street?', 'Sensors mounted on poles, awnings or facades count pedestrians passing a point and their direction, using technology chosen for each location.'),
+   [('How are pedestrians counted on a street?', 'Sensors mounted on poles, awnings or facades count pedestrians passing a point and their direction, using technology chosen for each location, such as radar for a footpath or an AI camera to cover a whole street or laneway.'),
     ('Can it measure the impact of an event or streetscape project?', 'Yes. Comparing activity during an event, or before and after a project, with normal patterns shows the change it created.'),
-    ('Does street counting record images of people?', 'No. Counting is processed on the device and only anonymous counts are transmitted.'),
-    ('Can it count cyclists and vehicles too?', 'Yes. Cyclist and vehicle counting can be added at locations where it is needed.')],
+    ('Does street counting record images of people?', 'No images are recorded or sent. Radar and LiDAR capture no images at all, and where an AI camera is used, the analytics run on the camera, faces and bodies are masked, and only anonymous counts are transmitted.'),
+    ('Can it count cyclists and vehicles too?', 'Yes. Cyclist and vehicle counting can be added at locations where it is needed, and an AI camera can break vehicles down by type, from bicycles and e-scooters to cars, buses and trucks.')],
    'Pedestrian counting')
 
 place_page('parks-and-foreshores', 'Visitation counting for parks and foreshores.',
@@ -258,7 +259,7 @@ place_page('parks-and-foreshores', 'Visitation counting for parks and foreshores
    [R('parks', 'Parks, trails &amp; streets', 'Outdoor counting'), R('councils', 'Councils &amp; civic', 'Open space planning'), R('ai', 'AI &amp; forecasting', 'Seasonal forecasts'),
     R('realtime', 'Real time', 'Live event numbers'), R('privacy', 'Privacy by design', 'Anonymous counting'),
     R('parks', 'Parks, trails &amp; streets', 'Pedestrian and cyclist counting'), R('streets', 'Streets &amp; laneways', 'Pedestrian counts in town centres'), R('venues', 'Stadiums &amp; venues', 'Outdoor events')],
-   [('How do you count visitors in a park?', 'Sensors at entries, paths and key points count pedestrians and cyclists and their direction, using technology selected for each outdoor location.'),
+   [('How do you count visitors in a park?', 'Sensors at entries, paths and key points count pedestrians and cyclists and their direction, using technology selected for each outdoor location. Large lawns, plazas and foreshore promenades can be covered by an AI camera on a pole, which counts zones and shows where people gather with a heat map.'),
     ('Can park counters run without mains power?', 'Power and connectivity are assessed for each site, and the technology is chosen to suit what is available, including remote locations.'),
     ('Can it measure the effect of a new facility?', 'Yes. Measuring before and after a new path, playground or facility shows how visitation changed.'),
     ('Is park visitation counting anonymous?', 'Yes. Only anonymous counts are collected, with processing on the device.')],
@@ -326,7 +327,7 @@ places_hub = (
 )
 PLACES_FAQS = [
     ('What kinds of places can Place Performance measure?', 'Indoor places such as libraries, university buildings, shopping centres, offices and government buildings, and outdoor places such as streets, laneways, parks, foreshores, trails and event spaces.'),
-    ('Are different sensors used indoors and outdoors?', 'Yes. Indoors, LiDAR counters are typically used at entrances and over zones, and across open areas for crowds. Outdoors, sensors are chosen for each environment to count pedestrians, cyclists and vehicles.'),
+    ('Are different sensors used indoors and outdoors?', 'Yes. Indoors, LiDAR counters are typically used at entrances and over zones, and across open areas for crowds. Outdoors, sensors are chosen for each environment: radar for paths and roads in any weather, and AI cameras for wide areas such as plazas, streets and car park entries, counting pedestrians, cyclists and vehicles.'),
     ('How is a sensor plan chosen for each place?', 'Every location starts with a site survey covering entrances, layout, ceiling heights, mounting options, power, connectivity and privacy needs. The sensor plan is then designed around the questions you want to answer.'),
     ('Can temporary counting be used for events?', 'Yes. Temporary deployments suit festivals, markets and short studies, alongside permanent installations for ongoing monitoring.'),
     ('Can one organisation measure several types of place?', 'Yes. All places appear in one platform with consistent metrics, so different kinds of site can be compared side by side.'),
