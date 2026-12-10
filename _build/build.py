@@ -344,8 +344,8 @@ def page(slug, title, desc, body, faqs=None, crumbs=None, service=None, audience
 HOME_FAQS = [
     ('What is Place Performance?', 'Place Performance is an end-to-end people counting and place analytics service. It combines privacy-safe sensors, professional installation, a real-time analytics platform and AI insights so any organisation that runs buildings, venues or public spaces can see how their places are used and plan with evidence.'),
     ('What does Place Performance measure?', 'It measures visitor counts, entries and exits, live occupancy against capacity, peak periods, dwell time, repeat visitation, movement between zones and, outdoors, pedestrians, cyclists and vehicles. Metrics roll up from a single room to a whole portfolio of sites.'),
-    ('Is the hardware included?', 'Yes. The sensors are selected for each environment, then designed, supplied, installed, commissioned and supported by Place Performance in Australia, so you deal with one partner from sensor to insight.'),
-    ('Does it identify people?', 'No. Counting happens on the device and data is masked at source, so only anonymous numbers leave the site. The approach is to measure the place, not the person. See <a href="{R}privacy-by-design/">Privacy by design</a>.'),
+    ('Is the hardware included?', 'Yes. The sensors, whether LiDAR and radar or AI cameras, are selected for each environment, then designed, supplied, installed, commissioned and supported by Place Performance in Australia, so you deal with one partner from sensor to insight.'),
+    ('Does it identify people?', 'No. Counting happens on the device and data is masked at source, so only anonymous numbers leave the site. LiDAR and radar sensors capture no images at all, and AI cameras send counts only, never video, with faces and bodies masked and face attributes switched off. The approach is to measure the place, not the person. See <a href="{R}privacy-by-design/">Privacy by design</a>.'),
     ('Who is it for?', 'It is built for local councils, universities and TAFEs, state and federal government agencies, commercial property owners, shopping centres and precinct managers, and anyone responsible for libraries, civic centres, venues, parks, trails or streets.'),
     ('How quickly can we get started?', 'Most organisations start with a pilot at one site. After a site survey and sensor plan, a pilot is typically live in weeks rather than months, and you can add sites and capability levels as you grow.'),
 ]
@@ -1204,6 +1204,18 @@ solution('parks-and-streets', 'Parks, trails &amp; streets', 'Pedestrian, cyclis
          'Pedestrian, cyclist and vehicle counting for parks, trails, streets and public spaces, permanent or temporary, with before-and-after project analysis.', 'Pedestrian, cyclist and vehicle counting', 'Councils and public-realm managers')
 
 # ---------------- Privacy ----------------
+# The two sensing options and their privacy commitments, shown on the privacy and sensors pages.
+TWO_OPTIONS = (
+    head('Two options', 'Choose the sensing, keep the privacy.',
+         'Every site uses one of two options. Either way, counting happens on the device and only anonymous numbers reach Place Performance.') +
+    '<div class="fgrid fgrid-2 reveal">'
+    '<div class="fcard"><h4>Option 1: LiDAR and radar sensors</h4><p>Our standard sensors, for entrances, zones, paths and roads.</p>'
+    '<ul class="hw-spec"><li>3D depth or radar signatures only, no images at all</li><li>Counting on the device</li><li>Only anonymous counts leave the site</li><li>The best fit for privacy-sensitive spaces</li></ul></div>'
+    '<div class="fcard"><h4>Option 2: AI cameras</h4><p>For wide areas, long sightlines and vehicle types, with privacy settings fixed on every camera.</p>'
+    '<ul class="hw-spec"><li>Counts only, never video</li><li>Faces and bodies masked automatically</li><li>Face attributes such as age and gender switched off</li><li>Analytics run on the camera itself</li></ul></div>'
+    '</div>'
+)
+
 privacy_body = (
     page_hero('Privacy by design', 'Measure the place, not the person.',
               'Place Performance is built to understand how places are used without identifying who is there. Counting happens on the device, data is masked at source, and only anonymous numbers leave the site.',
@@ -1216,11 +1228,12 @@ privacy_body = (
         ('Role-based access', 'Users see only the sites and features their role allows, with single sign-on support.'),
         ('Audit trail', 'Administrative actions are logged for traceability and accountability.'),
     ])) +
-    section(split(shot('device', 'Device record showing privacy mode on'), copy('Device level', 'Privacy settings you can verify.', 'Every device record shows its privacy mode and configuration. Demographic estimates are optional, anonymised and only used where hardware supports them and you choose to enable them.')), 'sec-tint')
+    section(split(shot('device', 'Device record showing privacy mode on'), copy('Device level', 'Privacy settings you can verify.', 'Every device record shows its privacy mode and configuration. Demographic estimates are optional, anonymised and only used where hardware supports them and you choose to enable them.')), 'sec-tint') +
+    section(TWO_OPTIONS)
 )
 PRIVACY_FAQS = [
     ('Do the sensors record video?', 'No video is streamed to or stored by the platform. LiDAR and radar sensors never capture images at all. Every device, including our AI cameras, processes what it detects on the device and sends only anonymous counts and occupancy numbers.'),
-    ('Do you use cameras?', 'Only where a camera is the best tool for the site, such as a wide outdoor area or a street with mixed people and vehicle traffic, and only with your agreement. Our AI cameras are configured for counting: the analytics run on the camera, faces and bodies are masked automatically, identifying features such as face attributes are switched off, and only numbers reach the platform. For privacy-sensitive spaces we use LiDAR or radar, which capture no images.'),
+    ('Do you use cameras?', 'AI cameras are the second of our two options, used only where a camera is the best tool for the site, such as a wide outdoor area or a street with mixed people and vehicle traffic, and only with your agreement. Our AI cameras are configured for counting: the analytics run on the camera, faces and bodies are masked automatically, identifying features such as face attributes are switched off, and only numbers reach the platform. For privacy-sensitive spaces we use LiDAR or radar, which capture no images.'),
     ('Can people be identified?', 'No. Data is masked at source and no personal information such as faces or names is collected. The system measures how places are used, not who uses them.'),
     ('Does Place Performance use facial recognition?', 'No. Place Performance does not use facial recognition and does not identify individuals.'),
     ('What data is collected?', 'Counts of people entering and leaving, occupancy, dwell time, movement between zones and, where enabled and supported, anonymous demographic estimates. Outdoors it can also count cyclists and vehicles.'),
@@ -1407,9 +1420,8 @@ hardware_body = (
         '<div class="hw-use"><span class="hw-use-ico"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M12 4L4 20M12 4l8 16"/><path d="M12 11l-4.5 9M12 11l4.5 9"/></svg></span><h4>Remote or pop-up sites</h4><p>Battery and solar radar with 4G measures a trail, a roadside or a single event with no mains power or wired network.</p></div>'
         '<div class="hw-use"><span class="hw-use-ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg></span><h4>A mixed portfolio</h4><p>Different sensors across your sites, all feeding one platform and one set of reports.</p></div>'
         '</div>', 'sec-tint') +
-    section(head('Always anonymous', 'Measure the place, not the person.',
-        'Whatever the technology, counting happens on the device and only anonymous numbers leave the site. LiDAR and radar capture depth or radar signatures, never images. Where we use an AI camera, the analytics run on the camera, faces and bodies are masked automatically, identifying features such as face attributes stay switched off, and Place Performance receives counts, never video.') +
-        '<p style="text-align:center;margin-top:8px"><a class="link-arrow" href="{R}privacy-by-design/">How counting stays anonymous</a></p>') +
+    section(TWO_OPTIONS +
+        '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}privacy-by-design/">How counting stays anonymous</a></p>') +
     section(head('One partner', 'Specified, installed and supported by us.',
         'We assess each site, specify the right mix of technologies, then supply, install, commission and support every sensor and camera as one service. You deal with one Australian partner, whatever is on your sites.'), 'sec-tint')
 )

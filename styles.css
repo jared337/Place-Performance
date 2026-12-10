@@ -528,6 +528,7 @@ p { margin: 0; }
 /* feature cards */
 .fgrid { display: grid; gap: 18px; }
 .fgrid-3 { grid-template-columns: repeat(3, 1fr); }
+.fgrid-2 { grid-template-columns: repeat(2, 1fr); max-width: 920px; margin: 0 auto; }
 .fcard { display: block; background: #fff; border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow-soft); color: var(--body); transition: transform .3s var(--ease), box-shadow .3s; }
 a.fcard:hover { transform: translateY(-4px); box-shadow: var(--shadow-card); }
 .fcard h4 { font-size: 18px; margin-bottom: 8px; }
@@ -627,7 +628,7 @@ a.fcard:hover { transform: translateY(-4px); box-shadow: var(--shadow-card); }
   .dd-panel { width: 480px; }
 }
 @media (max-width: 760px) {
-  .fgrid-3, .pgrid, .ticks-grid { grid-template-columns: 1fr; }
+  .fgrid-3, .fgrid-2, .pgrid, .ticks-grid { grid-template-columns: 1fr; }
   .page-hero { padding: 110px 0 70px; }
   .nav.open .nav-links { max-height: calc(100vh - 68px); overflow-y: auto; }
   .nav.open .nav-dd .dd-panel { position: static; opacity: 1; visibility: visible; transform: none; width: auto; box-shadow: none; padding: 4px 0 0 10px; grid-template-columns: 1fr; }

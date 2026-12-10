@@ -71,10 +71,10 @@ Place Performance is an end-to-end people counting and place analytics service. 
 It measures visitor counts, entries and exits, live occupancy against capacity, peak periods, dwell time, repeat visitation, movement between zones and, outdoors, pedestrians, cyclists and vehicles. Metrics roll up from a single room to a whole portfolio of sites.
 
 ### Is the hardware included?
-Yes. The sensors are selected for each environment, then designed, supplied, installed, commissioned and supported by Place Performance in Australia, so you deal with one partner from sensor to insight.
+Yes. The sensors, whether LiDAR and radar or AI cameras, are selected for each environment, then designed, supplied, installed, commissioned and supported by Place Performance in Australia, so you deal with one partner from sensor to insight.
 
 ### Does it identify people?
-No. Counting happens on the device and data is masked at source, so only anonymous numbers leave the site. The approach is to measure the place, not the person. See Privacy by design.
+No. Counting happens on the device and data is masked at source, so only anonymous numbers leave the site. LiDAR and radar sensors capture no images at all, and AI cameras send counts only, never video, with faces and bodies masked and face attributes switched off. The approach is to measure the place, not the person. See Privacy by design.
 
 ### Who is it for?
 It is built for local councils, universities and TAFEs, state and federal government agencies, commercial property owners, shopping centres and precinct managers, and anyone responsible for libraries, civic centres, venues, parks, trails or streets.
@@ -428,7 +428,7 @@ Power and connectivity are assessed for each location during design, and the tec
 No video is streamed to or stored by the platform. LiDAR and radar sensors never capture images at all. Every device, including our AI cameras, processes what it detects on the device and sends only anonymous counts and occupancy numbers.
 
 ### Do you use cameras?
-Only where a camera is the best tool for the site, such as a wide outdoor area or a street with mixed people and vehicle traffic, and only with your agreement. Our AI cameras are configured for counting: the analytics run on the camera, faces and bodies are masked automatically, identifying features such as face attributes are switched off, and only numbers reach the platform. For privacy-sensitive spaces we use LiDAR or radar, which capture no images.
+AI cameras are the second of our two options, used only where a camera is the best tool for the site, such as a wide outdoor area or a street with mixed people and vehicle traffic, and only with your agreement. Our AI cameras are configured for counting: the analytics run on the camera, faces and bodies are masked automatically, identifying features such as face attributes are switched off, and only numbers reach the platform. For privacy-sensitive spaces we use LiDAR or radar, which capture no images.
 
 ### Can people be identified?
 No. Data is masked at source and no personal information such as faces or names is collected. The system measures how places are used, not who uses them.
