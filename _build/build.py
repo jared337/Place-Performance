@@ -101,6 +101,15 @@ def cta_band():
 </section>'''
 
 
+def gear(items, cols=3):
+    """Product photo cards. items: (image in assets/hardware, alt, title, text, href or None)"""
+    out = ''
+    for img, alt, title, text, href in items:
+        inner = '<img src="{R}assets/hardware/%s.jpg" alt="%s" width="800" height="600" loading="lazy"><div><h4>%s</h4><p>%s</p></div>' % (img, alt, title, text)
+        out += '<a class="gear" href="%s">%s</a>' % (href, inner) if href else '<div class="gear">%s</div>' % inner
+    return '<div class="fgrid fgrid-%d reveal">%s</div>' % (cols, out)
+
+
 def page_hero(eyebrow, h1, lead, visual='', crumbs=None, ctas=True):
     bc = ''
     if crumbs:
@@ -786,58 +795,54 @@ for _d in DEPLOYMENTS:
     deployment_page(_d)
 
 # ---------------- Platform ----------------
+def screen_tour(items):
+    # items: (level, title, text, screen, alt)
+    return ''.join('<div class="tour%s reveal"><div class="tour-copy"><span class="tour-num">%s</span><h3>%s</h3><p>%s</p></div>%s</div>' % (
+        ' tour-rev' if n % 2 else '', lvl, title, text, shot(src, alt)) for n, (lvl, title, text, src, alt) in enumerate(items))
+
+
+def screen_cards(items):
+    # items: (screen, alt, title, text, href or None)
+    out = ''
+    for src, alt, title, text, href in items:
+        inner = '<img src="{R}assets/screens/%s.jpg" alt="%s" loading="lazy"><h4>%s</h4><p>%s</p>' % (src, escape(alt), title, text)
+        out += '<a class="fcard" href="%s">%s</a>' % (href, inner) if href else '<div class="fcard">%s</div>' % inner
+    return '<div class="fgrid fgrid-3 svc-plat reveal">%s</div>' % out
+
+
 platform_body = (
-    page_hero('Platform', 'One platform from the sensor to the decision.',
-              'Place Performance brings together proven sensing hardware, local installation and support, and an analytics and AI platform. You get trustworthy numbers from day one and the intelligence to act on them.',
-              shot('place-site', 'Place Performance site dashboard with live occupancy, floor stack and satellite map'),
+    page_hero('Platform', 'See how every place is performing.',
+              'Live dashboards show how many people are in your places, where they go and when it gets busy. We supply and install the hardware that feeds them.',
+              shot('home', 'Home dashboard with visitors today, people on site now and a live map of six sites'),
               [('Home', '{R}'), ('Platform', None)]) +
-    section(head('How it works', 'Four layers, delivered as one service.') + '''
-    <div class="pipeline reveal">
-      <div class="pipe-step"><div class="pipe-ico"><svg viewBox="0 0 24 24"><path d="M4 7h11l3-3v16l-3-3H4z"/><circle cx="9" cy="12" r="2.5"/></svg></div><h3>1. Sensors</h3><p>LiDAR counters at entrances, in spaces and across open areas, plus radar and AI cameras for cyclists, vehicles and wide outdoor areas.</p></div>
-      <div class="pipe-flow"><span></span><span></span><span></span></div>
-      <div class="pipe-step"><div class="pipe-ico"><svg viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg></div><h3>2. Edge processing</h3><p>Counting happens on the device. Sensors send only anonymous counts; AI cameras send counts, alerts and, if you choose, video.</p></div>
-      <div class="pipe-flow"><span></span><span></span><span></span></div>
-      <div class="pipe-step"><div class="pipe-ico"><svg viewBox="0 0 24 24"><path d="M7 18a5 5 0 1 1 1-9.9A6 6 0 0 1 19.5 10 4 4 0 0 1 18 18z"/></svg></div><h3>3. Analytics platform</h3><p>Live occupancy, floorplans, trends, benchmarking, alerts and reports across every site, space and zone.</p></div>
-      <div class="pipe-flow"><span></span><span></span><span></span></div>
-      <div class="pipe-step"><div class="pipe-ico"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></div><h3>4. AI insight</h3><p>Forecasts, scenario planning, ranked recommendations and a Place Assistant you can ask in plain English.</p></div>
-    </div>''') +
-    section(head('The sensor', 'How the counting actually works.',
-                 'Most of our sensors use LiDAR, pulses of light that map the space in 3D, to detect people by their shape and movement rather than their faces. Mounted overhead at an entrance, or positioned to cover an open area or a crowd, each one counts precisely without ever identifying anyone.') + '<div class="illus-wide reveal">' + illus('crowd') + '</div>' + cards([
-        ('LiDAR 3D sensing', 'LiDAR maps the space in 3D with light, not a camera, so people are counted by shape and movement, never by their faces. One unit can cover an entrance, a wide walkway or an open area.', None),
-        ('Counting on the device', 'A processor inside each unit turns the LiDAR data into counts on the spot. Only anonymous numbers ever leave it, the sensor captures depth, not images.', '{R}privacy-by-design/'),
-        ('Accurate in any light', 'Up to 99.8% counting accuracy, held steady through busy crowds and in any lighting, LiDAR works just as well in the dark as in daylight.', None),
-        ('Groups and direction understood', 'On-device processing counts people in and out, separates groups and filters out repeat passes, so the numbers reflect genuine visits.', None),
-        ('One cable to fit', 'A single network cable carries both power and data, so a unit goes in quickly and cleanly with little disruption to the space.', None),
-        ('Built to keep running', 'A sealed, weather-resistant housing rated for years of continuous, unattended operation, indoors or outdoors.', None),
-    ]) + '<p style="margin-top:28px;text-align:center"><a class="link-arrow" href="{R}sensors/">The full range of sensors we use, from LiDAR and radar to AI cameras</a></p>', 'sec-tint') +
-    section(head('On site', 'What the sensor sees on the ground.',
-                 'The sensor projects a 3D field over the space and a count line across it. Anyone crossing is counted as an anonymous shape, no faces, no images.') + '<div class="reveal">' + lidar_photo() + '</div>') +
-    section(split(SENSOR_VIS,
-                  copy('Hardware included', 'We start with your question, not with a device.',
-                       'Every place is different. Before anything is installed, our team assesses the environment, movement patterns, coverage, connectivity, power and privacy needs, then selects the technology that fits.',
-                       '<ol class="steps-list"><li><b>Assess.</b> What do you need to understand, and where? Entrances, floors, rooms, paths, roads or open spaces.</li><li><b>Select.</b> LiDAR counters for entrances, open areas and crowds, radar for paths and roads, and AI cameras for wide outdoor areas and vehicle types.</li><li><b>Install and commission.</b> Designed, supplied, installed and calibrated by our Australian team, permanent or temporary.</li><li><b>Support.</b> Every device reports a heartbeat. Local experts keep the system accurate and expand it as your needs change.</li></ol>'))) +
-    section(head('One service', 'Proven hardware, local expertise and an intelligent platform, delivered together.') + '''
-    <div class="pillar-grid reveal">
-      <div class="partner"><span class="partner-role">Proven hardware</span><h4>Sensors and AI cameras</h4><p>Commercial-grade LiDAR counters, plus radar and AI cameras for cyclists, vehicles and wide outdoor spaces, all counting on the device. Sensors collect no personal data, and on cameras you choose the features.</p><a class="link-arrow" href="{R}privacy-by-design/">How privacy works</a></div>
-      <div class="partner"><span class="partner-role">Local expertise</span><h4>Australian team</h4><p>We survey, design, install, calibrate and support every deployment, from the first site visit to ongoing maintenance and expansion.</p><a class="link-arrow" href="{R}platform/">How we deliver</a></div>
-      <div class="partner"><span class="partner-role">Intelligent platform</span><h4>Place Performance</h4><p>Real-time dashboards, live floorplans, alerts, reporting, forecasting and AI insights across every site, space and zone.</p><a class="link-arrow" href="{R}real-time/">See it in real time</a></div>
-    </div>''', 'sec-tint') +
-    section(head('Capabilities', 'Everything you need to measure, understand and act.') + cards([
-        ('Live occupancy', 'People present now against capacity, refreshed every few seconds.', '{R}real-time/'),
-        ('Live floorplans', 'Upload a plan, draw your rooms and watch them fill in real time.', '{R}real-time/'),
-        ('Heat maps &amp; flow', 'Where people gather in a zone and how they move between spaces.', None),
-        ('Alerts', 'Thresholds on occupancy, queues, sensor health and anomalies, with escalation.', '{R}real-time/'),
-        ('Reporting', 'Scheduled reports and board-ready executive packs, delivered automatically.', None),
-        ('Forecasting', 'Predicted visitation and occupancy with confidence ranges.', '{R}ai-forecasting/'),
-        ('Scenario planning', 'Test opening hours, capacity, staffing and layout before you commit.', '{R}ai-forecasting/'),
-        ('Place Assistant', 'Ask questions in plain English and get answers from your live data.', '{R}ai-forecasting/'),
-        ('Portfolio benchmarking', 'Rank sites, flag outliers and compare against peers.', None),
-        ('Integrations', 'Point of sale, Wi-Fi, building management, GIS, parking and ticketing.', None),
-        ('Device health', 'Every sensor on your plans with live status and uptime history.', None),
-        ('Security &amp; access', 'Roles, site-level permissions, single sign-on and an audit log.', '{R}privacy-by-design/'),
-    ])) +
-    section('<div class="tour reveal"><div class="tour-copy"><span class="tour-num">Reporting</span><h3>Reports that run themselves</h3><p>Weekly visitation summaries, monthly capacity reports and device health, scheduled to the right inboxes. Board-ready executive packs are generated each quarter.</p></div>' + shot('report', 'Weekly visitation summary report') + '</div>'
-            '<div class="tour tour-rev reveal"><div class="tour-copy"><span class="tour-num">Device health</span><h3>Data you can trust</h3><p>See every sensor on your floorplans with its live status. When a device goes quiet you are alerted, and the support team is already on it.</p></div>' + shot('device', 'Device record showing a LiDAR counter located on the floorplan') + '</div>', 'sec-tint')
+    section('''<div class="sec-head"><h2>The dashboards your team will use.</h2><p class="sec-lead">Each one is marked with the level it starts at. Every level includes the ones before it. The screens show sample data.</p></div>''' + screen_tour([
+        ('From Level 1, Essentials', 'Know your busy and quiet times', 'See the pattern of every week by hour and day. Set rosters, cleaning and opening hours around when people actually visit.', 'peak-periods', 'Grid of busy and quiet periods by hour and day, busiest on Saturday at 3pm'),
+        ('From Level 2, Insights', 'Watch rooms fill on your own floorplan', 'Upload a plan and draw your rooms. Each one shows how many people are in it now, and changes colour as it gets close to capacity.', 'floorplan', 'Live floorplan with the number of people in each room and an occupancy gauge'),
+        ('From Level 2, Insights', 'Find the spots people gather', 'Heat maps show where people concentrate in a zone. Drag the slider to replay the day and see how it changes.', 'heatmap', 'Heat map of a library children\'s area at midday'),
+        ('From Level 3, Professional', 'Compare all your sites on one screen', 'Rank every site side by side, and see which ones are behaving unusually before someone has to tell you.', 'portfolio', 'Portfolio overview with a map of sites ranked by score and a list of unusual sites'),
+        ('From Level 3, Professional', 'Hear about problems early', 'Set rules for crowding, queues and offline sensors. The right people are notified, and each alert is tracked until it is resolved.', 'alerts', 'Alerts screen with a feed of triggered alerts and the rules behind them'),
+        ('Level 4, Executive', 'Plan for the weeks ahead', 'See expected visits for the next 14 days, with the likely range, so you can prepare for a peak instead of reacting to it.', 'forecast', 'Forecast of visits for the next 14 days alongside actual visits'),
+    ]), '', 'dashboards') +
+    section('''<div class="sec-head"><h2>More of what you can see and do.</h2></div>''' + screen_cards([
+        ('report', 'Weekly visitation summary report', 'Scheduled reports', 'Weekly summaries sent to the right inboxes, or exported as PDF or CSV.', None),
+        ('device-map', 'Map of devices across sites and on a floorplan', 'Device health', 'Every sensor on a map, showing which are online and which need attention.', None),
+        ('visitor-flow', 'Paths people take between rooms on a floor', 'Visitor flow', 'From Insights level, see the most common paths between entrances, rooms and zones.', None),
+        ('alert-detail', 'An alert with its timeline and location on the floorplan', 'Alert history', 'From Professional level, see what happened, where and who was told.', '{R}real-time/'),
+        ('scenario', 'Scenario controls for opening hours, capacity and staffing', 'What-if planning', 'At Executive level, test opening hours, capacity and staffing before you commit.', '{R}ai-forecasting/'),
+        ('assistant', 'Place Assistant answering which zones are closest to capacity', 'Place Assistant', 'At Executive level, ask a question in plain English and get an answer from your live data.', '{R}ai-forecasting/'),
+    ]) + '<p style="margin-top:32px"><a class="link-arrow" href="{R}plans/">Compare what is in each level</a></p>', 'sec-tint') +
+    section('''<div class="sec-head"><h2>The hardware behind the numbers.</h2><p class="sec-lead">Good dashboards need good counts. We choose the right device for each location and supply it as part of the system.</p></div>''' + gear([
+        ('3d-counter', 'White ceiling-mounted people counter with two lenses', '3D people counters', 'Fitted above entrances to count people in and out.', '{R}sensors/3d-people-counters/'),
+        ('dome-camera', 'Dome camera beside a black box-style camera', 'AI cameras', 'For wide areas such as plazas, streets and car park entries.', '{R}sensors/ai-cameras/'),
+        ('compact-tower', 'Portable sensor tower, folded and standing on its tripod', 'Portable towers', 'For events and places without mains power.', '{R}sensors/portable-counting/'),
+    ]) + '<p style="margin-top:32px"><a class="link-arrow" href="{R}sensors/">See all the hardware</a></p>') +
+    section('''<div class="sec-head"><h2>Installed and supported by our team.</h2><p class="sec-lead">You deal with one Australian team, from the first site visit to ongoing support.</p></div>
+    <div class="qc reveal">
+      <div><h3>Survey and design</h3><ul class="ticks"><li>We visit and assess each location</li><li>You get a plan showing every device</li></ul></div>
+      <div><h3>Install and commission</h3><ul class="ticks"><li>We fit and connect every device</li><li>Counts are checked against a manual count on site</li></ul></div>
+      <div><h3>Support</h3><ul class="ticks"><li>We monitor the health of every device</li><li>We add sites and features as you grow</li></ul></div>
+    </div>
+    <p style="margin-top:32px"><a class="link-arrow" href="{R}#delivery">See how we deliver</a></p>''', 'sec-tint')
 )
 PLATFORM_FAQS = [
     ('What hardware does Place Performance use?', 'Place Performance uses commercial-grade LiDAR people counters for entrance, area and crowd counting, radar for outdoor paths and roads, and AI cameras for wide outdoor areas and vehicle types, plus specialist sensors where needed. Our team selects the right technology for each environment after assessing it.'),
@@ -847,8 +852,8 @@ PLATFORM_FAQS = [
     ('Can I see data for a single room as well as a whole portfolio?', 'Yes. Data is organised as portfolio, site, space and zone, so you can drill from all your locations to one building, one floor and a single room, with every metric rolling up automatically.'),
     ('How accurate is the data?', 'Accuracy depends on the sensor and environment, which is why each location is assessed and each device is calibrated during commissioning. Device health monitoring flags drift or outages so data quality stays high.'),
 ]
-page('platform', 'Platform: sensors, analytics & AI | Place Performance',
-     'How Place Performance works: LiDAR, radar and AI camera sensing, installation and support by our Australian team, edge processing, real-time analytics and AI, as one service.',
+page('platform', 'People counting dashboards & platform | Place Performance',
+     'See live occupancy, floorplans, heat maps, alerts, reports and forecasts for every site, with the hardware, installation and support included.',
      platform_body, PLATFORM_FAQS, [('Home', ''), ('Platform', 'platform/')])
 
 # ---------------- Real time ----------------
@@ -1395,15 +1400,6 @@ page('about', 'About us | Place Performance',
      about_body, None, [('Home', ''), ('About', 'about/')])
 
 # ---------------- Hardware ----------------
-def gear(items, cols=3):
-    """Product photo cards. items: (image in assets/hardware, alt, title, text, href or None)"""
-    out = ''
-    for img, alt, title, text, href in items:
-        inner = '<img src="{R}assets/hardware/%s.jpg" alt="%s" width="800" height="600" loading="lazy"><div><h4>%s</h4><p>%s</p></div>' % (img, alt, title, text)
-        out += '<a class="gear" href="%s">%s</a>' % (href, inner) if href else '<div class="gear">%s</div>' % inner
-    return '<div class="fgrid fgrid-%d reveal">%s</div>' % (cols, out)
-
-
 hardware_body = (
     page_hero('Sensors &amp; cameras', 'Sensors and cameras for every place.',
         'Choose from two options. Our LiDAR and radar sensors are the privacy-first choice: they count anonymously and capture no images. Our AI cameras are the full-capability choice: counting plus video, demographics and safety and security alerts, with the features you choose. We match the right mix to each site, then supply, install and support it all.',
