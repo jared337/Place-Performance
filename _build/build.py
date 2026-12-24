@@ -1270,6 +1270,26 @@ page('privacy-by-design', 'Privacy-safe people counting | Place Performance',
      privacy_body, PRIVACY_FAQS, [('Home', ''), ('Privacy by design', 'privacy-by-design/')])
 
 # ---------------- Contact ----------------
+def _sec(icon, title, text):
+    return '<li><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg><div><b>%s</b><span>%s</span></div></li>' % (icon, title, text)
+SECURITY = '<h2>Your data is looked after.</h2><ul class="trust-sec">' + (
+    _sec('<path d="M12 3l7.5 3v5.5c0 4.6-3.1 8-7.5 9.5-4.4-1.500-7.500-4.900-7.500-9.500V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/>', 'ISO 27001 certified', 'The international standard for managing information security.') +
+    _sec('<rect x="5" y="10.500" width="14" height="10" rx="2"/><path d="M8 10.500V7.500a4 4 0 0 1 8 0v3"/>', 'Controlled access', 'People see only the sites and features their role allows.') +
+    _sec('<path d="M6 3h9l4 4v14H6z"/><path d="M9 11h7M9 15h7"/>', 'Audit log', 'Administrative actions are recorded.') +
+    _sec('<circle cx="12" cy="8.500" r="4"/><path d="M4.500 20.500c.6-4 3.600-6 7.500-6s6.900 2 7.500 6"/><path d="M4 4l16 16"/>', 'No facial recognition', 'We count people. We never match a face to a name.')) + '</ul>'
+CUSTOMERS = '<h2>Events our team has counted.</h2><ul class="trust-logos">' + ''.join(
+    '<li><img src="{R}assets/customers/%s.png" alt="%s" loading="lazy"></li>' % x for x in [
+        ('ballarat-begonia-festival', 'Ballarat Begonia Festival'), ('ballarat-heritage-festival', 'Ballarat Heritage Festival'),
+        ('snowy-river-bush-festival', 'The Man from Snowy River Bush Festival'), ('sustainable-bne-festival', 'Sustainable BNE Festival')]) + (
+
+    '</ul><p class="trust-more">Also Spudfest in Trentham and Sunshine Lunar New Year. <a href="{R}deployments/">See our projects</a></p>')
+
+
+def trust(*parts):
+    """Reassurance under a contact form: security row, optionally customer logos."""
+    return '<section class="sec trust"><div class="wrap">%s</div></section>' % ''.join(parts)
+
+
 contact_body = page_hero('Contact', 'Book a demo.',
     'Tell us about your places and what you want to understand. We\'ll show you the platform with data that looks like yours and scope a pilot.'
     '</p><ol class="steps-list hero-steps">'
@@ -1286,6 +1306,7 @@ contact_body = page_hero('Contact', 'Book a demo.',
         <button class="btn btn-dark btn-lg" type="submit">Book a demo <i class="arr"></i></button>
         <p class="form-note" id="form-note">We'll be in touch within one business day.</p>
       </form></div>''', [('Home', '{R}'), ('Contact', None)], ctas=False)
+contact_body += trust(SECURITY)
 CONTACT_FAQS = [
     ('How long does a demo take?', 'A walkthrough takes about 30 minutes and focuses on your sector and the questions you want to answer.'),
     ('How soon can a pilot be live?', 'After a site survey and sensor plan, a pilot at one site is typically live within weeks rather than months.'),
@@ -1313,6 +1334,7 @@ quote_body = page_hero('Pricing', 'Get a quote.',
         <button class="btn btn-dark btn-lg" type="submit">Get a quote <i class="arr"></i></button>
         <p class="form-note" id="form-note">We'll send tailored pricing within one business day.</p>
       </form></div>''', [('Home', '{R}'), ('Plans', '{R}plans/'), ('Get a quote', None)], ctas=False)
+quote_body += trust(SECURITY)
 QUOTE_FAQS = [
     ('How is Place Performance priced?', 'Pricing is based on the number of sites and devices and the capability level you choose. Every quote covers the sensors, installation, commissioning, the platform and ongoing support.'),
     ('What do you need to prepare a quote?', 'A rough idea of how many sites and entrances you want to measure, and which outcomes matter most. Exact device counts are confirmed during the site survey.'),
@@ -1325,19 +1347,19 @@ page('quote', 'Get a quote | Place Performance',
 
 # ---------------- Talk to us ----------------
 talktous_body = page_hero('Contact', 'Contact us.',
-    'Have a question, or not sure where to start? Send a message and our team will get back to you. Want a walkthrough instead? <a href="{R}contact/">Book a demo</a>. After pricing? <a href="{R}quote/">Get a quote</a>.'
-    '</p><ol class="steps-list hero-steps">'
-    '<li><b>Ask anything.</b> The platform, privacy, hardware or how a pilot works.</li>'
-    '<li><b>Talk to a human.</b> A local team member, not a call centre.</li>'
-    '<li><b>No obligation.</b> We\'ll point you to the right next step.</li></ol>',
+    'Ask us anything about counting people at your place. A member of our Australian team will reply within one business day.'
+    '</p><dl class="contact-info"><div><dt>Phone</dt><dd><a href="tel:1300418637">1300 418 637</a></dd></div>'
+    '<div><dt>Office</dt><dd>223 Liverpool Street, Darlinghurst NSW 2010</dd></div></dl>'
+    '<p class="contact-alt">Know what you need? <a href="{R}contact/">Book a demo</a> or <a href="{R}quote/">get a quote</a>.',
     '''<div class="hero-form"><form class="cta-form" id="demo-form">
         <input type="hidden" name="enquiry_type" value="general">
         <div class="form-row"><label>Name<input required name="name" autocomplete="name"></label><label>Work email<input required type="email" name="email" autocomplete="email"></label></div>
         <label>Organisation<input name="org" autocomplete="organization"></label>
         <label>How can we help?<textarea name="msg" rows="4" required placeholder="Tell us what you're after"></textarea></label>
         <button class="btn btn-dark btn-lg" type="submit">Send message <i class="arr"></i></button>
-        <p class="form-note" id="form-note">We'll reply within one business day.</p>
-      </form></div>''', [('Home', '{R}'), ('Contact us', None)], ctas=False)
+        <p class="form-note" id="form-note"></p>
+      </form></div>''', [('Home', '{R}'), ('Contact us', None)], ctas=False).replace('class="hero page-hero"', 'class="hero page-hero hero-plain"')
+talktous_body += trust(SECURITY, CUSTOMERS)
 TALK_FAQS = [
     ('Who will I talk to?', 'A member of our Australian team who knows the platform and the hardware, not an outsourced call centre.'),
     ('I am not ready to buy. Can I still ask questions?', 'Of course. Ask about privacy, accuracy, hardware or how a pilot works, with no obligation.'),
