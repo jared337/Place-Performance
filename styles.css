@@ -937,6 +937,7 @@ a.fcard:hover { transform: translateY(-4px); box-shadow: var(--shadow-card); }
 .incl-grid b { color: var(--navy); }
 .incl-grid p { font-size: 15px; line-height: 1.55; margin: 4px 0 0; }
 .incl-note { margin-top: 20px; font-size: 14.5px; color: var(--muted); }
+.tour + .svc-plat-after { margin-top: -20px; }
 .svc-plat .fcard { padding: 0 0 24px; overflow: hidden; }
 .svc-plat .fcard img { width: 100%; height: 190px; object-fit: cover; object-position: 0 0; display: block; border-bottom: 1px solid var(--line); }
 .svc-plat .fcard h4, .svc-plat .fcard p { padding: 0 24px; }
