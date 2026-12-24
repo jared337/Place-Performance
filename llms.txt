@@ -10,7 +10,7 @@ Key facts:
 - Four plan levels: Essentials, Insights, Professional, Executive. Every plan includes sensors, installation, platform and support.
 
 ## Pages
-- [People counting & occupancy analytics with AI](https://placeperformance.ai/): People counting and occupancy analytics for councils, universities, government and property: sensors, real-time data, alerts, forecasting and AI.
+- [People counting systems, installed and supported](https://placeperformance.ai/): End-to-end people counting for councils, universities, government and property: site survey, sensors, installation, commissioning, platform and support from one Australian team.
 - [Real deployments across Australia](https://placeperformance.ai/deployments/): Real-world people counting deployments by Place Performance across Australia: sensors installed and running in libraries, venues, parks, trails, pop-ups and major events.
 - [People counting for trails, parks and reserves](https://placeperformance.ai/deployments/trails-and-reserves/): People counting for trails, parks and reserves: anonymous visitor and cyclist counts, mode split, peaks and trends from solar and battery counters, to win funding, target maintenance and plan open space.
 - [People counting for sports bars and pubs](https://placeperformance.ai/deployments/sports-bars-and-pubs/): People counting for sports bars and pubs: live occupancy, covers by hour, dwell, walk-in capture and event uplift, so you staff for the rush, stay within capacity and grow sales.

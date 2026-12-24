@@ -376,8 +376,8 @@ home_body = home_body.replace('{FIELD_STRIP}', field_cards(FIELD[:6], 'field-gri
 home_body = home_body.replace('{HERO_ILLUS}', illus('library').replace('id="il-', 'id="ilh-').replace('#il-', '#ilh-').replace('viewBox="0 0 720 500"', 'viewBox="40 40 650 430"').replace('<figcaption>Libraries: visits at the door and live occupancy in every zone.</figcaption>', ''))
 for _k in ('library', 'campus', 'shopping', 'venue', 'street', 'park', 'office', 'service'):
     home_body = home_body.replace('{ILLUS_%s}' % _k.upper(), illus(_k))
-page('', 'People counting & occupancy analytics with AI | Place Performance',
-     'People counting and occupancy analytics for councils, universities, government and property: sensors, real-time data, alerts, forecasting and AI.',
+page('', 'People counting systems, installed and supported | Place Performance',
+     'End-to-end people counting for councils, universities, government and property: site survey, sensors, installation, commissioning, platform and support from one Australian team.',
      home_body, HOME_FAQS, nav_key='home')
 
 # ---------------- Deployments (real-world gallery) ----------------
