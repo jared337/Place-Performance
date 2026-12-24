@@ -36,12 +36,17 @@ Key facts:
 - [Privacy-safe people counting](https://placeperformance.ai/privacy-by-design/): How Place Performance handles privacy: anonymous, edge-processed counting with LiDAR and radar sensors, or AI cameras with the features and level of privacy you choose. No facial recognition, with role-based access.
 - [Book a demo](https://placeperformance.ai/contact/): Book a 30-minute Place Performance walkthrough and scope a pilot: site survey, sensor plan, installation and live data from your own site within weeks.
 - [Get a quote](https://placeperformance.ai/quote/): Get tailored Place Performance pricing: sensors, installation, the analytics platform and support, based on your sites, devices and plan level.
-- [Talk to us](https://placeperformance.ai/talk-to-us/): Get in touch with the Place Performance team. Ask about people counting, privacy, hardware or pilots, or get pointed to a demo or a quote.
+- [Contact us](https://placeperformance.ai/talk-to-us/): Get in touch with the Place Performance team. Ask about people counting, privacy, hardware or pilots, or get pointed to a demo or a quote.
 - [About us](https://placeperformance.ai/about/): Place Performance is a joint venture between ITESA (place measurement and sensing) and Rayven (operational software and AI), delivering sensors, installation and an analytics platform across Australia.
 - [Sensors and cameras](https://placeperformance.ai/sensors/): The sensing technologies behind Place Performance: 3D LiDAR, radar, AI cameras and specialist sensors, chosen for each site, indoor or outdoor, permanent or temporary, with the level of privacy you choose.
 - [LiDAR people counting sensors](https://placeperformance.ai/sensors/lidar/): How LiDAR people counting works: overhead 3D sensors that count people by shape and height, up to 99.8% accurate at entrances and in zones, in any light and with no images captured.
 - [Radar pedestrian, cyclist and vehicle counting](https://placeperformance.ai/sensors/radar/): How radar counting works: weatherproof mmWave sensors that count pedestrians, cyclists and vehicles with direction and speed, in any weather, on mains or battery and solar power.
 - [AI cameras for counting, safety and security](https://placeperformance.ai/sensors/ai-cameras/): AI cameras from Place Performance: people and vehicle counting, heat maps, demographics, video, and safety and security alerts, with every feature chosen to suit your site and your level of privacy.
+- [3D people counters for busy entrances](https://placeperformance.ai/sensors/3d-people-counters/): How 3D people counters keep door counts right when people arrive in groups, push prams or walk both ways at once, and what your doorway needs before one is fitted.
+- [Count people with your existing CCTV cameras](https://placeperformance.ai/sensors/existing-cameras/): Already have security cameras? A small on-site AI unit or a smart recorder can turn suitable camera views into people counts. See which cameras work and which do not.
+- [Temporary people counting without mains power](https://placeperformance.ai/sensors/portable-counting/): Measure an event, a trial street closure or a remote path without digging or cabling. Portable battery towers put counting sensors at the right height, then move to the next site.
+- [Wireless building sensors: climate, doors, leaks](https://placeperformance.ai/sensors/building-sensors/): Small battery sensors that report room temperature, open doors, water leaks and meter readings. See how they work alongside people counting to explain how a building is used.
+- [Battery event lighting without a generator](https://placeperformance.ai/sensors/event-lighting/): Plan safe lighting for night markets, carols and concerts with quiet battery light towers, and use live crowd counts to see which areas need light the most.
 - [People counting & occupancy FAQ](https://placeperformance.ai/faq/): Answers to common questions about Place Performance: hardware, installation, privacy, real-time occupancy, alerts, forecasting, AI, plans and pricing.
 - [Campus space utilisation monitoring](https://placeperformance.ai/places/campuses/): Measure room and space utilisation across university campuses: occupancy vs bookings, live study space, peak periods and evidence for capital planning.
 - [Library people counting & occupancy](https://placeperformance.ai/places/libraries/): People counting for public, state and university libraries: visits, live zone occupancy, peak periods, dwell time, capacity alerts and visitation reports.
@@ -534,6 +539,66 @@ Accuracy depends on mounting height, angle and how busy the scene is, so every c
 
 ### When would you choose a camera over LiDAR or radar?
 When a site is too wide or exposed for an overhead sensor, when you need vehicle types, or when you want security, safety, demographics or video as well as counts. Where privacy matters most, LiDAR and radar remain the better choice.
+
+### How many 3D counters does one entrance need?
+Often one for a standard doorway. A wide or open entrance may need several, joined so that nobody is counted twice. The site survey confirms the number.
+
+### Can children be counted separately from adults?
+Some models can split adults and children by height. Tell us early if you need it, because it affects which counter we choose.
+
+### Is a 3D counter a camera?
+It uses two lenses to judge depth, so yes, it is a type of camera, although its job is counting. If you need a device that captures no images at all, choose LiDAR or radar.
+
+### What happens if a counter stops reporting?
+We monitor device health, so a silent counter is noticed and followed up rather than leaving a gap you find at the end of the month.
+
+### Can any CCTV camera count people?
+No. The camera must be on a network we can reach and have a clear enough view. We check each one before recommending this option.
+
+### Is it as accurate as a dedicated counter?
+Usually not at a busy door, because the camera was positioned for security. It can still work well for trends, quieter entrances and open areas. We test each view against a manual count.
+
+### Do we have to replace our recorder?
+Not always. An AI unit can work beside your current recorder. A smart recorder is an option when yours is due for replacement.
+
+### Does using CCTV for counting change our privacy obligations?
+It may. You would be using footage for a new purpose, so check your privacy policy, signage and retention rules first. We can explain exactly what the system processes and stores.
+
+### How long should a temporary count run?
+Long enough to cover the pattern you care about. For a street or path, include at least one full week, so weekdays and weekends are both covered. For an event, start before the gates open.
+
+### Do we need council approval to place a tower?
+You may, if it stands on public land. Check with the land owner early. We can provide the tower details they ask for.
+
+### Can a tower stay out overnight?
+Yes, where the site is suitable. We consider wind, vehicles, public access and security when choosing the position.
+
+### Can the same towers be used at several events?
+Yes. They are designed to be moved, so one set can cover a calendar of events and give you comparable figures.
+
+### Do building sensors use our Wi-Fi?
+No. They talk to their own gateway. The gateway needs power and a way to reach the internet, which we plan with your IT team.
+
+### Will they work through walls and between floors?
+Usually. LoRaWAN is designed for range, but thick concrete and basements reduce it. We test the signal before settling on the gateway position.
+
+### Can our existing meters be read?
+Often, if the meter has a pulse output. Send us the make and model or a photo and we can check.
+
+### Can we have building sensors without people counting?
+Yes, but they are most useful together, because occupancy explains many of the changes you see.
+
+### How long will the lights stay on?
+It depends on brightness and the number of batteries. Running at full output uses them much faster. Tell us your hours and we will size the batteries, with spares to swap if needed.
+
+### Will the lights disturb nearby homes?
+There is no engine, so generator noise is not an issue. Glare still can be, so we consider the direction and height of each light near houses.
+
+### Can we get lighting without counting?
+Yes. You can have lighting on its own, counting on its own or both.
+
+### Can we hire the lights, or do we have to buy them?
+Either. Hiring usually suits a one-off event, while buying can make sense if you run events all year.
 
 ### How do you measure space utilisation on a university campus?
 Sensors count how many people are in each room or zone throughout the day. Comparing measured occupancy with each room's capacity and its bookings shows true utilisation by room, building and time of week.

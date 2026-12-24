@@ -96,7 +96,7 @@ def cta_band():
   <canvas id="gradient2" class="hero-gradient" aria-hidden="true"></canvas>
   <div class="wrap cta-in cta-in-band">
     <div class="cta-copy"><h2>See your places in a new light.</h2><p>Book a 30-minute walkthrough and we'll scope a pilot for one of your sites: sensors, installation, software and insights in one agreement.</p></div>
-    <div class="cta-actions"><a class="btn btn-white btn-lg" href="{R}contact/">Book a demo <i class="arr"></i></a><a class="btn btn-outline btn-lg" href="{R}talk-to-us/">Talk to us</a></div>
+    <div class="cta-actions"><a class="btn btn-white btn-lg" href="{R}talk-to-us/">Contact us <i class="arr"></i></a><a class="btn btn-outline btn-lg" href="{R}contact/">Book a demo</a></div>
   </div>
 </section>'''
 
@@ -238,28 +238,27 @@ def nav(active):
         on = ' aria-current="page" class="on"' if active == slug else ''
         return '<a href="{R}%s/"%s>%s</a>' % (slug, on, label)
     dd = ''.join('<a href="{R}industries/%s/"><b>%s</b><span>%s</span></a>' % (s, n, d) for s, n, d, _ in SOLUTIONS)
-    sol_on = ' on' if active.startswith('industries') else ''
-    plat_on = ' on' if active in ('platform', 'real-time', 'ai-forecasting', 'hardware') else ''
-    pdd = ''.join('<a href="{R}places/%s/"><b>%s</b><span>%s</span></a>' % (p[0], p[1], p[3]) for p in PLACES)
-    pla_on = ' on' if active.startswith('places') else ''
+    sol_on = ' on' if active.startswith(('industries', 'places', 'deployments')) else ''
+    plat_on = ' on' if active in ('platform', 'real-time', 'ai-forecasting') else ''
+    hw_on = ' on' if active == 'hardware' else ''
     return '''<header class="nav" id="nav">
   <div class="wrap nav-in">
     <a class="logo" href="{R}"><span class="logo-mark"><svg viewBox="0 0 44 44" aria-hidden="true"><rect x="4" y="6" width="34" height="6" rx="2" fill="#00d4ff"/><rect x="4" y="16" width="27" height="6" rx="2" fill="#12bfe6"/><rect x="4" y="26" width="20" height="6" rx="2" fill="#2f8fe8"/><rect x="4" y="36" width="12" height="6" rx="2" fill="#4f8dff"/></svg></span>Place Performance</a>
     <nav class="nav-links" aria-label="Main">
-      <div class="nav-m-cta"><a class="btn btn-dark btn-lg" href="{R}contact/">Book a demo <i class="arr"></i></a><a class="btn btn-glass btn-lg" href="{R}talk-to-us/">Talk to us</a><a class="btn btn-glass btn-lg" href="https://app.placeperformance.ai/login.aspx">Log in</a></div>
-      <div class="nav-dd"><a href="{R}platform/" class="dd-trigger%s">Platform</a><div class="dd-panel"><a href="{R}platform/"><b>Platform overview</b><span>From the sensor to the decision</span></a><a href="{R}sensors/"><b>Sensors &amp; cameras</b><span>LiDAR, radar, AI cameras and the right sensor per site</span></a><a href="{R}real-time/"><b>Real time</b><span>Live occupancy, floorplans and alerts</span></a><a href="{R}ai-forecasting/"><b>AI &amp; forecasting</b><span>Forecasts, scenarios and the Place Assistant</span></a></div></div>
-      <div class="nav-dd"><a href="{R}industries/" class="dd-trigger%s">Industries</a><div class="dd-panel">%s<a class="dd-all" href="{R}industries/">All industries</a></div></div>
-      <div class="nav-dd"><a href="{R}places/" class="dd-trigger%s">Places</a><div class="dd-panel">%s<a class="dd-all" href="{R}places/">All places</a></div></div>
+      <div class="nav-m-cta"><a class="btn btn-dark btn-lg" href="{R}talk-to-us/">Contact us <i class="arr"></i></a><a class="btn btn-glass btn-lg" href="https://app.placeperformance.ai/login.aspx">Log in</a></div>
+      <a href="{R}#delivery">What we deliver</a>
+      <div class="nav-dd"><a href="{R}sensors/" class="dd-trigger%s">Hardware</a><div class="dd-panel"><a href="{R}sensors/3d-people-counters/"><b>3D people counters</b><span>Entrances and doorways</span></a><a href="{R}sensors/lidar/"><b>LiDAR</b><span>Indoor counts with no images</span></a><a href="{R}sensors/portable-counting/"><b>Portable counting towers</b><span>Events, trials and remote sites</span></a><a href="{R}sensors/ai-cameras/"><b>AI cameras</b><span>Wide areas, vehicles and video</span></a><a href="{R}sensors/existing-cameras/"><b>Existing cameras</b><span>Add counting to your CCTV</span></a><a href="{R}sensors/radar/"><b>Radar</b><span>Paths, roads and all weather</span></a><a href="{R}sensors/building-sensors/"><b>Building sensors</b><span>Climate, doors, leaks and meters</span></a><a href="{R}sensors/event-lighting/"><b>Event lighting and power</b><span>Battery light towers</span></a><a class="dd-all" href="{R}sensors/">All hardware, side by side</a></div></div>
+      <div class="nav-dd"><a href="{R}platform/" class="dd-trigger%s">Platform</a><div class="dd-panel"><a href="{R}platform/"><b>Platform overview</b><span>From the sensor to the decision</span></a><a href="{R}real-time/"><b>Real time</b><span>Live occupancy, floorplans and alerts</span></a><a href="{R}ai-forecasting/"><b>AI &amp; forecasting</b><span>Forecasts, scenarios and the Place Assistant</span></a><a href="{R}contact/"><b>Book a demo</b><span>A 30-minute walkthrough</span></a></div></div>
+      <div class="nav-dd"><a href="{R}industries/" class="dd-trigger%s">Industries</a><div class="dd-panel">%s<a class="dd-all" href="{R}industries/">All industries</a><a class="dd-all dd-all-2" href="{R}places/">Browse by type of place</a><a class="dd-all dd-all-2" href="{R}deployments/">See our projects</a></div></div>
       %s
     </nav>
     <div class="nav-cta">
       <a class="nav-login" href="https://app.placeperformance.ai/login.aspx">Log in</a>
-      <a class="btn btn-ghost" href="{R}talk-to-us/">Talk to us</a>
-      <a class="btn btn-dark" href="{R}contact/">Book a demo <i class="arr"></i></a>
+      <a class="btn btn-dark" href="{R}talk-to-us/">Contact us <i class="arr"></i></a>
     </div>
     <button class="nav-burger" aria-label="Menu" id="burger"><span></span><span></span></button>
   </div>
-</header>''' % (plat_on, sol_on, dd, pla_on, pdd, a('plans', 'Plans'))
+</header>''' % (hw_on, plat_on, sol_on, dd, a('plans', 'Plans'))
 
 
 FOOTER = '''<footer class="foot">
@@ -270,11 +269,11 @@ FOOTER = '''<footer class="foot">
       <p class="foot-social"><span>See us on</span><a href="https://www.linkedin.com/company/144160579/" target="_blank" rel="noopener" aria-label="Place Performance on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.8 0 0 .78 0 1.73v20.54C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.73V1.73C24 .78 23.2 0 22.22 0z"/></svg></a><a href="https://www.facebook.com/placeperformanceai/" target="_blank" rel="noopener" aria-label="Place Performance on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07c0 6.03 4.39 11.03 10.13 11.93v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.49 0-1.96.93-1.96 1.88v2.26h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a></p>
     </div>
     <div class="foot-cols">
-      <div><b>Platform</b><a href="{R}platform/">Platform overview</a><a href="{R}sensors/">Sensors &amp; cameras</a><a href="{R}real-time/">Real time</a><a href="{R}ai-forecasting/">AI &amp; forecasting</a></div>
-      <div><b>Resources</b><a href="{R}plans/">Plans</a><a href="{R}compare/">Compare systems</a><a href="{R}guides/">Guides</a><a href="{R}glossary/">Glossary</a></div>
+      <div><b>What we deliver</b><a href="{R}#delivery">How we deliver</a><a href="{R}sensors/">Sensors &amp; cameras</a><a href="{R}platform/">Platform overview</a><a href="{R}real-time/">Real time</a><a href="{R}ai-forecasting/">AI &amp; forecasting</a><a href="{R}plans/">Plans</a></div>
+      <div><b>Resources</b><a href="{R}compare/">Compare systems</a><a href="{R}guides/">Guides</a><a href="{R}glossary/">Glossary</a></div>
       <div><b>Industries</b>%s</div>
       <div><b>Places</b><a href="{R}places/campuses/">Campuses</a><a href="{R}places/libraries/">Libraries</a><a href="{R}places/shopping-centres/">Shopping centres</a><a href="{R}places/stadiums-and-venues/">Stadiums &amp; venues</a><a href="{R}places/streets-and-laneways/">Streets &amp; laneways</a><a href="{R}places/parks-and-foreshores/">Parks &amp; foreshores</a><a href="{R}places/office-towers/">Office towers</a><a href="{R}places/government-buildings/">Government buildings</a></div>
-      <div><b>Company</b><a href="{R}about/">About us</a><a href="{R}deployments/">In the field</a><a href="{R}contact/">Book a demo</a><a href="{R}quote/">Get a quote</a><a href="{R}talk-to-us/">Talk to us</a><a href="{R}privacy-by-design/">Privacy by design</a><a href="{R}faq/">FAQ</a></div>
+      <div><b>Company</b><a href="{R}about/">About us</a><a href="{R}deployments/">Projects</a><a href="{R}contact/">Book a demo</a><a href="{R}quote/">Get a quote</a><a href="{R}talk-to-us/">Contact us</a><a href="{R}privacy-by-design/">Privacy by design</a><a href="{R}faq/">FAQ</a></div>
     </div>
   </div>
   <div class="wrap foot-note">&copy; 2026 Place Performance. Photography from Unsplash.</div>
@@ -949,19 +948,45 @@ FEATURE_ROWS = [
     ('Queue &amp; operations analytics', 3), ('POS, Wi-Fi &amp; BMS integrations', 3), ('Place Performance Score', 3), ('Single sign-on', 3),
     ('Performance index &amp; benchmarking', 4), ('AI insights &amp; Place Assistant', 4), ('Forecasting', 4), ('Scenario modelling &amp; investment analysis', 4), ('Board reporting packs', 4),
 ]
-plan_table = '<div class="cmp-wrap reveal"><table class="cmp"><thead><tr><th>Capability</th><th>Essentials</th><th>Insights</th><th>Professional</th><th>Executive</th></tr></thead><tbody>%s</tbody></table></div>' % ''.join(
-    '<tr><td>%s</td>%s</tr>' % (n, ''.join('<td>%s</td>' % ('<span class="yes" aria-label="Included">&#10003;</span>' if lv >= l else '<span class="no" aria-label="Not included">&ndash;</span>') for lv in range(1, 5))) for n, l in FEATURE_ROWS)
+DELIVERY_ROWS = ['Site survey and sensor plan', 'Sensors and cameras for each location', 'Installation', 'Commissioning and on-site count check', 'Device health monitoring', 'Ongoing support from our Australian team']
+
+
+def _cmp_rows(rows):
+    return ''.join('<tr><td>%s</td>%s</tr>' % (n, ''.join('<td>%s</td>' % ('<span class="yes" aria-label="Included">&#10003;</span>' if lv >= l else '<span class="no" aria-label="Not included">&ndash;</span>') for lv in range(1, 5))) for n, l in rows)
+
+
+plan_table = ('<div class="cmp-wrap reveal"><table class="cmp"><thead><tr><th>Included</th><th>Essentials</th><th>Insights</th><th>Professional</th><th>Executive</th></tr></thead><tbody>'
+    '<tr class="cmp-group"><th colspan="5" scope="colgroup">Delivery and support</th></tr>' + _cmp_rows([(r, 1) for r in DELIVERY_ROWS]) +
+    '<tr class="cmp-group"><th colspan="5" scope="colgroup">Platform</th></tr>' + _cmp_rows([r for r in FEATURE_ROWS if r[0] != 'Device health monitoring']) +
+    '</tbody></table></div>')
 plans_body = (
-    page_hero('Plans', 'Start by measuring. Finish by transforming.',
-              'Four levels. Each includes everything before it, so you can start small, prove value and grow.',
-              '', [('Home', '{R}'), ('Plans', None)], ctas=False).replace('class="hero page-hero"', 'class="hero page-hero hero-plans"') +
-    section('''<div class="plans reveal">
+    page_hero('Plans', 'One quote for the whole system.',
+              'Every quote covers the hardware, installation, commissioning, platform and support. You choose which of the four Place Performance levels you need.'
+              '</p><div class="hero-ctas"><a class="btn btn-dark btn-lg" href="{R}quote/">Get a quote for your site <i class="arr"></i></a><a class="btn btn-glass btn-lg" href="#levels">See the four levels</a></div><p hidden>',
+              '', [('Home', '{R}'), ('Plans', None)], ctas=False).replace('class="hero page-hero"', 'class="hero page-hero hero-plain"').replace('<p hidden></p>', '') +
+    section('''<div class="sec-head"><h2>What your quote covers.</h2></div>
+    <div class="qc reveal">
+      <div><h3>Equipment</h3><ul class="ticks"><li>Sensors and cameras selected for each location</li><li>Indoor, outdoor, permanent or temporary</li></ul></div>
+      <div><h3>Installation and commissioning</h3><ul class="ticks"><li>Site survey and sensor plan</li><li>Fitting and connecting every device</li><li>Calibration, checked against a manual count on site</li></ul></div>
+      <div><h3>Platform and support</h3><ul class="ticks"><li>Place Performance at the level you choose</li><li>Device health monitoring</li><li>Ongoing support from our Australian team</li></ul></div>
+    </div>
+    <p class="plans-note">Pricing depends on the number of sites and devices, and the level you choose.</p>''') +
+    section('''<div class="sec-head"><h2>Choose your Place Performance level.</h2><p class="sec-lead">Each level includes everything before it. Start small and move up when you are ready, without replacing hardware or losing history.</p></div>
+    <div class="plans reveal">
       <div class="plan"><span class="plan-n">Level 1</span><h3>Essentials</h3><p class="plan-tag">Know what's happening.</p><ul><li>Visitor counting &amp; occupancy</li><li>Peak periods &amp; dwell time</li><li>Live dashboards</li><li>Automated reports</li><li>Device health</li></ul><a class="btn btn-plan" href="{R}quote/?plan=essentials">Get a quote <i class="arr"></i></a></div>
       <div class="plan"><span class="plan-n">Level 2</span><h3>Insights</h3><p class="plan-tag">Know why it's happening.</p><ul><li>Live floorplans</li><li>Heat maps &amp; visitor flow</li><li>Zone comparison</li><li>Repeat visitation</li><li>Historical trends</li></ul><a class="btn btn-plan" href="{R}quote/?plan=insights">Get a quote <i class="arr"></i></a></div>
       <div class="plan plan-hl"><span class="plan-n">Level 3</span><h3>Professional</h3><p class="plan-tag">Improve how your place performs.</p><ul><li>Multi-site portfolio</li><li>Alert rules &amp; escalation</li><li>Queue &amp; operations</li><li>POS, Wi-Fi &amp; BMS integrations</li><li>Single sign-on</li></ul><a class="btn btn-plan btn-plan-hl" href="{R}quote/?plan=professional">Get a quote <i class="arr"></i></a></div>
       <div class="plan"><span class="plan-n">Level 4</span><h3>Executive</h3><p class="plan-tag">Lead with intelligence.</p><ul><li>Performance index &amp; benchmarking</li><li>AI insights &amp; Place Assistant</li><li>Forecasting</li><li>Scenario modelling</li><li>Board reporting packs</li></ul><a class="btn btn-plan" href="{R}quote/?plan=executive">Get a quote <i class="arr"></i></a></div>
-    </div>''' + '<p class="plans-note">Every plan includes sensors, installation, commissioning, the platform and ongoing support. Pricing depends on the number of sites and devices. <a href="{R}quote/">Get a quote</a>.</p>', 'sec-pull') +
-    section(head('Compare', 'What\'s included at each level.') + plan_table, 'sec-tint')
+    </div>''', 'sec-tint', 'levels') +
+    section('<div class="sec-head"><h2>Compare the levels.</h2><p class="sec-lead">Delivery and support are the same at every level. Only the platform features change.</p></div>' + plan_table) +
+    section('''<div class="sec-head"><h2>From first call to live data.</h2></div>
+    <ol class="steps-list steps-wide">
+      <li><b>Tell us about your places.</b> The number of sites, entrances and spaces, and what you want to know.</li>
+      <li><b>We quote.</b> You get tailored pricing for the hardware, installation, platform level and support together.</li>
+      <li><b>We survey the site.</b> Exact device counts and positions are confirmed on site.</li>
+      <li><b>Start with one site.</b> Most organisations run a pilot first, typically live in weeks, then add sites and levels.</li>
+    </ol>
+    <p style="margin-top:32px"><a class="btn btn-dark btn-lg" href="{R}quote/">Get a quote for your site <i class="arr"></i></a></p>''', 'sec-tint')
 )
 PLANS_FAQS = [
     ('What is included in every plan?', 'Every plan includes the sensors, site survey, installation, commissioning, the analytics platform, device health monitoring and ongoing support. Higher levels add capabilities on top of everything in the levels below.'),
@@ -1299,7 +1324,7 @@ page('quote', 'Get a quote | Place Performance',
      quote_body, QUOTE_FAQS, [('Home', ''), ('Plans', 'plans/'), ('Get a quote', 'quote/')], nav_key='plans')
 
 # ---------------- Talk to us ----------------
-talktous_body = page_hero('Contact', 'Talk to us.',
+talktous_body = page_hero('Contact', 'Contact us.',
     'Have a question, or not sure where to start? Send a message and our team will get back to you. Want a walkthrough instead? <a href="{R}contact/">Book a demo</a>. After pricing? <a href="{R}quote/">Get a quote</a>.'
     '</p><ol class="steps-list hero-steps">'
     '<li><b>Ask anything.</b> The platform, privacy, hardware or how a pilot works.</li>'
@@ -1312,15 +1337,15 @@ talktous_body = page_hero('Contact', 'Talk to us.',
         <label>How can we help?<textarea name="msg" rows="4" required placeholder="Tell us what you're after"></textarea></label>
         <button class="btn btn-dark btn-lg" type="submit">Send message <i class="arr"></i></button>
         <p class="form-note" id="form-note">We'll reply within one business day.</p>
-      </form></div>''', [('Home', '{R}'), ('Talk to us', None)], ctas=False)
+      </form></div>''', [('Home', '{R}'), ('Contact us', None)], ctas=False)
 TALK_FAQS = [
     ('Who will I talk to?', 'A member of our Australian team who knows the platform and the hardware, not an outsourced call centre.'),
     ('I am not ready to buy. Can I still ask questions?', 'Of course. Ask about privacy, accuracy, hardware or how a pilot works, with no obligation.'),
     ('What if I want pricing or a demo?', 'For tailored pricing use <a href="{R}quote/">Get a quote</a>. To see the platform with data like yours, <a href="{R}contact/">book a demo</a>.'),
 ]
-page('talk-to-us', 'Talk to us | Place Performance',
+page('talk-to-us', 'Contact us | Place Performance',
      'Get in touch with the Place Performance team. Ask about people counting, privacy, hardware or pilots, or get pointed to a demo or a quote.',
-     talktous_body, TALK_FAQS, [('Home', ''), ('Talk to us', 'talk-to-us/')])
+     talktous_body, TALK_FAQS, [('Home', ''), ('Contact us', 'talk-to-us/')])
 
 # ---------------- About ----------------
 about_body = (
@@ -1357,10 +1382,39 @@ page('about', 'About us | Place Performance',
      about_body, None, [('Home', ''), ('About', 'about/')])
 
 # ---------------- Hardware ----------------
+def gear(items, cols=3):
+    """Product photo cards. items: (image in assets/hardware, alt, title, text, href or None)"""
+    out = ''
+    for img, alt, title, text, href in items:
+        inner = '<img src="{R}assets/hardware/%s.jpg" alt="%s" width="800" height="600" loading="lazy"><div><h4>%s</h4><p>%s</p></div>' % (img, alt, title, text)
+        out += '<a class="gear" href="%s">%s</a>' % (href, inner) if href else '<div class="gear">%s</div>' % inner
+    return '<div class="fgrid fgrid-%d reveal">%s</div>' % (cols, out)
+
+
 hardware_body = (
     page_hero('Sensors &amp; cameras', 'Sensors and cameras for every place.',
         'Choose from two options. Our LiDAR and radar sensors are the privacy-first choice: they count anonymously and capture no images. Our AI cameras are the full-capability choice: counting plus video, demographics and safety and security alerts, with the features you choose. We match the right mix to each site, then supply, install and support it all.',
-        '<div class="shot-card"><img src="{R}assets/hardware/sensor-3d.jpg" alt="A people-counting sensor"></div>', [('Home', '{R}'), ('Platform', '{R}platform/'), ('Sensors &amp; cameras', None)], ctas=False) +
+        '<div class="shot-card"><img src="{R}assets/hardware/sensor-3d.jpg" alt="A people-counting sensor"></div>', [('Home', '{R}'), ('Sensors &amp; cameras', None)], ctas=False) +
+    section(head('What we install', 'Start with the job you need done.',
+        'You do not need to know which device you want. Tell us what you need to measure and we will choose the equipment, fit it and look after it.') + cards([
+        ('Count a busy doorway', '3D counters above the entrance keep groups, directions and return trips straight.', '{R}sensors/3d-people-counters/'),
+        ('Count without images', 'LiDAR measures distance only, for entrances and rooms where privacy comes first.', '{R}sensors/lidar/'),
+        ('Use the cameras you have', 'An on-site AI unit or smart recorder adds counting to suitable camera views.', '{R}sensors/existing-cameras/'),
+        ('Cover a wide area', 'AI cameras count people and vehicles across plazas, streets and car parks.', '{R}sensors/ai-cameras/'),
+        ('Count paths and roads', 'Weatherproof radar counts walkers, cyclists and vehicles, day and night.', '{R}sensors/radar/'),
+        ('Measure for a few days', 'Portable battery towers suit events, trials and places without power.', '{R}sensors/portable-counting/'),
+        ('Light an event', 'Quiet battery light towers keep paths, exits and work areas safe after dark.', '{R}sensors/event-lighting/'),
+        ('Monitor the building', 'Wireless sensors watch temperature, doors, leaks and meters.', '{R}sensors/building-sensors/'),
+        ('Not sure yet?', 'Describe the place and the problem, and we will suggest where to start.', '{R}talk-to-us/'),
+    ]), '', 'range') +
+    section(head('The equipment', 'What it looks like.', 'This is the kind of hardware we supply and install. The exact model depends on your site.') + gear([
+        ('3d-counter', 'White 3D people counter mounted on a ceiling', '3D people counter', 'Sits above a doorway and counts people in and out.', '{R}sensors/3d-people-counters/'),
+        ('dome-camera', 'Dome camera beside a black box-style camera', 'Network cameras', 'Dome, fisheye and car park views for video analytics.', '{R}sensors/existing-cameras/'),
+        ('ai-unit', 'White wall or ceiling mounted AI unit', 'AI unit', 'Processes camera views on site and turns them into counts.', '{R}sensors/existing-cameras/'),
+        ('smart-recorder', 'Black smart video recorder', 'Smart recorder', 'Stores footage and runs analytics for sites with many cameras.', '{R}sensors/existing-cameras/'),
+        ('compact-tower', 'Portable sensor tower, folded and standing on its tripod', 'Portable tower', 'Holds a sensor at height and runs it from batteries.', '{R}sensors/portable-counting/'),
+        ('light-tower-large', 'Battery light tower with six LED heads', 'Battery light tower', 'Lights an event with no generator running.', '{R}sensors/event-lighting/'),
+    ]), 'sec-tint') +
     section(TWO_OPTIONS +
         '<p style="text-align:center;margin-top:28px"><a class="link-arrow" href="{R}privacy-by-design/">How privacy works</a></p>') +
     section(head('Option 1: sensors &middot; 3D LiDAR', 'Light that measures distance.',
@@ -1388,7 +1442,7 @@ hardware_body = (
         'For a particular site or metric, we add a specialist sensor, each with its own strengths.') +
         '<div class="fgrid fgrid-3 reveal">'
         '<div class="fcard"><h4>Thermal</h4><p>Reads the heat people naturally give off, so it detects presence in complete darkness and tells people from their surroundings without any image. Useful for low-light and privacy-sensitive outdoor spots.</p></div>'
-        '<div class="fcard"><h4>Stereo vision</h4><p>Two lenses judge depth from the small difference between their views, the way our eyes do, counting people by 3D shape on the device. A passive alternative to LiDAR for some indoor sites.</p></div>'
+        '<div class="fcard"><h4>Stereo vision</h4><p>Two lenses judge depth from the small difference between their views, the way our eyes do, counting people by 3D shape on the device. A passive alternative to LiDAR for some indoor sites.</p><p><a class="link-arrow" href="{R}sensors/3d-people-counters/">3D people counters</a></p></div>'
         '<div class="fcard"><h4>Break-beam</h4><p>A simple infrared beam across a doorway counts each time it is interrupted. Low cost and easy to fit, with lower accuracy, for basic single-door counting.</p></div>'
         '</div>') +
     section(head('Side by side', 'How sensors and cameras compare.') +
@@ -1427,7 +1481,7 @@ hardware_body = (
 )
 page('sensors', 'Sensors and cameras | Place Performance',
      'The sensing technologies behind Place Performance: 3D LiDAR, radar, AI cameras and specialist sensors, chosen for each site, indoor or outdoor, permanent or temporary, with the level of privacy you choose.',
-     hardware_body, None, [('Home', ''), ('Platform', 'platform/'), ('Sensors & cameras', 'sensors/')], nav_key='platform')
+     hardware_body, None, [('Home', ''), ('Sensors & cameras', 'sensors/')], nav_key='hardware')
 
 # ---------------- Technology pages (/sensors/<tech>/) ----------------
 TECH_NAMES = {'lidar': '3D LiDAR', 'radar': 'Radar (mmWave)', 'ai-cameras': 'AI cameras'}
@@ -1456,11 +1510,11 @@ def tech_page(t):
               [('Compare all three', 'Range, light and weather, power, accuracy and privacy side by side.', '{R}sensors/')]),
     ]
     body = page_hero('Sensors &amp; cameras', t['h1'], t['lead'], t['visual'],
-                     [('Home', '{R}'), ('Platform', '{R}platform/'), ('Sensors &amp; cameras', '{R}sensors/'), (t['name'], None)])
+                     [('Home', '{R}'), ('Sensors &amp; cameras', '{R}sensors/'), (t['name'], None)])
     body += ''.join(section(x, 'sec-tint' if i % 2 else '') for i, x in enumerate(parts))
     page('sensors/' + t['slug'], t['title'], t['desc'], body, t['faqs'],
-         [('Home', ''), ('Platform', 'platform/'), ('Sensors & cameras', 'sensors/'), (t['name'], 'sensors/%s/' % t['slug'])],
-         service=t['service'], nav_key='platform')
+         [('Home', ''), ('Sensors & cameras', 'sensors/'), (t['name'], 'sensors/%s/' % t['slug'])],
+         service=t['service'], nav_key='hardware')
 
 
 TECH_BLURB = {
@@ -1476,7 +1530,7 @@ TECH_PAGES = [
      'service': 'LiDAR people counting',
      'h1': 'LiDAR people counting.',
      'lead': 'Overhead 3D sensors that count people by shape and height, up to 99.8% accurate at entrances and in zones, in any light and without capturing a single image.',
-     'visual': '<div class="shot-card"><img src="{R}assets/hardware/sensor-3d.jpg" alt="A 3D people-counting sensor"></div>',
+     'visual': illus('entrance'),
      'how_h2': 'Light that measures distance.',
      'how_lead': 'A LiDAR sensor sits above the space and sends out rapid pulses of infrared light. By timing how long each pulse takes to bounce back, it measures the distance to every point below and builds a live 3D map of the scene. Looking straight down, it reads the height and shape of each person passing through, and software on the sensor tracks them across a count line or within a zone.',
      'how_extra': lidar_diagram(),
@@ -1593,6 +1647,183 @@ TECH_PAGES = [
 ]
 for _t in TECH_PAGES:
     tech_page(_t)
+
+# ---------------- Hardware by job (/sensors/<job>/) ----------------
+# Written for the job to be done. Brand and model searches belong to the ITESA site.
+def job_page(j):
+    crumbs = [('Home', '{R}'), ('Sensors &amp; cameras', '{R}sensors/'), (j['name'], None)]
+    hero = page_hero('Hardware', j['h1'], j['lead'],
+                     j.get('visual', ''), crumbs).replace('class="hero page-hero"', 'class="hero page-hero hero-plain"').replace('href="{R}contact/">Book a demo', 'href="{R}talk-to-us/">Contact us')
+    parts = ([head(*j['gear_head']) + gear(j['gear'], j.get('gear_cols', 3))] if j.get('gear') else []) + [
+             head(*j['why']) + cards(j['why_cards']),
+             head(*j['how']) + '<ol class="steps-list steps-wide reveal">%s</ol>' % ''.join('<li><b>%s</b> %s</li>' % s for s in j['steps']),
+             head(*j['fit']) + '<div class="fgrid fgrid-3 reveal">' + ''.join(_hw_list(a, b) for a, b in j['lists']) + '</div>',
+             ] + ([j['extra']] if j.get('extra') else []) + [
+             head('Related hardware', 'Often used alongside.') + cards(j['related'])]
+    body = hero + ''.join(section(x, 'sec-tint' if i % 2 else '') for i, x in enumerate(parts))
+    page('sensors/' + j['slug'], j['title'], j['desc'], body, j['faqs'],
+         [('Home', ''), ('Sensors & cameras', 'sensors/'), (j['name'], 'sensors/%s/' % j['slug'])],
+         service=j['service'], nav_key='hardware')
+
+
+JOB_PAGES = [
+    {'gear_head': ('The hardware', 'Three shapes, one job.', 'All three look down on the doorway and count in both directions.'),
+     'gear': [('3d-counter', 'White 3D people counter mounted on a ceiling', 'Standard counter', 'For main entrances at libraries, shops and venues.', None),
+              ('compact-counter', 'Small white oval 3D people counter', 'Compact counter', 'A small unit that can also watch several zones in a room.', None),
+              ('outdoor-counter', 'Black outdoor 3D people counter', 'Outdoor counter', 'For porches, gates and other outdoor entrances.', None)],
+     'slug': '3d-people-counters', 'name': '3D people counters',
+     'title': '3D people counters for busy entrances | Place Performance',
+     'desc': 'How 3D people counters keep door counts right when people arrive in groups, push prams or walk both ways at once, and what your doorway needs before one is fitted.',
+     'service': '3D people counter supply and installation',
+     'h1': '3D people counters for busy doorways.',
+     'lead': 'Doors are hard to count well. Groups walk in side by side, people turn back, and staff pass through all day. An overhead 3D counter sees depth as well as movement, so each person is counted once, in the right direction.',
+     'visual': '<div class="shot-card"><img src="{R}assets/hardware/sensor-3d.jpg" alt="Overhead 3D people counter in a white housing"></div>',
+     'why': ('The problem', 'Why simple door counters get it wrong.', 'A beam across a doorway only knows that something broke it. That is fine for a quiet side door, but not for a main entrance.'),
+     'why_cards': [('Two people, one count', 'Friends walking shoulder to shoulder break a beam once. Seen from above in 3D, they are two separate people.'),
+                   ('In or out?', 'Without direction you cannot work out how many people are still inside. A 3D counter follows each path across a line, so arrivals and departures stay separate.'),
+                   ('Staff in the numbers', 'On a small site, staff going back and forth can swamp the visitor count. Some models can leave staff out, which we set up if you need it.')],
+     'how': ('How it works', 'Two lenses, one depth picture.', 'Like a pair of eyes, two lenses set slightly apart see the doorway from different angles. The counter compares the two views to judge height and distance.'),
+     'steps': [('Look down.', 'The counter sits on the ceiling above the threshold, where people overlap least.'),
+               ('Find each person.', 'It uses height and shape to pick out individuals, even in a group.'),
+               ('Follow the path.', 'Each person is tracked until they cross the count line, in or out.'),
+               ('Send the number.', 'The count goes to Place Performance, where doors add up to live occupancy for the building.')],
+     'fit': ('Your doorway', 'What we check before choosing a model.'),
+     'lists': [('Works well for', ['Library, campus and civic building entrances', 'Shops, venues and shopping centre doors', 'Rooms and areas split into counting zones', 'Covered outdoor entries, with an outdoor model']),
+               ('We measure on site', ['Ceiling height above the door', 'Width of the opening', 'Glare, shadow and changing light', 'The nearest network point']),
+               ('Good to know', ['Up to 99.8% accuracy is the manufacturer figure. We check yours against a manual count', 'Several units can be joined to cover one wide entrance', 'It uses lenses, so it is a type of camera. We agree the privacy settings with you'])],
+     'related': [('Existing cameras', 'Add counting to camera views you already have.', '{R}sensors/existing-cameras/'),
+                 ('Building sensors', 'Know when a room gets hot or a door is left open.', '{R}sensors/building-sensors/'),
+                 ('How accurate are people counters?', 'What affects a count, and how to test one.', '{R}guides/how-accurate-are-people-counters/')],
+     'faqs': [('How many 3D counters does one entrance need?', 'Often one for a standard doorway. A wide or open entrance may need several, joined so that nobody is counted twice. The site survey confirms the number.'),
+              ('Can children be counted separately from adults?', 'Some models can split adults and children by height. Tell us early if you need it, because it affects which counter we choose.'),
+              ('Is a 3D counter a camera?', 'It uses two lenses to judge depth, so yes, it is a type of camera, although its job is counting. If you need a device that captures no images at all, choose <a href="{R}sensors/lidar/">LiDAR</a> or <a href="{R}sensors/radar/">radar</a>.'),
+              ('What happens if a counter stops reporting?', 'We monitor device health, so a silent counter is noticed and followed up rather than leaving a gap you find at the end of the month.')]},
+
+    {'visual': '<div class="shot-card"><img src="{R}assets/hardware/dome-camera.jpg" alt="Dome camera beside a black box-style camera"></div>',
+     'gear_head': ('The hardware', 'The two boxes that do the counting.'), 'gear_cols': 2,
+     'gear': [('ai-unit', 'White wall or ceiling mounted AI unit', 'AI unit', 'Compact, with processing on site. Mounts on a wall or ceiling.', None),
+              ('smart-recorder', 'Black smart video recorder', 'Smart recorder', 'Recording and analytics together, for sites with many cameras.', None)],
+     'slug': 'existing-cameras', 'name': 'Counting with existing cameras',
+     'title': 'Count people with your existing CCTV cameras | Place Performance',
+     'desc': 'Already have security cameras? A small on-site AI unit or a smart recorder can turn suitable camera views into people counts. See which cameras work and which do not.',
+     'service': 'People counting using existing CCTV cameras',
+     'h1': 'Count people with the cameras you already have.',
+     'lead': 'If your site already has network cameras, you may not need a new device at every door. We can add an on-site AI unit or a smart recorder that reads suitable camera views and turns them into counts.',
+     'why': ('Two ways to do it', 'Add a unit, or replace the recorder.', 'Which one suits depends on how old your camera system is and whether the recorder is due for renewal.'),
+     'why_cards': [('Add an AI unit', 'A compact box joins your camera network and analyses the video on site. Your cameras and recorder stay as they are.'),
+                   ('Move to a smart recorder', 'One recorder stores the footage and runs the analytics. It makes sense when you have many cameras or an ageing recorder.'),
+                   ('Fill the gaps', 'Where no camera has a usable view, we add a dome, fisheye or car park camera, or a dedicated counter at the door.')],
+     'how': ('How we do it', 'Check the views first, then decide.', 'Security cameras are placed to see faces and incidents, not to count. So we start by finding out which views are good enough.'),
+     'steps': [('Review.', 'You share your camera list and sample views. We look at angle, height, light and network access.'),
+               ('Sort.', 'We tell you which cameras can count, which need moving and which will not work.'),
+               ('Connect.', 'We install the unit or recorder with your IT team and draw the count lines.'),
+               ('Prove it.', 'We compare each view with a manual count before its numbers are used in reports.')],
+     'fit': ('Will it work?', 'An honest look at your camera views.'),
+     'lists': [('Usually suitable', ['Steep views looking down on a doorway', 'Steady lighting and a clear floor area', 'Network cameras we can reach on site']),
+               ('Usually not suitable', ['Low, flat views where people hide each other', 'Strong backlight from glass doors', 'Older analogue cameras without a network feed']),
+               ('Questions for your IT team', ['Who manages the camera network?', 'Where can a small unit or recorder be installed?', 'How long is footage kept, and who can see it?'])],
+     'related': [('AI cameras', 'New cameras with counting and alerts built in.', '{R}sensors/ai-cameras/'),
+                 ('3D people counters', 'The better choice where a door count really matters.', '{R}sensors/3d-people-counters/'),
+                 ('Privacy by design', 'How we approach privacy when cameras are involved.', '{R}privacy-by-design/')],
+     'faqs': [('Can any CCTV camera count people?', 'No. The camera must be on a network we can reach and have a clear enough view. We check each one before recommending this option.'),
+              ('Is it as accurate as a dedicated counter?', 'Usually not at a busy door, because the camera was positioned for security. It can still work well for trends, quieter entrances and open areas. We test each view against a manual count.'),
+              ('Do we have to replace our recorder?', 'Not always. An AI unit can work beside your current recorder. A smart recorder is an option when yours is due for replacement.'),
+              ('Does using CCTV for counting change our privacy obligations?', 'It may. You would be using footage for a new purpose, so check your privacy policy, signage and retention rules first. We can explain exactly what the system processes and stores.')]},
+
+    {'gear_head': ('The hardware', 'Two towers, folded and ready to move.'), 'gear_cols': 2,
+     'gear': [('compact-tower', 'Compact sensor tower, folded and standing on its tripod', 'Compact tower', 'About 9 kg and up to about 3 m tall. One person can carry it.', None),
+              ('tall-tower', 'Two tall sensor towers on wheeled bases', 'Tall tower', 'Up to about 5 m, on wheels, with solar-assisted charging.', None)],
+     'slug': 'portable-counting', 'name': 'Portable counting towers',
+     'title': 'Temporary people counting without mains power | Place Performance',
+     'desc': 'Measure an event, a trial street closure or a remote path without digging or cabling. Portable battery towers put counting sensors at the right height, then move to the next site.',
+     'service': 'Temporary and off-grid people counting',
+     'h1': 'Temporary counting, with no power or pole needed.',
+     'lead': 'Some questions only need an answer for a weekend, or for a season. A portable tower holds the sensor at the right height and runs it from batteries, so you can measure a place without digging, cabling or asking to use someone else\'s pole.',
+     'visual': '<div class="shot-card"><img src="{R}assets/field/festival-tripod.jpg" alt="Counting sensor on a tripod beside a festival entry path"></div>',
+     'why': ('When it helps', 'Measure before you commit.', 'Permanent equipment is hard to justify until you know a place is worth measuring. Temporary counting gives you that evidence.'),
+     'why_cards': [('Events', 'Count each gate, see how many people are on site now and finish with attendance figures for sponsors and funding reports.'),
+                   ('Before and after', 'Measure a street before a closure, upgrade or activation, then again afterwards, using the same method both times.'),
+                   ('Choosing a permanent site', 'Try two or three locations along a path before deciding where a fixed counter should go.')],
+     'how': ('How a deployment runs', 'From a map to a set of numbers.', 'You tell us the place, the dates and the question. We plan the rest around them.'),
+     'steps': [('Plan the points.', 'We mark entries, paths and pinch points on a site map and agree what counts as an arrival.'),
+               ('Set up.', 'Towers go up without trenching or fixed foundations, and we test the sensors before the period starts.'),
+               ('Watch it live.', 'Counts appear in Place Performance while the event or trial is running.'),
+               ('Pack up and report.', 'The towers leave and you keep the data, ready to compare with the next one.')],
+     'fit': ('Choosing a tower', 'Height and running time decide it.'),
+     'lists': [('Compact tower', ['Reaches about 3 m', 'Weighs about 9 kg, so one person can carry it', 'Suits gates, footpaths and short events']),
+               ('Tall tower', ['Reaches about 5 m', 'Larger battery capacity, topped up by solar', 'Suits open areas, remote paths and longer stays']),
+               ('What affects battery life', ['Which sensor is fitted. Radar uses far less power than a camera', 'How many devices share the tower', 'Running time ranges from a few hours to several days, so we size it for your dates'])],
+     'related': [('Radar', 'The low-power sensor we often pair with a tower.', '{R}sensors/radar/'),
+                 ('People counting for events', 'How to plan counting for a festival or show.', '{R}guides/people-counting-for-events/'),
+                 ('Counting people outdoors', 'What weather, light and distance do to a count.', '{R}guides/counting-people-outdoors/')],
+     'faqs': [('How long should a temporary count run?', 'Long enough to cover the pattern you care about. For a street or path, include at least one full week, so weekdays and weekends are both covered. For an event, start before the gates open.'),
+              ('Do we need council approval to place a tower?', 'You may, if it stands on public land. Check with the land owner early. We can provide the tower details they ask for.'),
+              ('Can a tower stay out overnight?', 'Yes, where the site is suitable. We consider wind, vehicles, public access and security when choosing the position.'),
+              ('Can the same towers be used at several events?', 'Yes. They are designed to be moved, so one set can cover a calendar of events and give you comparable figures.')]},
+
+    {'visual': '<div class="shot-card"><img src="{R}assets/hardware/building-sensors.jpg" alt="Wireless temperature sensor and wireless door contact sensor"></div>',
+     'slug': 'building-sensors', 'name': 'Building sensors',
+     'title': 'Wireless building sensors: climate, doors, leaks | Place Performance',
+     'desc': 'Small battery sensors that report room temperature, open doors, water leaks and meter readings. See how they work alongside people counting to explain how a building is used.',
+     'service': 'Wireless building monitoring sensors',
+     'h1': 'Know what the building is doing, as well as who is in it.',
+     'lead': 'People counts tell you how busy a building is. Small wireless sensors tell you what is happening around those people: whether a room is too warm, a door has been left open or a pipe is leaking.',
+     'why': ('Better together', 'Counts explain the readings.', 'On its own, a temperature is only a number. Next to occupancy, it helps you decide what to do.'),
+     'why_cards': [('Comfort', 'Is the reading room warm because it is full, or because the air conditioning is struggling when it is empty?'),
+                   ('Energy and water', 'Compare meter use with the number of people in the building, and look for use when nobody is there.'),
+                   ('Fewer surprises', 'Get an alert about a leak in a plant room or an open back door without waiting for someone to walk past.')],
+     'how': ('How it works', 'Long range, low power, little cabling.', 'The sensors use LoRaWAN, a wireless network made for small devices that send short messages. It does not use your Wi-Fi.'),
+     'steps': [('Pick the points.', 'We walk the building with you and list the rooms, doors, pipes and meters worth watching.'),
+               ('Place a gateway.', 'A gateway collects the messages from sensors around the building. Larger sites may need more than one.'),
+               ('Fit the sensors.', 'Each one runs on its own battery, so there is no power cable to run to it.'),
+               ('Set the limits.', 'You decide what is normal and who hears about it when a reading is not. We agree where the readings go, including your own building system.')],
+     'fit': ('What you can monitor', 'Start with the problem that costs you most.'),
+     'lists': [('Rooms and storage', ['Temperature', 'Humidity', 'Alerts above or below a set level']),
+               ('Doors and leaks', ['Doors, windows, gates and cabinets', 'Leaks at one point, along a pipe or across a floor area']),
+               ('Meters', ['Water, gas and electricity meters that have a pulse output', 'Readings without a monthly walk around'])],
+     'related': [('3D people counters', 'The occupancy figures that give readings their context.', '{R}sensors/3d-people-counters/'),
+                 ('Buildings and property', 'Running a building around how it is really used.', '{R}industries/buildings/'),
+                 ('Occupancy analytics', 'What it is, and what it can tell you.', '{R}guides/what-is-occupancy-analytics/')],
+     'faqs': [('Do building sensors use our Wi-Fi?', 'No. They talk to their own gateway. The gateway needs power and a way to reach the internet, which we plan with your IT team.'),
+              ('Will they work through walls and between floors?', 'Usually. LoRaWAN is designed for range, but thick concrete and basements reduce it. We test the signal before settling on the gateway position.'),
+              ('Can our existing meters be read?', 'Often, if the meter has a pulse output. Send us the make and model or a photo and we can check.'),
+              ('Can we have building sensors without people counting?', 'Yes, but they are most useful together, because occupancy explains many of the changes you see.')]},
+
+    {'visual': '<div class="shot-card"><img src="{R}assets/hardware/light-tower-large.jpg" alt="Large battery light tower with six LED heads"></div>',
+     'gear_head': ('The hardware', 'Smaller lights for paths, exits and crews.'),
+     'gear': [('light-tower-mid', 'Mid-size battery light tower folded on its wheels', 'Mid-size light tower', 'Folds down and rolls into place.', None),
+              ('work-light', 'Portable work light, folded and standing on its tripod', 'Directional work light', 'Points light where a crew is working.', None),
+              ('work-light-360', 'Portable all-round light on a tripod', 'All-round light', 'Spreads light evenly around a stall or meeting point.', None)],
+     'slug': 'event-lighting', 'name': 'Event lighting and power',
+     'title': 'Battery event lighting without a generator | Place Performance',
+     'desc': 'Plan safe lighting for night markets, carols and concerts with quiet battery light towers, and use live crowd counts to see which areas need light the most.',
+     'service': 'Battery event lighting',
+     'h1': 'Light the event, and see where the crowd goes.',
+     'lead': 'After dark, people need to see the path, the exit and each other. We supply battery light towers and work lights with no engine running, alongside the counting that shows which areas are busy and when they empty.',
+     'why': ('Plan them together', 'Lighting and counting answer the same question.', 'Both depend on where people will be. Planning them as one job means one site plan and one team.'),
+     'why_cards': [('Light the busy routes', 'Counts from last time show which gates and paths carried the crowd, so lights go where they matter.'),
+                   ('Know when to pack down', 'Live occupancy shows when an area has cleared, so nobody switches off a light people still need.'),
+                   ('Share the batteries', 'Our sensor towers and many of the lights use the same type of battery pack, which means less equipment to charge and carry.')],
+     'how': ('Planning the lighting', 'Work backwards from the last person leaving.', 'The hours after the show matter as much as the show itself. That is when tired people walk back to cars and crews start work.'),
+     'steps': [('Mark the dark spots.', 'Go through the site plan for steps, crossings, toilets, car parks and work areas.'),
+               ('Match the light.', 'Large open areas need a tall tower. A path or a stall needs something smaller.'),
+               ('Size the batteries.', 'We work from your actual hours, including set-up and pack-down, and allow for spares.'),
+               ('Hand over.', 'Your crew can run the lights after a short briefing, or we can set them up for you.')],
+     'fit': ('The equipment', 'Three sizes for most sites.'),
+     'lists': [('Large light tower', ['Mast up to 6 m', 'Up to 105,000 lumens', 'For car parks and big open areas']),
+               ('Mid-size light tower', ['Mast up to 5.3 m', 'Up to 65,000 lumens on external power', 'For entries, exits and back of house']),
+               ('Portable work lights', ['Reach just over 3 m', 'Directional or all-round light', 'For stalls, paths and crews at work'])],
+     'extra': head('Event power', 'Battery power for stalls and ticketing is on the way.', 'We are preparing portable battery power for the smaller loads that often keep a generator running, such as food stalls, ticket desks and small sound systems. It is not available yet. If you have an event coming up, tell us what you run from a generator now and we will let you know when it is ready.') + '<p><a class="link-arrow" href="{R}talk-to-us/">Tell us what you need to power</a></p>',
+     'related': [('Portable counting towers', 'Live attendance from a battery tower at each gate.', '{R}sensors/portable-counting/'),
+                 ('People counting for events', 'How to plan counting for a festival or show.', '{R}guides/people-counting-for-events/'),
+                 ('Exhibitions and events', 'What organisers learn from visitor numbers.', '{R}places/exhibitions/')],
+     'faqs': [('How long will the lights stay on?', 'It depends on brightness and the number of batteries. Running at full output uses them much faster. Tell us your hours and we will size the batteries, with spares to swap if needed.'),
+              ('Will the lights disturb nearby homes?', 'There is no engine, so generator noise is not an issue. Glare still can be, so we consider the direction and height of each light near houses.'),
+              ('Can we get lighting without counting?', 'Yes. You can have lighting on its own, counting on its own or both.'),
+              ('Can we hire the lights, or do we have to buy them?', 'Either. Hiring usually suits a one-off event, while buying can make sense if you run events all year.')]},
+]
+for _j in JOB_PAGES:
+    job_page(_j)
 
 # ---------------- FAQ hub ----------------
 ALL_GROUPS = [('General', HOME_FAQS), ('Platform &amp; hardware', PLATFORM_FAQS), ('Real time &amp; alerts', REALTIME_FAQS), ('AI &amp; forecasting', AI_FAQS),
