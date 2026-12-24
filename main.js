@@ -303,7 +303,7 @@
         else { throw new Error((res && res.message) || 'failed'); }
       })
       .catch(function () {
-        note.textContent = 'Sorry, something went wrong sending that. Please email us directly or try again.';
+        note.textContent = 'Sorry, something went wrong sending that. Please try again, or call us on 1300 418 637.';
         note.classList.add('err');
         btn.disabled = false;
       });
