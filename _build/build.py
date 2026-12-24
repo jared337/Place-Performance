@@ -1270,6 +1270,8 @@ page('privacy-by-design', 'Privacy-safe people counting | Place Performance',
      privacy_body, PRIVACY_FAQS, [('Home', ''), ('Privacy by design', 'privacy-by-design/')])
 
 # ---------------- Contact ----------------
+CONTACT_INFO = ('<dl class="contact-info"><div><dt>Phone</dt><dd><a href="tel:1300418637">1300 418 637</a></dd></div>'
+                '<div><dt>Office</dt><dd>223 Liverpool Street, Darlinghurst NSW 2010</dd></div></dl>')
 def _sec(icon, title, text):
     return '<li><svg viewBox="0 0 24 24" aria-hidden="true">%s</svg><div><b>%s</b><span>%s</span></div></li>' % (icon, title, text)
 SECURITY = '<h2>Your data is looked after.</h2><ul class="trust-sec">' + (
@@ -1291,12 +1293,8 @@ def trust(*parts):
 
 
 contact_body = page_hero('Contact', 'Book a demo.',
-    'Tell us about your places and what you want to understand. We\'ll show you the platform with data that looks like yours and scope a pilot.'
-    '</p><ol class="steps-list hero-steps">'
-    '<li><b>Walkthrough.</b> A 30-minute demo, focused on your sector.</li>'
-    '<li><b>Site survey.</b> We assess your locations and what to measure.</li>'
-    '<li><b>Sensor plan &amp; proposal.</b> The right devices and plan level for each site.</li>'
-    '<li><b>Pilot.</b> Live data from your own site, typically within weeks.</li></ol>',
+    'See the platform with data that looks like yours. It takes about 30 minutes, and there is no obligation.'
+    '</p>' + CONTACT_INFO + '<p class="contact-alt">Just have a question? <a href="{R}talk-to-us/">Contact us</a>.',
     '''<div class="hero-form"><form class="cta-form" id="demo-form">
         <input type="hidden" name="enquiry_type" value="demo">
         <div class="form-row"><label>Name<input required name="name" autocomplete="name"></label><label>Work email<input required type="email" name="email" autocomplete="email"></label></div>
@@ -1305,7 +1303,7 @@ contact_body = page_hero('Contact', 'Book a demo.',
         <label>What would you like to understand?<textarea name="msg" rows="3" placeholder="e.g. how our libraries are used across the week"></textarea></label>
         <button class="btn btn-dark btn-lg" type="submit">Book a demo <i class="arr"></i></button>
         <p class="form-note" id="form-note">We'll be in touch within one business day.</p>
-      </form></div>''', [('Home', '{R}'), ('Contact', None)], ctas=False)
+      </form></div>''', [('Home', '{R}'), ('Book a demo', None)], ctas=False).replace('class="hero page-hero"', 'class="hero page-hero hero-plain"')
 contact_body += trust(SECURITY)
 CONTACT_FAQS = [
     ('How long does a demo take?', 'A walkthrough takes about 30 minutes and focuses on your sector and the questions you want to answer.'),
@@ -1320,11 +1318,8 @@ page('contact', 'Book a demo | Place Performance',
 
 # ---------------- Get a quote ----------------
 quote_body = page_hero('Pricing', 'Get a quote.',
-    'Tell us how many sites you have and what you want to measure, and we\'ll put together pricing for the sensors, installation and the plan level that fits.'
-    '</p><ol class="steps-list hero-steps">'
-    '<li><b>Tell us your places.</b> How many sites, entrances and spaces you want to measure.</li>'
-    '<li><b>We scope the hardware.</b> The right sensors and plan level for each location.</li>'
-    '<li><b>One clear price.</b> Sensors, installation, commissioning, platform and support, together.</li></ol>',
+    'Tell us roughly what you want to measure. You get one price for the hardware, installation, platform and support.'
+    '</p>' + CONTACT_INFO + '<p class="contact-alt">Not ready for pricing? <a href="{R}talk-to-us/">Ask us a question</a>.',
     '''<div class="hero-form"><form class="cta-form" id="demo-form">
         <input type="hidden" name="enquiry_type" value="quote">
         <div class="form-row"><label>Name<input required name="name" autocomplete="name"></label><label>Work email<input required type="email" name="email" autocomplete="email"></label></div>
@@ -1333,7 +1328,7 @@ quote_body = page_hero('Pricing', 'Get a quote.',
         <label>What would you like to measure?<textarea name="msg" rows="3" placeholder="e.g. entrances and study spaces across six library branches"></textarea></label>
         <button class="btn btn-dark btn-lg" type="submit">Get a quote <i class="arr"></i></button>
         <p class="form-note" id="form-note">We'll send tailored pricing within one business day.</p>
-      </form></div>''', [('Home', '{R}'), ('Plans', '{R}plans/'), ('Get a quote', None)], ctas=False)
+      </form></div>''', [('Home', '{R}'), ('Plans', '{R}plans/'), ('Get a quote', None)], ctas=False).replace('class="hero page-hero"', 'class="hero page-hero hero-plain"')
 quote_body += trust(SECURITY)
 QUOTE_FAQS = [
     ('How is Place Performance priced?', 'Pricing is based on the number of sites and devices and the capability level you choose. Every quote covers the sensors, installation, commissioning, the platform and ongoing support.'),
@@ -1348,9 +1343,7 @@ page('quote', 'Get a quote | Place Performance',
 # ---------------- Talk to us ----------------
 talktous_body = page_hero('Contact', 'Contact us.',
     'Ask us anything about counting people at your place. A member of our Australian team will reply within one business day.'
-    '</p><dl class="contact-info"><div><dt>Phone</dt><dd><a href="tel:1300418637">1300 418 637</a></dd></div>'
-    '<div><dt>Office</dt><dd>223 Liverpool Street, Darlinghurst NSW 2010</dd></div></dl>'
-    '<p class="contact-alt">Know what you need? <a href="{R}contact/">Book a demo</a> or <a href="{R}quote/">get a quote</a>.',
+    '</p>' + CONTACT_INFO + '<p class="contact-alt">Know what you need? <a href="{R}contact/">Book a demo</a> or <a href="{R}quote/">get a quote</a>.',
     '''<div class="hero-form"><form class="cta-form" id="demo-form">
         <input type="hidden" name="enquiry_type" value="general">
         <div class="form-row"><label>Name<input required name="name" autocomplete="name"></label><label>Work email<input required type="email" name="email" autocomplete="email"></label></div>
